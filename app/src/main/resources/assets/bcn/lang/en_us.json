@@ -291,5 +291,12 @@
   "item.bcn.gate_emerald_and": "Emerald Gate AND",
   "item.bcn.gate_emerald_or": "Emerald Gate OR",
   "item.bcn.gate_quartz_and": "Quartz Gate AND",
-  "item.bcn.gate_quartz_or": "Quartz Gate OR"
+  "item.bcn.gate_quartz_or": "Quartz Gate OR",
+  "effect.bcn.mana_shield": "Mana Shield",
+  "spell.cfb.mage_mana_shield.name": "Mana Shield",
+  "entity.bcn.endurance_wall": "Wall of Endurance",
+  "entity.bcn.shadow_clone": "Shadow Clone",
+  "effect.bcn.indomitability": "Vow of Indomitability",
+  "effect.bcn.soul_repose": "Soul Repose",
+  "effect.bcn.shadow_clone": "Shadow Clone"
 }

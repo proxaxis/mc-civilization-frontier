@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.civilizationfrontier.bcn.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"FoodDataAccessor",
+		"FoodDataMixin",
+		"LivingEntityMixin",
+		"PlayerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

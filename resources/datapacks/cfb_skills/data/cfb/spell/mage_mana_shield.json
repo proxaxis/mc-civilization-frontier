@@ -25,9 +25,9 @@
             "action": {
                 "type": "STATUS_EFFECT",
                 "status_effect": {
-                    "effect_id": "minecraft:absorption",
-                    "duration": 10.0,
-                    "amplifier": 2
+                    "effect_id": "bcn:mana_shield",
+                    "duration": 8.0,
+                    "amplifier": 0
                 }
             }
         }
@@ -36,7 +36,7 @@
         "exhaust": 4.8,
         "cooldown": {
             "group": "weapon",
-            "duration": 27,
+            "duration": 20,
             "proportional": true
         }
     }

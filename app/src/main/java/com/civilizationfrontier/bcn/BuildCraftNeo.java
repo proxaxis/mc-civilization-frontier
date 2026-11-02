@@ -11,6 +11,7 @@ import com.civilizationfrontier.bcn.worldgen.BcnFeatures;
 import com.civilizationfrontier.bcn.economy.BcnCastTest;
 import com.civilizationfrontier.bcn.economy.BcnEconomy;
 import com.civilizationfrontier.bcn.railway.BcnRailway;
+import com.civilizationfrontier.bcn.skills.BcnHungerHooks;
 import com.civilizationfrontier.bcn.worldgen.BcnWorldgen;
 import net.fabricmc.api.ModInitializer;
 
@@ -33,5 +34,7 @@ public class BuildCraftNeo implements ModInitializer {
 		BcnRailway.init();
 		BcnCommands.init();
 		BcnProcessingRecipes.init();
+		BcnHungerHooks.init();
+		com.civilizationfrontier.bcn.skills.BcnSpecialMechanics.init();
 	}
 }

@@ -1009,3 +1009,62 @@
   * 死亡で失わない仕様: `cfb_died`(deaths 統計)+`cfb_tsd`(time_since_death)でリスポーン直後 1 秒以内に再配布
 * 検証: trigger でメニュー表示+リセット確認, book give でインベントリ入りを確認(満杯時はドロップ扱い). 死亡再配布は Carpet fake がリスポーンしないため実プレイヤー待ち
 * 未解決: keepInventory 環境では死亡時にブックが重複し得る(現環境は非 keepInventory)
+
+## task-112 スペル仕様チューニング (数値整合、素材コスト、装備条件)
+
+* 結果: 全 60 スペルの CD/効果時間/増幅量を IMPLEMENTATION.md 仕様へ整合、💎 コスト全設定、装備必須 5 件を BCN フックで実装
+* A. 数値整合:
+  * 全スペルの `cost.cooldown.duration` を仕値へ揃えた (差分最大は mage_cache 36→90, assassin_burial 108→90 等)
+  * 効果時間: aegis 15→6s, bastion 15→8s, cover 8→6s, seismic slow 3→4s, second_wind regen 5→10s, afterimage 8→6s, hamstring 6→4s, abyss 5→12s, mana_shield/cache/frost_domain/sanctuary/martyr 等も仕値へ
+  * 増幅量: bulwark Resistance amp1→2 (-60%), def_field amp1→0 (-20%、-15% の最近似), surge haste amp1→9 (+50%、spell_power haste は +5%/Lv), attune fire/frost/lightning amp1→2 (+30%、+10%/Lv)
+  * 効果差替: flesh_roar Strength→Resistance I (防御 +25% の近似), blessing の luck→Resistance I, rally の Strength→minecraft:haste I (攻撃速度 +10% の近似), hymn から仕様外の Speed を除去
+* B. 💎 コスト (`cost.item`、`#` 前置でタグ受入、amount 対応):
+  * ルーン: fire/frost/lightning stone (firebolt/frostbolt/shockbolt x1, inferno/frost_domain/chain x2). 雷撃は対応表の arcane_stone ではなく同名の `runes:lightning_stone` を採用 (要確認)
+  * 高位術式巻物: `#cfb:high_tier_scroll` (spell_engine/wizards/paladins/rogues の全巻物). gravity x1, repose x2, final/grand x3, sanctuary x1
+  * 聖印または巻物: `#cfb:sigil_or_scroll` (healing_stone/soul_stone または巻物). aegis, heal
+  * 杖または術式巻物: `#cfb:wand_or_scroll` (wizards/paladins の wand/staff タグ + 巻物). burst
+  * 鉄ブロック1: `minecraft:iron_block` (wall). 煙幕玉は `minecraft:gunpowder`、麻痺針は `minecraft:fermented_spider_eye` で近似 (いずれも同名アイテム非存在)
+  * 仕様に 💎 の無い quick/circle の item コストは撤廃. burial の arcane_stone は装備必須へ置換
+* C. 装備必須: `skills/SpellEquipmentRequirements` — Spell Engine に装備条件の概念が無いため `SpellEvents.CASTING_ATTEMPT.POST` でキャスト拒否. `Ammo.Searched(tag,null)` を MissingItemInfo に入れて要求品を通知
+  * bulwark→`#cfb:required_shield` (vanilla盾+#c:shields), seismic→`#cfb:required_mace` (vanilla+#rpg_series mace), shadow_strike/deathblow→`#cfb:required_dagger`, burial→`#cfb:required_legendary_weapon` (=rpg_series tier_5、Arsenal 固有武器)
+  * 判定は mainhand/offhand の `ItemStack.is(tag)`. タグは `cfb_skills/data/cfb/tags/item/` に新設
+* D. パッシブ: 全 100 ノードの `multiply_total` 値を累積積算へ補正 (fall_damage_multiplier と同手法、`v_i=(1+S_i)/(1+S_{i-1})-1`). 従来は Tier5 累積で仕様を最大 3.5 倍超過していた (physique +75% vs 仕様 +20%)
+* 判明したこと:
+  * `runes:protection_stone` は runes 1.3.2 に存在しない — 参照していた aegis/smoke/wall のコストは常時不足扱いだったはずで、今回全て有効なコストへ置換済み
+  * Spell Engine `cost.item` は `{id, amount, consume}` で `#tag` 対応、探索範囲はプレイヤーインベントリ全体 (装備状態の区別は不可 → フックが必要)
+  * 他エージェント実装済みを確認: bcn:mana_shield 効果+mixin (30% を exhaustion 変換), 深き魔力/魔力循環/慈悲の供給の mixin 実装 — IMPLEMENTATION.md を実態に更新
+* 未解決、要判断:
+  * 雷撃ルーンの採択 (lightning_stone 採用、対応表は arcane_stone 記載). 聖印の近似 (healing/soul stone)
+  * mixin 実装済みパッシブ (mana/circulation/mercy) の占位属性報酬 (luck/armor_toughness) が残存し、実バフとして二重適用される — 削除は報酬空化の影響が未確認のため保留、値は累積正規化済み
+  * `[x]` 化: bulwark, flesh_roar, unbreakable, shadow_strike, hamstring, burial, blessing, rally, mana_shield + パッシブ 3 件. `[~]` 残留はいずれも機構差 (接近/連鎖/吸い寄せ/演出/機構近似) で数値は整合済み
+  * `gradle build` 成功、jar 再配布済み. 実機 (詠唱拒否メッセージ表示や exhaust 還元) は未検証
+
+## task-108 満腹度系フック (深き魔力/魔力循環/慈悲の供給/魔力障壁)
+
+* 結果: 4 機構すべて実機で動作確認. mixin 基盤 (`bcn.mixins.json`) を新設
+* 実装:
+  * `duck/BcnFoodDataAccess` — mixin pkg 外の公開 duck インターフェース. mixin pkg 内の非 mixin クラスは IllegalClassLoadError でクラッシュするため分離 (初回クライアントクラッシュの原因)
+  * `mixin/FoodDataMixin` — `FoodData.add` の saturation クランプを `foodLevel*(1+0.06*Tier)` へ拡張 (深き魔力). owner は Player.<init> RETURN で注入 (PlayerMixin)
+  * `mixin/FoodDataAccessor` — exhaustionLevel の get/set を公開 (魔力循環の還付に使用)
+  * `mixin/PlayerMixin` — `causeFoodExhaustion` の `addExhaustion` 引数を `*(1-0.03*Tier)` 割引 (慈悲の供給. 術コスト含む全 exhaustion に効く)
+  * `mixin/LivingEntityMixin` — `hurtServer` の damage 引数を 30% 減額し減額分*4.0 を causeFoodExhaustion へ変換 (魔力障壁. starvation 除外). 効果時間は `bcn:mana_shield` MobEffect の 8s で管理
+  * `skills/BcnSkillTiers` + `PuffishSkillTiers` — puffish_skills API (`cfb:mage`/`cfb:paladin` カテゴリの `{base}_lv1-5` で最大 UNLOCKED 値を Tier として取得). puffish 参照は別クラスに隔離し mod 未存在時も安全
+  * `skills/SpellCostDiscounts` — Spell Engine `SpellEvents.COST_CONSUME` で `cost.exhaust*config乗数` の Tier*5% を exhaustionLevel から還付 (魔力循環). drain 前に発火するため正確
+  * `skills/SpellEquipmentRequirements` (ユーザー作成分) — CASTING_ATTEMPT で装備必須スペルを拒否
+  * 依存: puffish_skills/spell_engine/spell_power の jar を `compileOnly files()` で追加. mod 未存在時はフック無効のソフト依存
+  * `mage_mana_shield.json` の `minecraft:absorption` 占位を `bcn:mana_shield` 8s へ整理 (CD20s はユーザー調整済み). lang に `effect.bcn.mana_shield` + `spell.cfb.mage_mana_shield.name` 追加
+* 実機検証 (testserver, 実クライアント YSK357 + RCON):
+  * 深き魔力 T5: foodLevel=12 で saturation 15.6 を確認 (vanilla 上限 12.0, 拡張上限 12*1.3=15.6 でちょうどクランプ)
+  * 魔力障壁: `bcn:mana_shield` 付与中に damage 20 → 実減少 14 (30% 相殺), saturation -6.0 (24 exhaustion 分)
+  * 慈悲の供給 T5: 同条件で saturation -5.0 (exhaustion 24*0.85=20.4), 残留 2.75 と完全一致
+  * 魔力循環 T5: `cfb:mage_mana_shield` キャストの実消費 2.88 = 4.8*0.85(mercy) - 4.8*0.25(circ 還付)
+* 判明したこと:
+  * puffish Tier 取得法: `SkillsAPI.getCategory(Identifier("cfb",cat)).getSkill(id).getState(ServerPlayer)==UNLOCKED`. 後続タスク (109-111) で `BcnSkillTiers.tier(player, category, baseId)` を再利用可
+  * Spell Engine は `Player.causeFoodExhaustion(cost.exhaust*mult)` でコスト支払い, 直後に COST_CONSUME を同期発火 → イベント還付で割引を実現できる
+  * `/data modify` はプレイヤー NBT 非対応. 満腹度操作は hunger エフェクト等で代替する
+  * carpet `/player` は Mojang プロファイルを引くため架空名では spawn 不可 ("Couldn't find profile"). 実クライアント MCP で代替
+* 未解決・要判断:
+  * spell.cfb.* の翻訳キーは mana_shield のみ登録. 他スペルも同形式で要追加 (datapack かリソースパック化の判断)
+  * 占位報酬 (mana→luck, circulation→armor_toughness, mercy→luck) が puffish 側に残存し二重適用中 (task-112 報告と同じ保留判断)
+  * Mana Shield の換算率は blocked*4.0 exhaustion を暫定採用 (1 相殺点=半肉1個分). 仕様の「満腹度消費」量の再調整余地あり
+  * 範囲味方への慈悲適用は未実装 (術者自身のみ). HUD への超過 saturation 表示もスコープ外

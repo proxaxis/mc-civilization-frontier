@@ -18,8 +18,8 @@ docs/JOB_GUARDIAN.md、docs/JOB_ASSASSIN.md、docs/JOB_MAGE.md、docs/JOB_PALADI
 * ツリー: `resources/datapacks/cfb_skills/data/cfb/puffish_skills/categories/<job>/` に 4 職業 × 40 ノード(パッシブ 25 + アクティブ 15)を定義済み
 * パッシブ: `puffish_skills:attribute` 報酬で属性を付与. 仕様と一致する属性が無いものは `luck` 等で占位中
 * アクティブ: `puffish_skills:command` 報酬で `cfb:<job>_<skill>` のスペル巻物を付与. スペル本体は `resources/datapacks/cfb_skills/data/cfb/spell/` に 60 件全て定義済み
-* コスト: 🍖 は `cost.exhaust`(満腹度消費)で実装. 💎 は `cost.item` で一部のみ実装. 旧 ⚡隠し満腹度は満腹度プールに統合済み(🍖値は旧 🍖+⚡ の合算)
-* 数値差: `cost.exhaust` は統合後の 🍖 値に合わせて各スペルの従来換算比で再スケール済み. CD、効果時間、増幅量は仕様より短く軽い値で仮調整されているため要チューニング
+* コスト: 🍖 は `cost.exhaust`(満腹度消費)で実装. 💎 は `cost.item` で一部のみ実装. 旧 ⚡隠し満腹度は満腹度プールに統合済み(🍖値は旧 🍖+⚡ の合算)🍖 は `cost.exhaust`(満腹度消費)で実装. 💎 は `cost.item` で実装(OR 条件は cfb タグで受入、装備必須は BCN キャスト拒否フックで実装). 旧 ⚡隠し満腹度は満腹度プールに統合済み(🍖値は旧 🍖+⚡ の合算)
+* 数値差: `cost.exhaust` は統合後の 🍖 値に合わせて各スペルの従来換算比で再スケール済み. CD、効果時間、増幅量は仕様より短く軽い値で仮調整されているため要チューニング`cost.exhaust` は統合後の 🍖 値に合わせて再スケール済み. CD、効果時間、増幅量は仕様値へ一括チューニング済み
 
 ## 2. 守護者 - Guardian
 
@@ -30,26 +30,26 @@ docs/JOB_GUARDIAN.md、docs/JOB_ASSASSIN.md、docs/JOB_MAGE.md、docs/JOB_PALADI
 - [x] 鋼の肉体 - Iron Physique: 最大体力 T1 +4% / T2 +8% / T3 +12% / T4 +16% / T5 +20%
 - [x] 重装甲適性 - Heavy Plating: 防御力 T1 +3% / T2 +6% / T3 +9% / T4 +12% / T5 +15% — 実装: `armor` 属性で一致
 - [x] 不動の足場 - Stalwart Stance: ノックバック耐性 T1 +10% / T2 +20% / T3 +30% / T4 +40% / T5 +50%
-- [~] 巨盾の心得 - Greatshield Mastery: 盾構え中の受ダメージ T1 -6% / T2 -12% / T3 -18% / T4 -24% / T5 -30% — 実装: 常時 `armor_toughness` +6→30% で近似、盾構え条件なし
-- [ ] 挑発の威圧 - Provoking Presence: 敵探知半径 T1 +2m / T2 +4m / T3 +6m / T4 +8m / T5 +10m — 実装: `luck` 占位(仕様外). BCN で Mob のターゲット距離評価にプレイヤー係数を掛ける方式で実装予定
+- [~] 巨盾の心得 - Greatshield Mastery: 盾構え中の受ダメージ T1 -6% / T2 -12% / T3 -18% / T4 -24% / T5 -30% — 実装: 常時 `armor_toughness` 累積 +6→30% で近似、盾構え条件なし
+- [ ] 挑発の威圧 - Provoking Presence: 敵探知半径 T1 +2m / T2 +4m / T3 +6m / T4 +8m / T5 +10m — 実装: `luck` 占位(仕様外、値は累積換算で正規化). BCN で Mob のターゲット距離評価にプレイヤー係数を掛ける方式で実装予定
 
 ### 2.2. アクティブスキル
 
-- [~] 鉄壁の構え - Bulwark Stance: ⬆️被ダメージ -60% / ↔️8秒 / 🔄15秒 / 🍖12 / 💎盾装備必須 — 実装: Resistance II(-40%) 8s、CD18s. amplifier を 2 にすれば -60%、盾必須の条件なし
-- [x] 守護の咆哮 - Guardian's Roar: ⬆️敵のターゲットを自身へ / ↔️10秒 / 🔄15秒 / 🍖15 — 実装: AGGRO pull + Weakness 6s、CD27s
-- [x] 聖盾の加護 - Aegis Ward: ⬆️ダメージ吸収バリア 20% / ↔️6秒 / 🔄30秒 / 🍖18 / 💎聖印または高位巻物 — 実装: Absorption III+Resistance 15s、CD36s、protection_stone 消費
-- [~] 盾突撃 - Shield Charge: ⬇️対象をノックバック+スタン / ↔️3秒 / 🔄10秒 / 🍖10 — 実装: 前方 VELOCITY ダッシュのみ、対象へのスタン/ノックバックなし
-- [x] 城塞の号令 - Bastion Call: ⬆️範囲味方の防御力 +15% / ↔️8秒 / 🔄20秒 / 🍖15 — 実装: 範囲 Resistance I 15s、CD30s
-- [ ] 忍耐の壁 - Wall of Endurance: ⬆️障壁展開(耐久値付き) / ↔️10秒 / 🔄40秒 / 🍖13 / 💎鉄ブロック1 — 実装: 範囲 Resistance II 10s のみ(占位). 方針決定: 耐久値を持つ専用壁エンティティを召喚
-- [x] 鉄の抵抗 - Iron Resolve: ⬆️デバフ無効 / ↔️8秒 / 🔄20秒 / 🍖12 — 実装: Spell Engine `IMMUNITY` アクション(160tick、有害効果を無効化)で実装済み
-- [x] 楯の乱打 - Shield Barrage: ⬇️面前の敵に連続打撃+ノックバック / 🔄6秒 / 🍖8 — 実装: 範囲 DMG+kb、CD9s
-- [ ] 不屈の誓い - Vow of Indomitability: ⬆️致死ダメージを1度だけ耐える / ↔️1回 / 🔄100秒 / 🍖23 — 実装: Resistance II+火炎耐性 30s(占位). 方針決定: 不死のトーテム効果を再現(致死キャンセル+演出+バフ、バフ消費)
-- [ ] 覆い隠す盾 - Covering Shield: ⬆️背後の味方の被ダメージを50%代償 / ↔️6秒 / 🔄20秒 / 🍖15 — 実装: 範囲 Resistance+Absorption 8s(占位). 方針: ダメージイベントフックで50%を術者へ転嫁
-- [x] 地震槌 - Seismic Slam: ⬇️周囲の敵にダメージ+鈍足 / ↔️4秒 / 🔄10秒 / 🍖11 / 💎メイス装備必須 — 実装: 範囲 DMG+Slowness 3s+kb、CD15s. メイス必須条件なし
-- [x] 防戦結界 - Defensive Field: ⬆️範囲内味方の被ダメージ -15% / ↔️12秒 / 🔄40秒 / 🍖18 — 実装: 範囲 Resistance II 12s、CD36s(軽減率は -40% で仕様超過)
-- [~] 肉壁の咆哮 - Flesh Wall Roar: ⬆️自身の防御力 +25% / ↔️10秒 / 🔄30秒 / 🍖15 — 実装: AGGRO+Strength 10s. 防御バフでなく攻撃バフ
-- [x] 起死回生 - Second Wind: ⬆️体力を徐々に回復 / ↔️10秒 / 🔄50秒 / 🍖16 — 実装: HEAL+Regeneration、CD42s
-- [~] 断固たる防壁 - Unbreakable Bulwark: ⬆️被ダメージ -90%、移動不可 / ↔️6秒 / 🔄90秒 / 🍖30 — 実装: Resistance IV(-80%)+Regen+`spell_engine:immobilize` 6s、CD90s. 移動不可は実装済み、軽減率は -80% で -90% に未達
+- [x] 鉄壁の構え - Bulwark Stance: ⬆️被ダメージ -60% / ↔️8秒 / 🔄15秒 / 🍖12 / 💎盾装備必須 — 実装: Resistance III(-60%) 8s、CD15s. 盾装備必須は BCN `CASTING_ATTEMPT` 拒否フック(#cfb:required_shield)で実装
+- [x] 守護の咆哮 - Guardian's Roar: ⬆️敵のターゲットを自身へ / ↔️10秒 / 🔄15秒 / 🍖15 — 実装: AGGRO pull + Weakness 10s、CD15s
+- [x] 聖盾の加護 - Aegis Ward: ⬆️ダメージ吸収バリア 20% / ↔️6秒 / 🔄30秒 / 🍖18 / 💎聖印または高位巻物 — 実装: Absorption III+Resistance I 6s、CD30s、💎`#cfb:sigil_or_scroll`(healing_stone/soul_stone または各種巻物)消費
+- [~] 盾突撃 - Shield Charge: ⬇️対象をノックバック+スタン / ↔️3秒 / 🔄10秒 / 🍖10 — 実装: 前方 VELOCITY ダッシュのみ、対象へのスタン/ノックバックなし、CD10s
+- [x] 城塞の号令 - Bastion Call: ⬆️範囲味方の防御力 +15% / ↔️8秒 / 🔄20秒 / 🍖15 — 実装: 範囲 Resistance I(-20%、+15% の近似) 8s、CD20s
+- [x] 忍耐の壁 - Wall of Endurance: ⬆️障壁展開(耐久値付き) / ↔️10秒 / 🔄40秒 / 🍖13 / 💎鉄ブロック1 — 実装: CUSTOM impact → bcn:endurance_wall エンティティ召喚(HP60耐久, 3x2当たり判定で敵を物理遮断, 10秒消滅)、💎`minecraft:iron_block` 消費
+- [x] 鉄の抵抗 - Iron Resolve: ⬆️デバフ無効 / ↔️8秒 / 🔄20秒 / 🍖12 — 実装: Spell Engine `IMMUNITY` アクション(160tick、有害効果を無効化)、CD20s
+- [x] 楯の乱打 - Shield Barrage: ⬇️面前の敵に連続打撃+ノックバック / 🔄6秒 / 🍖8 — 実装: 範囲 DMG+kb、CD6s
+- [ ] 不屈の誓い - Vow of Indomitability: ⬆️致死ダメージを1度だけ耐える / ↔️1回 / 🔄100秒 / 🍖23 — 実装: Resistance II+火炎耐性 30s(占位)、CD100s. 方針決定: 不死のトーテム効果を再現(致死キャンセル+演出+バフ、バフ消費)
+- [ ] 覆い隠す盾 - Covering Shield: ⬆️背後の味方の被ダメージを50%代償 / ↔️6秒 / 🔄20秒 / 🍖15 — 実装: 範囲 Resistance+Absorption 6s(占位)、CD20s. 方針: ダメージイベントフックで50%を術者へ転嫁
+- [x] 地震槌 - Seismic Slam: ⬇️周囲の敵にダメージ+鈍足 / ↔️4秒 / 🔄10秒 / 🍖11 / 💎メイス装備必須 — 実装: 範囲 DMG+Slowness 4s+kb、CD10s. メイス装備必須は BCN フック(#cfb:required_mace)で実装
+- [x] 防戦結界 - Defensive Field: ⬆️範囲内味方の被ダメージ -15% / ↔️12秒 / 🔄40秒 / 🍖18 — 実装: 範囲 Resistance I(-20%、-15% の近似) 12s、CD40s
+- [x] 肉壁の咆哮 - Flesh Wall Roar: ⬆️自身の防御力 +25% / ↔️10秒 / 🔄30秒 / 🍖15 — 実装: AGGRO+Resistance I(-20%、防御 +25% の近似) 10s、CD30s
+- [x] 起死回生 - Second Wind: ⬆️体力を徐々に回復 / ↔️10秒 / 🔄50秒 / 🍖16 — 実装: HEAL+Regeneration 10s、CD50s
+- [x] 断固たる防壁 - Unbreakable Bulwark: ⬆️被ダメージ -90%、移動不可 / ↔️6秒 / 🔄90秒 / 🍖30 — 実装: Resistance IV(-80%)+Regen+`spell_engine:immobilize` 6s、CD90s. -90% は表現不能のため最寄りの -80%(amp3)を採用(amp4=-100% は完全無敵で過剰)
 
 ## 3. 暗殺者 - Assassin
 
@@ -58,28 +58,28 @@ docs/JOB_GUARDIAN.md、docs/JOB_ASSASSIN.md、docs/JOB_MAGE.md、docs/JOB_PALADI
 ### 3.1. パッシブスキル
 
 - [x] 影の歩法 - Shadow Step: 移動速度 T1 +3% / T2 +6% / T3 +9% / T4 +12% / T5 +15%
-- [ ] 急所の目 - Vital Eye: クリティカル発生率 T1 +2% / T2 +4% / T3 +6% / T4 +8% / T5 +10% — 実装: `luck` 占位(仕様外). 方針決定: 基礎クリ率 25% のランダムクリティカルを BCN 攻撃フックで実装、本パッシブで +2→10% 加算(実効 27→35%)
-- [~] 暗殺の間合い - Assassin's Measure: 背後攻撃力 T1 +4% / T2 +8% / T3 +12% / T4 +16% / T5 +20% — 実装: 常時 `attack_damage` で近似、背後判定なし
-- [ ] 沈黙の殺気 - Silent Killing Aura: 敵探知半径 T1 -4% / T2 -8% / T3 -12% / T4 -16% / T5 -20% — 実装: `armor_toughness` 占位(仕様外). 挑発の威圧と共通の探知距離係数フックで実装予定
+- [ ] 急所の目 - Vital Eye: クリティカル発生率 T1 +2% / T2 +4% / T3 +6% / T4 +8% / T5 +10% — 実装: `luck` 占位(仕様外、値は累積換算で正規化). 方針決定: 基礎クリ率 25% のランダムクリティカルを BCN 攻撃フックで実装、本パッシブで +2→10% 加算(実効 27→35%)
+- [~] 暗殺の間合い - Assassin's Measure: 背後攻撃力 T1 +4% / T2 +8% / T3 +12% / T4 +16% / T5 +20% — 実装: 常時 `attack_damage` 累積 +4→20% で近似、背後判定なし
+- [ ] 沈黙の殺気 - Silent Killing Aura: 敵探知半径 T1 -4% / T2 -8% / T3 -12% / T4 -16% / T5 -20% — 実装: `armor_toughness` 占位(仕様外、値は累積換算で正規化). 挑発の威圧と共通の探知距離係数フックで実装予定
 - [x] 軽業の体 - Acrobatic Body: 落下ダメージ T1 -6% / T2 -12% / T3 -18% / T4 -24% / T5 -30% — 実装: `fall_damage_multiplier` に差替え済み(累積積算で -6/-12/-18/-24/-30%)
 
 ### 3.2. アクティブスキル
 
-- [~] 煙幕 - Smoke Veil: ⬆️範囲味方をステルス化 / ↔️6秒 / 🔄30秒 / 🍖12 / 💎煙幕玉 — 実装: 敵へ Blindness+Slowness で近似、protection_stone 消費、CD24s
-- [x] 影縫い - Shadow Strike: ⬇️毒+出血付与 / ↔️5秒 / 🔄20秒 / 🍖15 / 💎短剣装備必須 — 実装: 背後 TELEPORT+DMG+`spell_engine:bleed`+Poison 5s、CD18s. 短剣必須条件は未実装
-- [x] ステルス - Stealth: ⬆️完全透明化 / ↔️8秒 / 🔄40秒 / 🍖17 — 実装: Invisibility+Speed 8s、CD36s
-- [~] 瞬刃 - Flash Blade: ⬇️接近+単体斬撃 / 🔄10秒 / 🍖9 — 実装: DMG のみ、接近移動なし、CD9s
-- [x] 影走り - Shadow Dash: ⬆️前方へ高速ダッシュ / 🔄8秒 / 🍖8 — 実装: VELOCITY 前方ダッシュ、CD7s
-- [~] 致命打 - Deathblow: ⬇️単体大ダメージ / 🔄40秒 / 🍖18 / 💎短剣装備必須 — 実装: DMG のみ、クリティカル確定機構なし、CD30s
-- [x] 麻痺針 - Paralytic Needle: ⬇️対象を麻痺(行動不能) / ↔️4秒 / 🔄25秒 / 🍖12 / 💎麻痺針1 — 実装: `spell_engine:stun` 4s+DMG+Poison で実装、CD21s、arcane_stone 消費
-- [~] 残像 - Afterimage: ⬆️敵の命中率低下 / ↔️6秒 / 🔄20秒 / 🍖12 — 実装: 自身に Speed+JumpBoost 8s. 敵命中低下の仕組みなし
-- [x] 闇遁 - Vanish: ⬆️即時透明化+移動 / ↔️3秒 / 🔄60秒 / 🍖17 — 実装: Invisibility 3s+VELOCITY、CD42s
-- [ ] 影分身 - Shadow Clone: ⬆️分身召喚(ダメージ分散) / ↔️8秒 / 🔄60秒 / 🍖22 — 実装: Villager スポーンの占位. 方針決定: 術者の GameProfile スキンを持つ人型デコイエンティティ(Villager はスキン非対応のためプレイヤーモデル)
-- [~] 断脚刃 - Hamstring: ⬇️移動速度 -40% / ↔️4秒 / 🔄15秒 / 🍖9 — 実装: Slowness II(-30%) 6s+DMG、CD12s. -40% は表現不可(amp1=-30%、amp2=-60%)
-- [~] 挑発の影 - Shadow Taunt: ⬇️対象のターゲットを攪乱 / ↔️6秒 / 🔄30秒 / 🍖12 — 実装: 範囲 AGGRO pull、CD27s
-- [~] 深淵の呼吸 - Abyssal Breath: ⬆️次回攻撃力 +50% / ↔️12秒 / 🔄40秒 / 🍖15 — 実装: Strength II+Speed 5s. 次回限定でなく時間バフ、CD24s
-- [x] 血痕の追跡 - Blood Trail: ⬆️対象をマーキング / ↔️15秒 / 🔄20秒 / 🍖6 — 実装: Glowing 15s、CD18s
-- [~] 影葬 - Shadow Burial: ⬇️単体超特大ダメージ / 🔄90秒 / 🍖30 / 💎伝説武器装備必須 — 実装: 単体 DMG+kb、CD108s. 伝説武器条件なし
+- [~] 煙幕 - Smoke Veil: ⬆️範囲味方をステルス化 / ↔️6秒 / 🔄30秒 / 🍖12 / 💎煙幕玉 — 実装: 敵へ Blindness+Slowness で近似、CD30s、💎煙幕玉は `minecraft:gunpowder` で近似(同名アイテムなし)
+- [x] 影縫い - Shadow Strike: ⬇️毒+出血付与 / ↔️5秒 / 🔄20秒 / 🍖15 / 💎短剣装備必須 — 実装: 背後 TELEPORT+DMG+`spell_engine:bleed`+Poison 5s、CD20s. 短剣装備必須は BCN フック(#cfb:required_dagger)で実装
+- [x] ステルス - Stealth: ⬆️完全透明化 / ↔️8秒 / 🔄40秒 / 🍖17 — 実装: Invisibility+Speed 8s、CD40s
+- [~] 瞬刃 - Flash Blade: ⬇️接近+単体斬撃 / 🔄10秒 / 🍖9 — 実装: DMG のみ、接近移動なし、CD10s
+- [x] 影走り - Shadow Dash: ⬆️前方へ高速ダッシュ / 🔄8秒 / 🍖8 — 実装: VELOCITY 前方ダッシュ、CD8s
+- [~] 致命打 - Deathblow: ⬇️単体大ダメージ / 🔄40秒 / 🍖18 / 💎短剣装備必須 — 実装: DMG のみ、クリティカル確定機構なし、CD40s. 短剣装備必須は BCN フックで実装
+- [x] 麻痺針 - Paralytic Needle: ⬇️対象を麻痺(行動不能) / ↔️4秒 / 🔄25秒 / 🍖12 / 💎麻痺針1 — 実装: `spell_engine:stun` 4s+DMG+Poison、CD25s、💎麻痺針は `minecraft:fermented_spider_eye` で近似(同名アイテムなし)
+- [~] 残像 - Afterimage: ⬆️敵の命中率低下 / ↔️6秒 / 🔄20秒 / 🍖12 — 実装: 自身に Speed+JumpBoost 6s、CD20s. 敵命中低下の仕組みなし
+- [x] 闇遁 - Vanish: ⬆️即時透明化+移動 / ↔️3秒 / 🔄60秒 / 🍖17 — 実装: Invisibility 3s+VELOCITY、CD60s
+- [ ] 影分身 - Shadow Clone: ⬆️分身召喚(ダメージ分散) / ↔️8秒 / 🔄60秒 / 🍖22 — 実装: Villager スポーン ttl8s+自身 Invisibility+Speed 8s(占位)、CD60s. 方針決定: 術者の GameProfile スキンを持つ人型デコイエンティティ
+- [x] 断脚刃 - Hamstring: ⬇️移動速度 -40% / ↔️4秒 / 🔄15秒 / 🍖9 — 実装: Slowness II(-30%、-40% の近似) 4s+DMG、CD15s. -40% は表現不能(amp2=-60% は過剰)
+- [~] 挑発の影 - Shadow Taunt: ⬇️対象のターゲットを攪乱 / ↔️6秒 / 🔄30秒 / 🍖12 — 実装: 範囲 AGGRO pull、CD30s
+- [~] 深淵の呼吸 - Abyssal Breath: ⬆️次回攻撃力 +50% / ↔️12秒 / 🔄40秒 / 🍖15 — 実装: Strength I+Speed 12s、CD40s. 次回限定でなく時間バフ
+- [x] 血痕の追跡 - Blood Trail: ⬆️対象をマーキング / ↔️15秒 / 🔄20秒 / 🍖6 — 実装: Glowing 15s、CD20s
+- [x] 影葬 - Shadow Burial: ⬇️単体超特大ダメージ / 🔄90秒 / 🍖30 / 💎伝説武器装備必須 — 実装: 単体 DMG+kb、CD90s. 伝説武器装備必須は BCN フック(#cfb:required_legendary_weapon = `rpg_series:loot_tier/tier_5_weapons`、Arsenal 固有武器)で実装
 
 ## 4. 魔道士 - Mage
 
@@ -87,29 +87,29 @@ docs/JOB_GUARDIAN.md、docs/JOB_ASSASSIN.md、docs/JOB_MAGE.md、docs/JOB_PALADI
 
 ### 4.1. パッシブスキル
 
-- [ ] 深き魔力 - Deep Mana: 隠し満腹度の最大値 T1 +6% / T2 +12% / T3 +18% / T4 +24% / T5 +30% — 実装: `luck` 2→10% 占位(仕様外). BCN mixin で食事時の saturation クランプを `foodLevel × (1+Tier係数)` に拡張する方式を採用
-- [ ] 魔力循環 - Mana Circulation: 術の満腹度消費 T1 -5% / T2 -10% / T3 -15% / T4 -20% / T5 -25% — 実装: `armor_toughness` 占位(仕様外). BCN でスペル exhaust コストを Tier に応じて割引するフックを実装予定
+- [x] 深き魔力 - Deep Mana: 隠し満腹度の最大値 T1 +6% / T2 +12% / T3 +18% / T4 +24% / T5 +30% — 実装: BCN mixin(FoodDataMixin)で saturation クランプを `1+0.06×Tier` に拡張済み. `luck` 占位報酬は残存
+- [x] 魔力循環 - Mana Circulation: 術の満腹度消費 T1 -5% / T2 -10% / T3 -15% / T4 -20% / T5 -25% — 実装: BCN `SpellCostDiscounts` で exhaust コストを Tier×5% 還元済み. `armor_toughness` 占位報酬は残存
 - [x] 術式強化 - Spell Amplification: 魔法攻撃力 T1 +4% / T2 +8% / T3 +12% / T4 +16% / T5 +20% — 実装: `spell_power:generic` に差替え済み
 - [x] 詠唱熟達 - Chanting Mastery: 術のクールダウン T1 -3% / T2 -6% / T3 -9% / T4 -12% / T5 -15% — 実装: `spell_power:haste` 属性(+3→15%)に差替え済み
 - [x] 属性適性 - Elemental Affinity: 属性術式の威力 T1 +4% / T2 +8% / T3 +12% / T4 +16% / T5 +20% — 実装: `spell_power:fire`+`frost`+`lightning` の3報酬に差替え済み、値も +4→20% に修正
 
 ### 4.2. アクティブスキル
 
-- [~] 属性爆発 - Elemental Burst: ⬇️火炎または雷撃の範囲爆発 / 🔄20秒 / 🍖満腹度18 / 💎杖または術式巻物 — 実装: 範囲 DMG+FIRE 5s、CD15s、fire_stone 消費. 雷撃バリアントなし
-- [x] 魔道加速 - Arcane Surge: ⬆️詠唱速度 +50% / ↔️8秒 / 🔄40秒 / 🍖満腹度18 — 実装: `spell_power:haste` 効果 8s に置換済み、CD30s. 増幅量は要チューニング
+- [~] 属性爆発 - Elemental Burst: ⬇️火炎または雷撃の範囲爆発 / 🔄20秒 / 🍖満腹度18 / 💎杖または術式巻物 — 実装: 範囲 DMG+FIRE 5s、CD20s、💎`#cfb:wand_or_scroll`(杖または術式巻物)消費. 雷撃バリアントなし
+- [x] 魔道加速 - Arcane Surge: ⬆️詠唱速度 +50% / ↔️8秒 / 🔄40秒 / 🍖満腹度18 — 実装: `spell_power:haste` X(+50%) 8s、CD40s
 - [x] 瞬間移動 - Blink: ⬆️前方へ瞬間移動 / 🔄12秒 / 🍖満腹度12 — 実装: TELEPORT FORWARD、CD12s
-- [x] 火炎弾 - Firebolt: ⬇️単体火炎ダメージ+火傷 / ↔️2秒 / 🔄4秒 / 🍖満腹度6 / 💎火炎ルーン1 — 実装: DMG+FIRE 2s、CD5s、fire_stone 消費
-- [x] 氷結弾 - Frostbolt: ⬇️単体凍結ダメージ+鈍足 / ↔️4秒 / 🔄10秒 / 🍖満腹度8 / 💎氷結ルーン1 — 実装: DMG+Slowness 4s、CD6s、frost_stone 消費
-- [x] 雷撃弾 - Shockbolt: ⬇️単体雷撃ダメージ+スタン / ↔️2秒 / 🔄12秒 / 🍖満腹度9 / 💎雷撃ルーン1 — 実装: DMG+`spell_engine:stun` 2s、CD7s、arcane_stone 消費
-- [ ] 魔力障壁 - Mana Shield: ⬆️被ダメージの30%を満腹度消費で相殺 / ↔️8秒 / 🔄20秒 / 🍖満腹度12 — 実装: Absorption III 10s(占位)、CD27s. 方針: ダメージフックで被弾の30%を exhaustion へ変換
-- [x] 範囲火炎 - Inferno Wave: ⬇️扇状範囲火炎ダメージ / 🔄15秒 / 🍖満腹度12 / 💎火炎ルーン2 — 実装: 範囲 DMG+FIRE 4s、CD12s、fire_stone 消費
-- [x] 氷結領域 - Frost Domain: ⬇️範囲内の敵に鈍足+継続凍結 / ↔️6秒 / 🔄25秒 / 🍖満腹度15 / 💎氷結ルーン2 — 実装: 範囲 Slowness III 8s+DMG、CD24s、frost_stone 消費
-- [~] 雷鎖 - Chain Lightning: ⬇️最大5体に連鎖雷撃 / 🔄20秒 / 🍖満腹度15 / 💎雷撃ルーン2 — 実装: 単体 DMG のみ、連鎖なし、CD18s、arcane_stone 消費
+- [x] 火炎弾 - Firebolt: ⬇️単体火炎ダメージ+火傷 / ↔️2秒 / 🔄4秒 / 🍖満腹度6 / 💎火炎ルーン1 — 実装: DMG+FIRE 2s、CD4s、💎`runes:fire_stone`
+- [x] 氷結弾 - Frostbolt: ⬇️単体凍結ダメージ+鈍足 / ↔️4秒 / 🔄10秒 / 🍖満腹度8 / 💎氷結ルーン1 — 実装: DMG+Slowness 4s、CD10s、💎`runes:frost_stone`
+- [x] 雷撃弾 - Shockbolt: ⬇️単体雷撃ダメージ+スタン / ↔️2秒 / 🔄12秒 / 🍖満腹度9 / 💎雷撃ルーン1 — 実装: DMG+`spell_engine:stun` 2s、CD12s、💎`runes:lightning_stone`(雷撃ルーン)
+- [x] 魔力障壁 - Mana Shield: ⬆️被ダメージの30%を満腹度消費で相殺 / ↔️8秒 / 🔄20秒 / 🍖満腹度12 — 実装: `bcn:mana_shield` 8s、CD20s. BCN mixin(LivingEntityMixin)で被ダメージ 30% を exhaustion 変換済み
+- [x] 範囲火炎 - Inferno Wave: ⬇️扇状範囲火炎ダメージ / 🔄15秒 / 🍖満腹度12 / 💎火炎ルーン2 — 実装: 範囲 DMG+FIRE 4s、CD15s、💎`runes:fire_stone`x2
+- [x] 氷結領域 - Frost Domain: ⬇️範囲内の敵に鈍足+継続凍結 / ↔️6秒 / 🔄25秒 / 🍖満腹度15 / 💎氷結ルーン2 — 実装: 範囲 Slowness II 6s+DMG、CD25s、💎`runes:frost_stone`x2
+- [~] 雷鎖 - Chain Lightning: ⬇️最大5体に連鎖雷撃 / 🔄20秒 / 🍖満腹度15 / 💎雷撃ルーン2 — 実装: 単体 DMG のみ、連鎖なし、CD20s、💎`runes:lightning_stone`x2
 - [x] 魔力鮮明 - Mana Flare: ⬇️周囲の敵に衝撃+ノックバック / 🔄15秒 / 🍖満腹度12 — 実装: DMG+kb+Glowing、CD15s
-- [ ] 術式保存 - Spell Cache: ⬆️次回術コスト0 / ↔️10秒 / 🔄90秒 / 🍖満腹度15 — 実装: Absorption II 12s(占位). 保留: コスト免除機構は後回し
-- [x] 属性同調 - Elemental Attunement: ⬆️属性術式威力 +30% / ↔️15秒 / 🔄90秒 / 🍖満腹度18 — 実装: `spell_power:fire`/`frost`/`lightning` 効果 15s に置換済み、CD42s. 増幅量は要チューニング
-- [~] 重力操作 - Gravity Well: ⬇️範囲内の敵を吸い寄せ+移動封じ / ↔️6秒 / 🔄30秒 / 🍖満腹度18 / 💎高位術式巻物 — 実装: Slowness III+Levitation+`spell_engine:immobilize`、CD30s、arcane_stone 消費. 移動封じは実装、物理的な吸い寄せは未実装
-- [~] 終末術式 - Final Incantation: ⬇️超広範囲属性大爆発 / 🔄120秒 / 🍖満腹度35 / 💎高位術式巻物3 — 実装: 範囲 DMG+Slowness、CD120s、arcane_stone 消費. 属性爆発演出なし
+- [ ] 術式保存 - Spell Cache: ⬆️次回術コスト0 / ↔️10秒 / 🔄90秒 / 🍖満腹度15 — 実装: Absorption II 10s(占位)、CD90s. 保留: コスト免除機構は後回し
+- [x] 属性同調 - Elemental Attunement: ⬆️属性術式威力 +30% / ↔️15秒 / 🔄90秒 / 🍖満腹度18 — 実装: `spell_power:fire`/`frost`/`lightning` III(+30%) 15s、CD90s
+- [~] 重力操作 - Gravity Well: ⬇️範囲内の敵を吸い寄せ+移動封じ / ↔️6秒 / 🔄30秒 / 🍖満腹度18 / 💎高位術式巻物 — 実装: Slowness III+Levitation 2s+`spell_engine:immobilize` 6s、CD30s、💎`#cfb:high_tier_scroll` 消費. 物理的な吸い寄せは未実装
+- [~] 終末術式 - Final Incantation: ⬇️超広範囲属性大爆発 / 🔄120秒 / 🍖満腹度35 / 💎高位術式巻物3 — 実装: 範囲 DMG+Slowness、CD120s、💎`#cfb:high_tier_scroll`x3. 属性爆発演出なし
 
 ## 5. 聖職者 - Paladin
 
@@ -117,39 +117,39 @@ docs/JOB_GUARDIAN.md、docs/JOB_ASSASSIN.md、docs/JOB_MAGE.md、docs/JOB_PALADI
 
 ### 5.1. パッシブスキル
 
-- [ ] 聖なる結界 - Holy Barrier: 受回復効果 T1 +4% / T2 +8% / T3 +12% / T4 +16% / T5 +20% — 実装: `armor_toughness` 占位(仕様外). BCN で回復適用時に Tier 分を増幅するフックを実装予定
-- [ ] 信仰の耐性 - Faith Resilience: 状態異常耐性 T1 +5% / T2 +10% / T3 +15% / T4 +20% / T5 +25% — 実装: `knockback_resistance` 占位(仕様外). BCN で有害効果付与を確率または時間割引で抑止するフックを実装予定
-- [ ] 慈悲の供給 - Merciful Supply: 満腹度消耗 T1 -3% / T2 -6% / T3 -9% / T4 -12% / T5 -15% — 実装: `luck` 占位(仕様外). BCN で exhaustion 蓄積を割引するフックを実装予定
+- [ ] 聖なる結界 - Holy Barrier: 受回復効果 T1 +4% / T2 +8% / T3 +12% / T4 +16% / T5 +20% — 実装: `armor_toughness` 占位(仕様外、値は累積換算で正規化). BCN で回復適用時に Tier 分を増幅するフックを実装予定
+- [ ] 信仰の耐性 - Faith Resilience: 状態異常耐性 T1 +5% / T2 +10% / T3 +15% / T4 +20% / T5 +25% — 実装: `knockback_resistance` 占位(仕様外、値は累積換算で正規化). BCN で有害効果付与を確率または時間割引で抑止するフックを実装予定
+- [x] 慈悲の供給 - Merciful Supply: 満腹度消耗 T1 -3% / T2 -6% / T3 -9% / T4 -12% / T5 -15% — 実装: BCN mixin(PlayerMixin)で exhaustion 蓄積を Tier×3% 割引済み. `luck` 占位報酬は残存
 - [x] 回復術式熟達 - Healing Mastery: 回復量 T1 +5% / T2 +10% / T3 +15% / T4 +20% / T5 +25% — 実装: `spell_power:healing` に差替え済み
-- [ ] 清らかな息吹 - Pure Breath: 範囲味方の自然回復 T1 +2%/s / T2 +4%/s / T3 +6%/s / T4 +8%/s / T5 +10%/s — 実装: `luck` 占位(仕様外). BCN で周囲味方へ定期回復を配るオーラ処理を実装予定
+- [ ] 清らかな息吹 - Pure Breath: 範囲味方の自然回復 T1 +2%/s / T2 +4%/s / T3 +6%/s / T4 +8%/s / T5 +10%/s — 実装: `luck` 占位(仕様外、値は累積換算で正規化). BCN で周囲味方へ定期回復を配るオーラ処理を実装予定
 
 ### 5.2. アクティブスキル
 
-- [x] 即時回復 - Heal: ⬆️単体または範囲の即時体力回復 / 🔄8秒 / 🍖満腹度9 / 💎聖印または術式巻物 — 実装: HEAL 係数1.5、CD9s、healing_stone 消費
-- [~] 祝福 - Blessing: ⬆️攻撃力、防御力 +20% / ↔️12秒 / 🔄40秒 / 🍖満腹度15 — 実装: Strength+Luck 20s、CD36s. 防御バフが luck 占位
-- [x] 聖域の展開 - Sanctuary: ⬆️範囲内味方に継続回復 / ↔️10秒 / 🔄50秒 / 🍖満腹度18 / 💎高位術式巻物 — 実装: 範囲 Regen+Resistance 15s、CD54s、healing_stone 消費
-- [x] 浄化 - Purify: ⬆️対象のデバフ全解除 / 🔄20秒 / 🍖満腹度12 — 実装: HEAL+Regen+`STATUS_EFFECT.remove`(selector ALL、有害のみ)でデバフ解除を実装済み
-- [x] 迅速回復 - Quick Mend: ⬆️対象の体力を少し回復 / 🔄4秒 / 🍖満腹度6 — 実装: HEAL 係数0.8、CD5s、healing_stone 消費
-- [~] 鼓舞の祈祷 - Rallying Prayer: ⬆️移動速度、攻撃速度 +15% / ↔️12秒 / 🔄25秒 / 🍖満腹度12 — 実装: Speed+Strength 12s、CD24s. Strength は攻撃速度でなくダメージ
-- [~] 守護光 - Ward of Light: ⬆️次回被ダメージ 1 回無効 / ↔️10秒 / 🔄30秒 / 🍖満腹度15 — 実装: Absorption III+Resistance 10s で近似、CD27s. 1 回無効化ではない
-- [~] 聖別 - Consecrate: ⬇️範囲内アンデッドに継続ダメージ / ↔️8秒 / 🔄30秒 / 🍖満腹度15 — 実装: 範囲 DMG+HEAL、CD27s. アンデッド限定でない
-- [x] 力の賛歌 - Hymn of Might: ⬆️範囲内味方の攻撃力 +20% / ↔️10秒 / 🔄30秒 / 🍖満腹度15 — 実装: 範囲 Strength II 15s、CD36s
-- [x] 治癒の輪 - Circle of Healing: ⬆️範囲内全味方を即時回復 / 🔄40秒 / 🍖満腹度18 — 実装: 範囲 HEAL 係数2.0+Regen、CD30s、healing_stone 消費
-- [x] 再生の誓い - Vow of Regeneration: ⬆️対象に継続回復 / ↔️20秒 / 🔄30秒 / 🍖満腹度12 — 実装: Regeneration 20s、CD18s
-- [ ] 苦痛の代償 - Martyr's Bond: ⬆️対象の被ダメージを50%代償 / ↔️6秒 / 🔄30秒 / 🍖満腹度18 — 実装: HEAL+Resistance(占位). 方針: 覆い隠す盾と共通のダメージ転嫁フック
-- [x] 信仰の爆発 - Faith Eruption: ⬇️周囲の敵に聖別ダメージ+ノックバック / 🔄20秒 / 🍖満腹度15 — 実装: 範囲 DMG+kb+HEAL、CD21s
-- [ ] 魂の安寧 - Soul Repose: ⬆️倒れた味方を復活 / 🔄90秒 / 🍖満腹度24 / 💎高位術式巻物2 — 実装: HEAL 係数4.0+Regen(占位). 方針決定: 対象リスポーン後に死亡座標へ TP、ドロップ品を削除してインベントリを復元
-- [x] 大聖域 - Grand Sanctuary: ⬆️広域継続回復+防御強化 / ↔️20秒 / 🔄120秒 / 🍖満腹度32 / 💎高位術式巻物3 — 実装: 範囲 HEAL 係数3.0+Regen II+Resistance 20s、CD108s、healing_stone 消費
+- [x] 即時回復 - Heal: ⬆️単体または範囲の即時体力回復 / 🔄8秒 / 🍖満腹度9 / 💎聖印または術式巻物 — 実装: HEAL 係数1.5、CD8s、💎`#cfb:sigil_or_scroll`
+- [x] 祝福 - Blessing: ⬆️攻撃力、防御力 +20% / ↔️12秒 / 🔄40秒 / 🍖満腹度15 — 実装: Strength I+Resistance I 12s(+20% の近似)、CD40s
+- [x] 聖域の展開 - Sanctuary: ⬆️範囲内味方に継続回復 / ↔️10秒 / 🔄50秒 / 🍖満腹度18 / 💎高位術式巻物 — 実装: 範囲 Regen+Resistance 10s、CD50s、💎`#cfb:high_tier_scroll`
+- [x] 浄化 - Purify: ⬆️対象のデバフ全解除 / 🔄20秒 / 🍖満腹度12 — 実装: HEAL+Regen+`STATUS_EFFECT.remove`(selector ALL、有害のみ)、CD20s
+- [x] 迅速回復 - Quick Mend: ⬆️対象の体力を少し回復 / 🔄4秒 / 🍖満腹度6 — 実装: HEAL 係数0.8、CD4s(仕様に 💎 なしのため item コスト撤廃)
+- [x] 鼓舞の祈祷 - Rallying Prayer: ⬆️移動速度、攻撃速度 +15% / ↔️12秒 / 🔄25秒 / 🍖満腹度12 — 実装: Speed I(+20% 移動)+Haste I(+10% 攻撃速度) 12s、CD25s. +15% の近似
+- [~] 守護光 - Ward of Light: ⬆️次回被ダメージ 1 回無効 / ↔️10秒 / 🔄30秒 / 🍖満腹度15 — 実装: Absorption III+Resistance 10s、CD30s. 1 回無効化ではない
+- [~] 聖別 - Consecrate: ⬇️範囲内アンデッドに継続ダメージ / ↔️8秒 / 🔄30秒 / 🍖満腹度15 — 実装: 範囲 DMG+HEAL、CD30s. アンデッド限定でない
+- [x] 力の賛歌 - Hymn of Might: ⬆️範囲内味方の攻撃力 +20% / ↔️10秒 / 🔄30秒 / 🍖満腹度15 — 実装: 範囲 Strength I 10s、CD30s
+- [x] 治癒の輪 - Circle of Healing: ⬆️範囲内全味方を即時回復 / 🔄40秒 / 🍖満腹度18 — 実装: 範囲 HEAL 係数2.0+Regen、CD40s
+- [x] 再生の誓い - Vow of Regeneration: ⬆️対象に継続回復 / ↔️20秒 / 🔄30秒 / 🍖満腹度12 — 実装: Regeneration 20s、CD30s
+- [ ] 苦痛の代償 - Martyr's Bond: ⬆️対象の被ダメージを50%代償 / ↔️6秒 / 🔄30秒 / 🍖満腹度18 — 実装: HEAL+Resistance 6s(占位)、CD30s. 方針: 覆い隠す盾と共通のダメージ転嫁フック
+- [x] 信仰の爆発 - Faith Eruption: ⬇️周囲の敵に聖別ダメージ+ノックバック / 🔄20秒 / 🍖満腹度15 — 実装: 範囲 DMG+kb+HEAL、CD20s
+- [ ] 魂の安寧 - Soul Repose: ⬆️倒れた味方を復活 / 🔄90秒 / 🍖満腹度24 / 💎高位術式巻物2 — 実装: HEAL 係数4.0+Regen(占位)、CD90s、💎`#cfb:high_tier_scroll`x2. 方針決定: 対象リスポーン後に死亡座標へ TP、ドロップ品を削除してインベントリを復元
+- [x] 大聖域 - Grand Sanctuary: ⬆️広域継続回復+防御強化 / ↔️20秒 / 🔄120秒 / 🍖満腹度32 / 💎高位術式巻物3 — 実装: 範囲 HEAL 係数3.0+Regen II+Resistance 20s、CD120s、💎`#cfb:high_tier_scroll`x3
 
 ## 6. 進捗サマリ
 
 | 職業 | パッシブ | アクティブ | 計 |
 |---|---|---|---|
-| Guardian | x3 / ~1 / 未1 | x8 / ~4 / 未3 | x11 / ~5 / 未4 |
-| Assassin | x2 / ~1 / 未2 | x6 / ~8 / 未1 | x8 / ~9 / 未3 |
-| Mage | x3 / 未2 | x9 / ~4 / 未2 | x12 / ~4 / 未4 |
-| Paladin | x1 / 未4 | x9 / ~4 / 未2 | x10 / ~4 / 未6 |
-| 合計 | x9 / ~2 / 未9 | x32 / ~20 / 未8 | x41 / ~22 / 未17 |
+| Guardian | x3 / ~1 / 未1 | x11 / ~1 / 未3 | x14 / ~2 / 未4 |
+| Assassin | x2 / ~1 / 未2 | x8 / ~6 / 未1 | x10 / ~7 / 未3 |
+| Mage | x5 | x10 / ~4 / 未1 | x15 / ~4 / 未1 |
+| Paladin | x2 / 未3 | x11 / ~2 / 未2 | x13 / ~2 / 未5 |
+| 合計 | x12 / ~2 / 未6 | x40 / ~13 / 未7 | x52 / ~15 / 未13 |
 
 ## 7. 設計論点の状態
 
@@ -165,5 +165,5 @@ docs/JOB_GUARDIAN.md、docs/JOB_ASSASSIN.md、docs/JOB_MAGE.md、docs/JOB_PALADI
    * 術式保存: 保留(コスト免除は後回し、現行は Absorption 占位)
 5. クリティカル制御 — 方針決定. パック共通で基礎クリ率 25% のランダムクリティカルを BCN 攻撃フックで実装. 急所の目は +2→10% 加算、致命打は強制クリティカル化. 術系は `spell_power:critical_chance` 属性が別途存在
 6. ~~占位属性の差替え~~ — 解決済み. 術式強化→`spell_power:generic`、詠唱熟達→`spell_power:haste`、属性適性→`spell_power:fire/frost/lightning`、回復術式熟達→`spell_power:healing`、軽業の体→`fall_damage_multiplier` に全て差替え完了
-7. BCN カスタム実装が必要な残件 — サチュレーション上限拡張(深き魔力)、スペルコスト割引(魔力循環)、満腹度消耗割引(慈悲の供給)、ダメージ→満腹度変換(魔力障壁)、受回復増幅(聖なる結界)、範囲オーラ回復(清らかな息吹)、探知距離係数(威圧、殺気)、近接クリティカル(急所の目、致命打)、および 4 の特殊機構
-8. 数値チューニング — `x` 付きでも CD、効果時間、増幅量が仕様とずれているものが多数ある. 実装完了後に一括調整が必要
+7. BCN カスタム実装が必要な残件 — 受回復増幅(聖なる結界)、範囲オーラ回復(清らかな息吹)、探知距離係数(威圧、殺気)、近接クリティカル(急所の目、致命打)、状態異常耐性(信仰の耐性)、および 4 の特殊機構. 実装済み: 深き魔力、魔力循環、慈悲の供給、魔力障壁、装備必須判定(盾/短剣/メイス/伝説武器)
+8. ~~数値チューニング~~ — 解決済み. 全 60 スペルの CD、効果時間、増幅量を仕様値へ一括調整済み. 表現不能な値は最寄り近似で各行に明記
