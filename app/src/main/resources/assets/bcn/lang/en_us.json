@@ -294,7 +294,7 @@
   "item.bcn.gate_quartz_or": "Quartz Gate OR",
   "effect.bcn.mana_shield": "Mana Shield",
   "spell.cfb.mage_mana_shield.name": "Mana Shield",
-  "spell.cfb.mage_mana_shield.description": "For 8 seconds, 30% of incoming damage is absorbed and paid for with hunger.",
+  "spell.cfb.mage_mana_shield.description": "For 8 seconds, 30%% of incoming damage is absorbed and paid for with hunger.",
   "entity.bcn.endurance_wall": "Wall of Endurance",
   "entity.bcn.shadow_clone": "Shadow Clone",
   "effect.bcn.indomitability": "Vow of Indomitability",
@@ -358,5 +358,8 @@
   "spell.cfb.paladin_regen.name": "Vow of Regeneration",
   "spell.cfb.paladin_repose.name": "Soul Repose",
   "spell.cfb.paladin_sanctuary.name": "Sanctuary",
-  "spell.cfb.paladin_ward.name": "Ward of Light"
+  "spell.cfb.paladin_ward.name": "Ward of Light",
+  "effect.bcn.covering_shield": "Covering Shield",
+  "effect.bcn.martyrs_bond": "Martyr's Bond",
+  "effect.bcn.deathblow": "Deathblow"
 }
