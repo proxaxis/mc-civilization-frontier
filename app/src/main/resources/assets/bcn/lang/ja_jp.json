@@ -299,6 +299,7 @@
   "entity.bcn.shadow_clone": "影分身",
   "effect.bcn.indomitability": "不屈の誓い",
   "effect.bcn.soul_repose": "魂の安寧",
+  "effect.bcn.spell_cache": "術式保存",
   "effect.bcn.shadow_clone": "影分身",
   "spell.cfb.assassin_abyss.name": "深淵の呼吸 - Abyssal Breath",
   "spell.cfb.assassin_afterimage.name": "残像 - Afterimage",
@@ -361,5 +362,9 @@
   "spell.cfb.paladin_ward.name": "守護光 - Ward of Light",
   "effect.bcn.covering_shield": "覆い隠す盾",
   "effect.bcn.martyrs_bond": "苦痛の代償",
-  "effect.bcn.deathblow": "致命打"
+  "effect.bcn.deathblow": "致命打",
+  "effect.bcn.abyssal_breath": "深淵の呼吸",
+  "effect.bcn.ward": "守護光",
+  "effect.bcn.afterimage": "残像",
+  "effect.bcn.consecrate": "聖別"
 }

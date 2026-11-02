@@ -26,6 +26,22 @@
     "impacts": [
         {
             "action": {
+                "type": "VELOCITY",
+                "apply_to_caster": true,
+                "velocity": {
+                    "frame": "LOOK",
+                    "push": {
+                        "x": 0,
+                        "y": 0.2,
+                        "z": 1.8
+                    },
+                    "reset_velocity": false,
+                    "intent": "HELPFUL"
+                }
+            }
+        },
+        {
+            "action": {
                 "type": "DAMAGE",
                 "damage": {
                     "spell_power_coefficient": 1.0,

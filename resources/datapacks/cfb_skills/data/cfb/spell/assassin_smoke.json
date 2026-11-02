@@ -29,6 +29,16 @@
             "action": {
                 "type": "STATUS_EFFECT",
                 "status_effect": {
+                    "effect_id": "minecraft:invisibility",
+                    "duration": 6.0,
+                    "amplifier": 0
+                }
+            }
+        },
+        {
+            "action": {
+                "type": "STATUS_EFFECT",
+                "status_effect": {
                     "effect_id": "minecraft:blindness",
                     "duration": 6.0,
                     "amplifier": 0

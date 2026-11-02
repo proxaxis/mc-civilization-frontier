@@ -20,17 +20,44 @@
     "target": {
         "type": "AREA",
         "area": {
-            "range": 6.0,
+            "range": 12.0,
             "include_caster": true
         }
     },
     "impacts": [
         {
+            "school": "spell_power:fire",
             "action": {
                 "type": "DAMAGE",
                 "damage": {
-                    "spell_power_coefficient": 5.0,
+                    "spell_power_coefficient": 2.0,
                     "knockback": 1.5
+                }
+            }
+        },
+        {
+            "school": "spell_power:frost",
+            "action": {
+                "type": "DAMAGE",
+                "damage": {
+                    "spell_power_coefficient": 2.0
+                }
+            }
+        },
+        {
+            "school": "spell_power:lightning",
+            "action": {
+                "type": "DAMAGE",
+                "damage": {
+                    "spell_power_coefficient": 2.0
+                }
+            }
+        },
+        {
+            "action": {
+                "type": "FIRE",
+                "fire": {
+                    "duration": 6.0
                 }
             }
         },

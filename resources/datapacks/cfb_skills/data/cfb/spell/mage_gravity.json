@@ -27,31 +27,9 @@
     "impacts": [
         {
             "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "minecraft:slowness",
-                    "duration": 6.0,
-                    "amplifier": 2
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "minecraft:levitation",
-                    "duration": 2.0,
-                    "amplifier": 0
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "spell_engine:immobilize",
-                    "duration": 6.0,
-                    "amplifier": 0
+                "type": "CUSTOM",
+                "custom": {
+                    "handler": "bcn:gravity_well"
                 }
             }
         }

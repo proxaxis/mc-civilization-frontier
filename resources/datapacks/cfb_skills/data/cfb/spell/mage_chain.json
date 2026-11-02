@@ -32,6 +32,14 @@
                     "knockback": 0.3
                 }
             }
+        },
+        {
+            "action": {
+                "type": "CUSTOM",
+                "custom": {
+                    "handler": "bcn:chain_lightning"
+                }
+            }
         }
     ],
     "cost": {

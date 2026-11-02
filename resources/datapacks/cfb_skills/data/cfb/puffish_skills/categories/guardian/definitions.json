@@ -312,7 +312,7 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "minecraft:armor_toughness",
+     "attribute": "minecraft:luck",
      "value": 0.06,
      "operation": "multiply_total"
     }
@@ -332,7 +332,7 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "minecraft:armor_toughness",
+     "attribute": "minecraft:luck",
      "value": 0.0566038,
      "operation": "multiply_total"
     }
@@ -352,7 +352,7 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "minecraft:armor_toughness",
+     "attribute": "minecraft:luck",
      "value": 0.0535714,
      "operation": "multiply_total"
     }
@@ -372,7 +372,7 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "minecraft:armor_toughness",
+     "attribute": "minecraft:luck",
      "value": 0.0508475,
      "operation": "multiply_total"
     }
@@ -392,7 +392,7 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "minecraft:armor_toughness",
+     "attribute": "minecraft:luck",
      "value": 0.0483871,
      "operation": "multiply_total"
     }

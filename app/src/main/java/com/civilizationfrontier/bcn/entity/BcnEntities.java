@@ -45,6 +45,12 @@ public final class BcnEntities {
 					.clientTrackingRange(10)
 					.updateInterval(2)
 					.noSave());
+	public static final EntityType<GravityWellEntity> GRAVITY_WELL = register("gravity_well",
+			EntityType.Builder.<GravityWellEntity>of(GravityWellEntity::new, MobCategory.MISC)
+					.sized(0.4F, 0.4F)
+					.clientTrackingRange(10)
+					.updateInterval(2)
+					.noSave());
 
 	private static <T extends Entity> EntityType<T> register(String name, EntityType.Builder<T> builder) {
 		ResourceKey<EntityType<?>> key = ResourceKey.create(Registries.ENTITY_TYPE, Bcn.id(name));
@@ -62,5 +68,7 @@ public final class BcnEntities {
 				.register(ENDURANCE_WALL, EnduranceWallEntity.createWallAttributes());
 		net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry
 				.register(SHADOW_CLONE, ShadowCloneEntity.createCloneAttributes());
+		net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry
+				.register(GRAVITY_WELL, GravityWellEntity.createWellAttributes());
 	}
 }

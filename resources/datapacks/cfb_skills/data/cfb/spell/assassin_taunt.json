@@ -27,9 +27,9 @@
     "impacts": [
         {
             "action": {
-                "type": "AGGRO",
-                "aggro": {
-                    "pull": true
+                "type": "CUSTOM",
+                "custom": {
+                    "handler": "bcn:taunt"
                 }
             }
         }

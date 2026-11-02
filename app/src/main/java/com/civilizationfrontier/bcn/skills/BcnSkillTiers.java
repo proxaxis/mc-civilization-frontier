@@ -44,6 +44,14 @@ public final class BcnSkillTiers {
 		return tier(player, "assassin", "eye_lv");
 	}
 
+	public static int greatshieldTier(Player player) {
+		return tier(player, "guardian", "shield_lv");
+	}
+
+	public static int measureTier(Player player) {
+		return tier(player, "assassin", "measure_lv");
+	}
+
 	public static int holyBarrierTier(Player player) {
 		return tier(player, "paladin", "barrier_lv");
 	}

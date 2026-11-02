@@ -57,5 +57,69 @@ final class SpellMechanicImpacts {
 					}
 					return new SpellHandlers.ImpactResult(true, false);
 				});
+
+		// 深淵の呼吸 - Abyssal Breath: 術者に次の近接攻撃 ×1.5 フラグを付与.
+		SpellHandlers.registerCustomImpact(Bcn.id("abyssal_breath"),
+				(spell, power, caster, target, context) -> {
+					if (caster instanceof ServerPlayer player) {
+						BcnCombatHooks.applyAbyssalBreath(player);
+					}
+					return new SpellHandlers.ImpactResult(true, false);
+				});
+
+		// 守護光 - Ward of Light: 対象に次の被弾 1 回無効フラグを付与.
+		SpellHandlers.registerCustomImpact(Bcn.id("ward"),
+				(spell, power, caster, target, context) -> {
+					if (target instanceof net.minecraft.world.entity.LivingEntity living) {
+						BcnCombatHooks.applyWard(living);
+					}
+					return new SpellHandlers.ImpactResult(true, false);
+				});
+
+		// 残像 - Afterimage: 術者に被弾 30% 回避フラグを付与.
+		SpellHandlers.registerCustomImpact(Bcn.id("afterimage"),
+				(spell, power, caster, target, context) -> {
+					if (caster instanceof ServerPlayer player) {
+						BcnCombatHooks.applyAfterimage(player);
+					}
+					return new SpellHandlers.ImpactResult(true, false);
+				});
+
+		// 盾突撃 - Shield Charge: ダッシュ経路の敵へ DMG+ノックバック+スタンを予約.
+		SpellHandlers.registerCustomImpact(Bcn.id("shield_charge"),
+				(spell, power, caster, target, context) -> {
+					BcnSpecialMechanics.shieldCharge(caster, power.nonCriticalValue());
+					return new SpellHandlers.ImpactResult(true, false);
+				});
+
+		// 雷鎖 - Chain Lightning: 命中体から未ヒット敵へ最大 5 体連鎖.
+		SpellHandlers.registerCustomImpact(Bcn.id("chain_lightning"),
+				(spell, power, caster, target, context) -> {
+					BcnSpecialMechanics.chainLightning(caster, target,
+							power.nonCriticalValue());
+					return new SpellHandlers.ImpactResult(true, false);
+				});
+
+		// 重力操作 - Gravity Well: 井戸エンティティ召喚+術者以外へ移動封じ.
+		SpellHandlers.registerCustomImpact(Bcn.id("gravity_well"),
+				(spell, power, caster, target, context) -> {
+					BcnSpecialMechanics.spawnGravityWell(caster);
+					BcnSpecialMechanics.applyImmobilize(caster, target);
+					return new SpellHandlers.ImpactResult(true, false);
+				});
+
+		// 挑発の影 - Shadow Taunt: 対象 Mob のターゲットを攪乱.
+		SpellHandlers.registerCustomImpact(Bcn.id("taunt"),
+				(spell, power, caster, target, context) -> {
+					BcnSpecialMechanics.applyTaunt(caster, target);
+					return new SpellHandlers.ImpactResult(true, false);
+				});
+
+		// 聖別 - Consecrate: 対象がアンデッドの場合のみ DoT を付与.
+		SpellHandlers.registerCustomImpact(Bcn.id("consecrate"),
+				(spell, power, caster, target, context) -> {
+					return new SpellHandlers.ImpactResult(
+							BcnSpecialMechanics.applyConsecrate(target), false);
+				});
 	}
 }

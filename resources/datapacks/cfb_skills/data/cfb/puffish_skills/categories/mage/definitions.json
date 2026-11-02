@@ -828,6 +828,12 @@
     "data": {
      "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_burst\"],pool:\"wizards:spell_scroll/arcane\"}]"
     }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_burst_lightning\"],pool:\"wizards:spell_scroll/arcane\"}]"
+    }
    }
   ]
  },

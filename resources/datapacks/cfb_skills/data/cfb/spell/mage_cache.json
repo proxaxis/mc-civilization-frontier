@@ -25,15 +25,16 @@
             "action": {
                 "type": "STATUS_EFFECT",
                 "status_effect": {
-                    "effect_id": "minecraft:absorption",
+                    "effect_id": "bcn:spell_cache",
                     "duration": 10.0,
-                    "amplifier": 1
+                    "amplifier": 0,
+                    "show_particles": false
                 }
             }
         }
     ],
     "cost": {
-        "exhaust": 3.6,
+        "exhaust": 6.0,
         "cooldown": {
             "group": "weapon",
             "duration": 90,

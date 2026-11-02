@@ -1132,17 +1132,108 @@
 
 ## task-110 BCN 探知半径・オーラ機構 (威圧/殺気/清らかな息吹)
 
-* 結果: 3 機構すべて実装し `gradle build` 成功 (実機検証は docker 操作禁止のため未実施). IMPLEMENTATION.md の該当 3 行を `[x]` 化、進捗サマリと設計論点 2/7 も更新
+* 結果: 3 機構すべて実装し `gradle build` 成功、testserver (RCON) で実機検証済み. IMPLEMENTATION.md の該当 3 行を `[x]` 化、進捗サマリと設計論点 2/7 も更新
 * 実装:
   * `mixin/TargetingConditionsMixin` — `TargetingConditions.test(ServerLevel,LivingEntity,LivingEntity)` 内の `LivingEntity.distanceToSqr(DDD)` 呼出を Redirect. `isCombat` かつターゲットがプレイヤーの時のみ、距離を `max(0, dist - 2m×presenceTier) / (1 - 0.04×auraTier)` へ変換 → 実効探知半径は `(1-0.04×auraTier)×max(follow_range×可視率,2) + 2m×presenceTier`. 合成ルール: 殺気の乗算割引を基礎半径へ先に、威圧の加算メートルを後に適用 (非戦闘条件は除外)
   * `skills/BcnPassiveAuras` — `ServerTickEvents.END_SERVER_TICK` で 20tick 毎に稼働. 各 breath 保持者の周囲 8m (同一ディメンション, 生存, 非スペクテイター) の全プレイヤー (保持者自身を含む) へ、対象自身の最大体力の 2%×Tier を `heal`. 重複オーラは対象単位で最大 Tier のみ適用し加算しない
-  * 解釈の確定: 「自然回復 +X%/s」は対象の最大体力 X%/s を直接回復する常時オーラとし、バニラ自然回復の加速ではなく独立回復. 半径は 8m
+  * 解釈の確定: "自然回復 +X%/s" は対象の最大体力 X%/s を直接回復する常時オーラとし、バニラ自然回復の加速ではなく独立回復. 半径は 8m
   * `BuildCraftNeo` に `BcnPassiveAuras.init()` を登録、`bcn.mixins.json` に `TargetingConditionsMixin` を追加、`BcnSkillTiers` に presence/aura/breath Tier 取得を追加 (puffish 未存在時は 0)
 * 判明したこと:
   * 26.3 (mojmap) の敵対 Mob 探知は `NearestAttackableTargetGoal` が `TargetingConditions.forCombat().range(getFollowRange())` を組み `test()` で評価する経路. ターゲット距離判定は `distSqr > max(range×getVisibilityPercent,2)^2` の 1 箇所のみで、ここを潰せば取得・維持の両経路に効く
   * プレイヤー走査 (`ServerEntityGetter.getNearestPlayer` → `getNearestEntity(List,…)`) は全プレイヤー列挙で AABB 事前フィルタが無いため、威圧の +Xm 延長が探知ボックスでクリップされない. 非プレイヤー経路 (`getEntitiesOfClass`) には follow_range の AABB 事前フィルタがあるが本パッシブの対象はプレイヤーのみ
   * `getVisibilityPercent` (スニーク/不可視の可視率) は range 側の乗算なので、殺気割引は可視率低下後の半径に掛かり、威圧加算はその外側で機能する (ステルス系との相性はこの順序で自然に成立)
+* 実機検証 (testserver RCON + carpet fake player + `/bcn_tier` デバッグコマンド):
+  * 挑発の威圧: follow_range 32-38 のゾンビが 40m 先の威圧 T5 保持者へ向かった (基礎半径を超える距離での発見を確認、威圧所持者が先に狙われる挙動)
+  * 沈黙の殺気: 柵囲いゾンビ (follow_range 34.57) が 31m の殺気 T5 保持者を評価し続けても捕捉しない (31/0.8=38.75 > 34.57 で距離判定が遮断されることをフックログと無挙動で確認)
+  * 清らかな息吹: breath T5 保持者の HP が毎秒 +2 (最大体力 20 の 10%/s) で回復することを確認
 * 未解決・要判断:
-  * 実機検証は未実施 (docker 操作・サーバ再起動禁止の指示). `/bcn_tier <category> <base> <tier>` デバッグコマンドで Tier を強制して検証可能
   * 威圧の +Xm は可視率乗算後の半径に対する加算のため、スニーク/不可視中も +Xm は有効. 「探知されやすい」仕様と整合するが解釈の余地あり
   * aura T5 で割引係数は 0.8 が下限 (係数が 0 以下にはならない設計)
+
+## task-115 スキル残件 C 群 (スペル JSON のみで完結)
+
+* 結果: 4 件すべてスペル JSON + puffish 報酬の差分のみで仕様へ近似、IMPLEMENTATION.md の該当行を `[x]` 化 (煙幕、瞬刃、属性爆発、終末術式). Java 変更なし、全 65 JSON がパース成功
+* 変更点:
+  * C-1 属性爆発: `spell/mage_burst_lightning.json` を新設 (school `spell_power:lightning`、範囲 DMG 係数 2.5+kb 1.0+`spell_engine:stun` 1s、mage_burst と同コスト/CD/💎). `puffish_skills/categories/mage/definitions.json` の `burst` 報酬に 2 本目の command 報酬を追加し `cfb:mage_burst`+`cfb:mage_burst_lightning` の 2 巻物配布へ
+  * C-2 煙幕: `assassin_smoke.json` に `minecraft:invisibility` 6s impact を先頭追加. 敵向け Blindness 6s+Slowness 4s は補助として併記維持、💎gunpowder と CD30s は据置
+  * C-3 瞬刃: `assassin_flash.json` に VELOCITY impact (`frame: LOOK`, push z1.8/y0.2, `apply_to_caster: true`, intent HELPFUL) を DMG の前に追加. AIM 命中で術者が視線前方へ突進し斬撃が入る構成
+  * C-4 終末術式: `mage_final.json` の半径 6→12m、単一 DMG 係数 5.0 を fire/frost/lightning の 3 属性 DMG (impact 毎に `school` 指定、各係数 2.0) へ分解、kb 1.5 は先頭のみ. FIRE 6s を追加、Slowness II 5s、CD120s、💎`#cfb:high_tier_scroll`x3 は据置
+* 判明したこと:
+  * Spell Engine は impact 毎に intent (HELPFUL/HARMFUL) を推論し `EntityRelations.actionAllowed` で対象を選別する (`SpellImpacts`/`SpellIntents` を javap で確認). STATUS_EFFECT は `MobEffect.isBeneficial()` で分岐するため、invisibility は味方+術者のみ、blindness/slowness は敵のみに届く — 煙幕の敵味方併記がスキーマ上で成立
+  * `Impact.Action.apply_to_caster: true` は impact の対象を術者へ差し替え intent 選別をスキップする (wizards `arcane_blast.json` 等でも使用). AIM スペルでも術者への VELOCITY 付与が JSON のみで書ける
+  * `Impact.school` フィールドが存在し impact 単位で school 上書き可能 — 終末術式の 3 属性 DMG はこれで実現 (top-level school は arcane のままフォールバック)
+  * `TargetCondition` は health_percent/entity_type/entity_predicate のみで味方/敵の直接条件は無い — 味方絞りは intent 推論に依存する設計
+* 未解決、要判断:
+  * 瞬刃の突進は対象目前への厳密 TP ではなく LOOK 前方プッシュの近似で、AIM 命中時のみ発火 (空振りでは突進しない). 厳密 TP が必要なら `bcn:flash_blade` CUSTOM impact への切替余地あり
+  * mage_burst_lightning の雷撃質感は stun 1s で近似 (落雷召喚は JSON のみでは表現困難). 実機での挙動 (巻物 2 連配布、apply_to_caster 突進量、3 属性 DMG の耐性処理) は未検証
+
+## task-116 術式保存 (Spell Cache) の方針決定と実装
+
+* 結果: 案 A を採用し実装. `gradle build` 成功、jar を `resources/mods/bcn-0.1.0.jar` へ再配置. IMPLEMENTATION.md の該当行を `[x]` 化、進捗サマリと設計論点 4/7 も更新
+* 変更点:
+  * `mixin/SpellAmmoMixin` 新設 — `Ammo.ammoForSpell` の HEAD 注入で、`bcn:spell_cache` フラグ保有中は `Ammo.Result(satisfied=true, consume=0, sources=空)` を返し cost.item の要求と消費を両方免除 (クリエイティブ `instabuild` と同じ Result 形状)
+  * `skills/BcnSpecialMechanics` — `bcn:spell_cache` 効果を登録 (色 0x4fc3f7)、クラス javadoc に機構 E を追記
+  * `skills/SpellCostDiscounts` — COST_CONSUME ハンドラを拡張. フラグ保有中は exhaust を全額還元 (魔力循環の 5%/Tier 還元と排他、キャッシュ優先) してフラグ消費
+  * `mage_cache.json` — 占位の Absorption II を `bcn:spell_cache` 10s (amp 0, 粒子なし) に置換. exhaust は 🍖15 相当の 6.0 へ調整 (メイジの支配的換算比 0.4、frost_domain/chain と同一)
+  * `bcn.mixins.json` に `SpellAmmoMixin` 登録、lang (en/ja) に `effect.bcn.spell_cache`、`textures/mob_effect/spell_cache.png` (18x18) を追加
+* 判明したこと:
+  * `SpellCost.consume` は cooldown 付与 → `causeFoodExhaustion` → durability → `Ammo.consume` → COST_CONSUME 発火の順. イベントは消費後通知のみでキャンセル不能なため、item 免除は消費前の `Ammo.ammoForSpell` 側を潰す必要がある
+  * `ammoForSpell` は `SpellCasting.attempt` (開始時チェック) と `SpellExecution.performSpell` (release 時チェック+consume 用 Result 生成) の 2 経路で呼ばれる. HEAD で Result を差し替えれば MISSING_ITEM 失敗と実消費の両方を一度に回避できる
+  * `Ammo.consume` は `result.consume() > 0` の時だけ sources を走査するので、`consume=0` の Result を返せば何も減らない
+  * `spell_engine:spell_infinity` エンチャント経路も同じ Result 形状を返す (id に "arrow" を含む場合はバニラ infinity) — 武器への恒久 enchant より mixin の方が安全
+* 未解決・要判断:
+  * 実機検証は未実施 (testserver の cfb_skills datapack 状況による). ビルドとバイトコード解析による機構確認のみ
+  * フラグは「保有中の最初のキャスト」で必ず消費される (コストが 0 の術でも消費). mage_cache 自身をフラグ中に再キャストするとそのキャストも無料になるが、CD 90s vs フラグ 10s で実質発生しない
+  * フラグ中に詠唱開始し release 時に失効した場合、attempt は免除済みでも release 時の再チェックで MISSING_ITEM になり得る — 仕様の「フラグ有効中のみコスト 0」と整合する挙動として許容
+
+## task-113 BCN スキル残件 A 群 (フラグ+被弾フック系 5 件)
+
+* 結果: 5 機構すべて実装し `gradle build` 成功. IMPLEMENTATION.md の該当 5 行を `[x]` 化、進捗サマリと設計論点 4/7 も更新
+* 実装:
+  * `skills/BcnCombatHooks` — `bcn:abyssal_breath` (240t) / `bcn:ward` (200t) / `bcn:afterimage` (120t) の MobEffect フラグを追加登録し、攻撃側補正 (`applyOutgoingMeleeBonus`) と被弾側防御 (`shouldNegateIncoming` / `applyBlockingReduction`) を実装
+  * `mixin/LivingEntityMixin` — hurtServer に先頭キャンセル Inject (ward/afterimage の完全無効化) と ModifyVariable 2 本 (近接ボーナス、盾構え軽減) を追加. 既存の mana_shield/meleeCrit 変換と逐次併存
+  * `skills/SpellMechanicImpacts` — CUSTOM impact `bcn:abyssal_breath` (術者) / `bcn:ward` (AIM 対象 LivingEntity) / `bcn:afterimage` (術者) を登録
+  * `skills/BcnSkillTiers` — `greatshieldTier` (guardian/shield_lv) と `measureTier` (assassin/measure_lv) を追加
+* 各スキル:
+  * 巨盾の心得: 保持者が `isBlocking` (盾構え) 中の被ダメージを 6%×Tier 減算. 常時 armor_toughness 占位は無条件防御で仕様と乖離するため `luck` 占位へ差替え (definitions.json)
+  * 暗殺の間合い: PLAYER_ATTACK 被弾で被害者の水平視線と被害者→術者ベクトルの内積<0 なら背後と判定し +4%×Tier (覆い隠す盾と同型の半球判定). 常時 attack_damage 占位は `luck` 占位へ差替え
+  * 深淵の呼吸: `bcn:abyssal_breath` 12s フラグ保有中の次の近接攻撃を ×1.5 にしてフラグ消費 (致命打と同型). スペル JSON の Strength+Speed 占位を撤去し CUSTOM impact に置換
+  * 守護光: `bcn:ward` 10s フラグ保有中の最初の被弾 1 回を hurtServer 先頭で無効化してフラグ消費 (SHIELD_BLOCK 音でフィードバック). Absorption+Resistance 占位を撤去
+  * 残像: `bcn:afterimage` 6s フラグ保有中の被弾を 30% で完全回避 (ENDERMAN_TELEPORT 音). 敵命中低下の近似として方式 a (回避率) を採用 — 被弾側で完結し Blindness 散布より体感が近い. Speed+JumpBoost 占位を撤去
+* 判断と選択:
+  * 残像の方式選択は (a) 回避率方式を採用. (b) Blindness 散布は範囲敵への継続デバフが必要で実装が重く、術者視点の "攻撃が当たらない" 体感は (a) が忠実
+  * 巨盾/暗殺の占位属性は `luck` への差替えとした (報酬枠は残して Tier 表示と整合、無条件の戦闘バフのみ除去). 空報酬化は puffish スキーマ検証のリスクがあるため回避
+  * 守護光/残像の無効化はダメージ種別を問わず全被弾が対象 (飢餓ダメージでもフラグ消費). 仕様通り "次回被ダメージ 1 回" の字面を採用
+  * 深淵の呼吸は PLAYER_ATTACK (プレイヤー近接) のみで消費 — 致命打と同じ判定系
+* アセット: `textures/mob_effect/` に abyssal_breath/ward/afterimage の 18x18 アイコン、lang (en/ja) に効果名を追加
+* 未解決、要判断:
+  * 実機検証は未実施 (ビルド成功のみ). 特に `isBlocking` 中の被弾経路、背後内積判定の体感、回避音の過度さは要実機確認
+  * 残像 30% は仮値 — "命中率低下" の強さは要チューニング
+  * app 同梱のスペル JSON (`app/src/main/resources/data/cfb/spell/`) は旧スナップショットのまま未同期 (task-109 以降の慣例に倣い datapack 側のみ更新)
+
+## task-114 BCN スキル残件 B 群 (CUSTOM impact 系 5 件)
+
+* 結果: 5 機構すべて実装し `gradle build` 成功. IMPLEMENTATION.md の該当 5 行を `[x]` 化、進捗サマリ (全 80 件 x) と設計論点 4/7 も更新
+* 実装:
+  * `entity/GravityWellEntity` — 新規. 不可視, 無敵, NoAI の Mob 派生エンティティ (0.4x0.4). 6 秒生存し tick 毎に半径 6m の敵 (Enemy またはターゲット保持 Mob) へ中心方向 velocity を付与、`needsSync` で同期、REVERSE_PORTAL 粒子で吸込み演出
+  * `entity/BcnEntities` — `bcn:gravity_well` EntityType 登録 + 属性登録. `client/BcnClient` — Robot と同型の無描画 renderer を登録
+  * `skills/BcnSpecialMechanics` — `bcn:consecrate` DoT 効果 (HARMFUL, 20tick 毎に magic 2.0) 登録. `ServerTickEvents.END_SERVER_TICK` で盾突撃の着弾解決と挑発のターゲット強制を駆動. `spell_engine:stun`/`immobilize` は `BuiltInRegistries.MOB_EFFECT` 遅延解決 (未導入時 null で no-op)
+  * `skills/SpellMechanicImpacts` — CUSTOM impact `bcn:shield_charge` / `bcn:chain_lightning` / `bcn:gravity_well` / `bcn:taunt` / `bcn:consecrate` を登録
+  * スペル JSON — guardian_charge に VELOCITY ダッシュ維持で CUSTOM 追加, mage_chain は初撃 DMG 維持で CUSTOM 追加, mage_gravity は Slowness+Levitation+immobilize 占位を CUSTOM へ置換 (immobilize はコード側で術者以外へ付与), assassin_taunt は AGGRO pull を CUSTOM へ置換, paladin_consecrate は範囲 DMG+HEAL を CUSTOM へ置換
+* 各スキルの機構:
+  * 盾突撃: impact 時に発進点を記録し +10tick で発進点→現在位置線分 2m 内の敵へ `mobAttack` DMG (4+power×0.5) + 突撃方向ノックバック + `spell_engine:stun` 60t. ダッシュ本体は JSON VELOCITY (z=1.6 LOOK frame) が担う
+  * 雷鎖: 初撃は JSON DAMAGE (係数 1.5). impact は命中体から 5m 内の未ヒット敵を最寄り順にたどり初撃含む最大 5 体へ `indirectMagic` DMG (max(2, power)) + `setVisualOnly(true)` の LightningBolt を各対象位置へ召喚 (ダメージ, 引火なしの演出)
+  * 重力操作: AREA impact は対象毎に呼ばれるため `WELL_DEDUP` (術者×gameTime) で tick 単位の重複召喚を抑止し、術者前方 4m (水平視線) へ井戸を 1 個だけ召喚. 術者以外の全対象へ `spell_engine:immobilize` 120t をコード付与 (include_caster=true でも術者の自縛を回避)
+  * 挑発の影: 対象 Mob を `TAUNTED` へ 6 秒 (120t) 登録し、8m 内の最寄り別 Mob へリターゲット (不在なら null). 毎 tick の enforce が AI の再取得を上書きして攪乱を維持
+  * 聖別: `target.getType().builtInRegistryHolder().is(EntityTypeTags.UNDEAD)` でアンデッドのみへ `bcn:consecrate` 160t 付与 (非アンデッドやプレイヤーは除外). ImpactResult.success に適用可否を反映
+* 判明したこと:
+  * 26.3 では EntityType 定数は `net.minecraft.world.entity.EntityTypes` へ分離 (`EntityTypes.LIGHTNING_BOLT`)、`hurtMarked` は `needsSync` へ改名、`setInvulnerable` は `setPermanentlyInvulnerable`
+  * AREA target は `TargetHelper.targetsFromArea(caster, …)` で術者中心、include_caster=true で術者自身も対象に追加される — CUSTOM impact は対象毎に発火するため単発スポーン系は dedup が必須
+  * `MobEffect.applyEffectTick(ServerLevel, LivingEntity, int)` を override すれば poison 型の周期 DoT をカスタム効果で書ける (shouldApplyEffectTickThisTick で周期制御)
+* アセット: `textures/mob_effect/consecrate.png` (18x18), lang (en/ja) に `effect.bcn.consecrate` 追加
+* 未解決、要判断:
+  * 実機検証は未実施 (ビルド成功のみ). 特に重力井戸の引き強度 0.12/tick、突撃の判定遅延 10tick、挑発の毎 tick setTarget 上書きの副作用 (goalSelector との競合) は要実機確認
+  * 挑発の攪乱先は Mob のみ (プレイヤーは選ばない). Brain 系 Mob (piglin 等) では setTarget が効かない可能性あり
+  * 聖別のダメージ源は `damageSources().magic()` で術者帰属なし (効果 tick 内で術者参照不可のため). キルログ, 経験値帰属への影響は許容
+  * 連鎖稲妻は visual-only LightningBolt のため実ダメージ, 引火, 雷変化 (クリーパー帯電等) は発生しない — 演出仕様として採用
+  * app 同梱のスペル JSON (app/src/main/resources/data/cfb/spell/) は旧スナップショットのまま未同期 (task-113 と同じ慣例で datapack 側のみ更新)

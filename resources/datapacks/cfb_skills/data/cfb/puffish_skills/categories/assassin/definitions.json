@@ -212,7 +212,7 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "minecraft:attack_damage",
+     "attribute": "minecraft:luck",
      "value": 0.04,
      "operation": "multiply_total"
     }
@@ -232,7 +232,7 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "minecraft:attack_damage",
+     "attribute": "minecraft:luck",
      "value": 0.0384615,
      "operation": "multiply_total"
     }
@@ -252,7 +252,7 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "minecraft:attack_damage",
+     "attribute": "minecraft:luck",
      "value": 0.037037,
      "operation": "multiply_total"
     }
@@ -272,7 +272,7 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "minecraft:attack_damage",
+     "attribute": "minecraft:luck",
      "value": 0.0357143,
      "operation": "multiply_total"
     }
@@ -292,7 +292,7 @@
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "minecraft:attack_damage",
+     "attribute": "minecraft:luck",
      "value": 0.0344828,
      "operation": "multiply_total"
     }

@@ -33,6 +33,12 @@ import net.minecraft.world.phys.Vec3;
  * C. 受回復増幅: heal() (LivingEntityMixin) で聖なる結界 Tier ×4% を増幅.
  * D. 状態異常耐性: addEffect() (LivingEntityMixin) で信仰の耐性 Tier ×5% を
  *    持続時間割引として適用し、即効系/超短時間効果は同確率でキャンセルする.
+ * E. 攻撃側近接補正: 深淵の呼吸フラグ (bcn:abyssal_breath) 保有中の次の近接攻撃を
+ *    ×1.5 にしてフラグ消費、暗殺の間合い Tier 保有者の背後近接を +4%×Tier 増幅
+ *    (覆い隠す盾と同じ水平半球判定).
+ * F. 被弾側防御補正: 守護光フラグ (bcn:ward) は最初の被弾 1 回を無効化して消費、
+ *    残像フラグ (bcn:afterimage) は保有中の被弾を 30% で完全回避、
+ *    巨盾の心得 Tier 保有者が盾構え中 (isBlocking) なら被ダメージを 6%×Tier 減算.
  */
 public final class BcnCombatHooks {
 	/** 基礎クリティカル率(パック共通). */
@@ -53,10 +59,27 @@ public final class BcnCombatHooks {
 	private static final int BOND_TICKS = 120;
 	/** 致命打フラグの持続(次の近接攻撃まで待機). */
 	private static final int DEATHBLOW_TICKS = 400;
+	/** 深淵の呼吸フラグの持続(スペル ↔️12 秒). */
+	private static final int ABYSS_TICKS = 240;
+	/** 深淵の呼吸の次回攻撃倍率(仕様 +50%). */
+	private static final float ABYSS_DAMAGE_MULT = 1.5f;
+	/** 守護光フラグの持続(スペル ↔️10 秒). */
+	private static final int WARD_TICKS = 200;
+	/** 残像フラグの持続(スペル ↔️6 秒). */
+	private static final int AFTERIMAGE_TICKS = 120;
+	/** 残像の完全回避確率(敵命中率低下の近似). */
+	private static final double AFTERIMAGE_DODGE = 0.30;
+	/** 暗殺の間合い 1 Tier あたりの背後攻撃ボーナス. */
+	private static final float BACKSTAB_PER_TIER = 0.04f;
+	/** 巨盾の心得 1 Tier あたりの盾構え中被ダメージ減算. */
+	private static final float SHIELD_GUARD_PER_TIER = 0.06f;
 
 	public static Holder<MobEffect> COVERING_SHIELD;
 	public static Holder<MobEffect> MARTYRS_BOND;
 	public static Holder<MobEffect> DEATHBLOW;
+	public static Holder<MobEffect> ABYSSAL_BREATH;
+	public static Holder<MobEffect> WARD;
+	public static Holder<MobEffect> AFTERIMAGE;
 
 	/** 苦痛の代償: 対象 UUID → 術者と期限. */
 	private static final Map<UUID, Bond> BONDS = new HashMap<>();
@@ -70,6 +93,9 @@ public final class BcnCombatHooks {
 		COVERING_SHIELD = registerEffect("covering_shield", 0x5f7f8f);
 		MARTYRS_BOND = registerEffect("martyrs_bond", 0xb85f6e);
 		DEATHBLOW = registerEffect("deathblow", 0xd8d8e8);
+		ABYSSAL_BREATH = registerEffect("abyssal_breath", 0x4a1d5c);
+		WARD = registerEffect("ward", 0xf5e29f);
+		AFTERIMAGE = registerEffect("afterimage", 0x8f8fb8);
 
 		ServerLivingEntityEvents.AFTER_DAMAGE.register(BcnCombatHooks::onAfterDamage);
 	}
@@ -108,6 +134,92 @@ public final class BcnCombatHooks {
 	/** 致命打フラグを術者へ付与する(spell impact から呼ばれる). */
 	public static void applyDeathblow(ServerPlayer caster) {
 		caster.addEffect(new MobEffectInstance(DEATHBLOW, DEATHBLOW_TICKS, 0));
+	}
+
+	// ---- E. 攻撃側近接補正 (hurtServer の amount 書き換えから呼ばれる) ----
+
+	/**
+	 * 深淵の呼吸: フラグ保有者の次の近接攻撃を ×1.5 にしてフラグを消費する.
+	 * 暗殺の間合い: 被害者の背後(水平視線の逆半球)からの近接を +4%×Tier 増幅する.
+	 */
+	public static float applyOutgoingMeleeBonus(LivingEntity victim, DamageSource source,
+			float amount) {
+		if (amount <= 0.0f || !source.is(DamageTypes.PLAYER_ATTACK)
+				|| !(source.getEntity() instanceof ServerPlayer attacker)) {
+			return amount;
+		}
+		if (ABYSSAL_BREATH != null && attacker.hasEffect(ABYSSAL_BREATH)) {
+			attacker.removeEffect(ABYSSAL_BREATH);
+			amount *= ABYSS_DAMAGE_MULT;
+		}
+		int tier = BcnSkillTiers.measureTier(attacker);
+		if (tier > 0 && isBehind(victim, attacker)) {
+			amount *= 1.0f + BACKSTAB_PER_TIER * tier;
+		}
+		return amount;
+	}
+
+	/** 被害者の水平視線ベクトルと被害者→攻撃者ベクトルの内積が負なら背後. */
+	private static boolean isBehind(LivingEntity victim, LivingEntity attacker) {
+		Vec3 look = victim.getLookAngle();
+		double dx = attacker.getX() - victim.getX();
+		double dz = attacker.getZ() - victim.getZ();
+		return dx * look.x + dz * look.z < 0.0;
+	}
+
+	/** 深淵の呼吸フラグを術者へ付与する(spell impact から呼ばれる). */
+	public static void applyAbyssalBreath(ServerPlayer caster) {
+		caster.addEffect(new MobEffectInstance(ABYSSAL_BREATH, ABYSS_TICKS, 0));
+	}
+
+	// ---- F. 被弾側防御補正 (hurtServer の先頭キャンセル/量書き換えから呼ばれる) ----
+
+	/**
+	 * 守護光: フラグ保有者の最初の被弾を無効化してフラグを消費する.
+	 * 残像: フラグ保有中の被弾を 30% で完全回避する(敵命中率低下の近似).
+	 * 無効化または回避すべき被弾なら真を返す.
+	 */
+	public static boolean shouldNegateIncoming(LivingEntity entity, float amount) {
+		if (amount <= 0.0f) {
+			return false;
+		}
+		if (WARD != null && entity.hasEffect(WARD)) {
+			entity.removeEffect(WARD);
+			entity.level().playSound(null, entity.getX(), entity.getY(), entity.getZ(),
+					SoundEvents.SHIELD_BLOCK, entity.getSoundSource(), 1.0f, 1.0f);
+			return true;
+		}
+		if (AFTERIMAGE != null && entity.hasEffect(AFTERIMAGE)
+				&& entity.getRandom().nextDouble() < AFTERIMAGE_DODGE) {
+			entity.level().playSound(null, entity.getX(), entity.getY(), entity.getZ(),
+					SoundEvents.ENDERMAN_TELEPORT, entity.getSoundSource(), 1.0f, 1.0f);
+			return true;
+		}
+		return false;
+	}
+
+	/**
+	 * 巨盾の心得: 盾構え中 (isBlocking) の被ダメージを 6%×Tier 減算する.
+	 * バニラの盾防御で 0 になる被弾はそもそもここを通っても効果が変わらず、
+	 * 盾で防げない種類の被弾(魔法/爆発等)への軽減として機能する.
+	 */
+	public static float applyBlockingReduction(LivingEntity entity, float amount) {
+		if (amount <= 0.0f || !(entity instanceof ServerPlayer player)
+				|| !player.isBlocking()) {
+			return amount;
+		}
+		int tier = BcnSkillTiers.greatshieldTier(player);
+		return tier > 0 ? amount * (1.0f - SHIELD_GUARD_PER_TIER * tier) : amount;
+	}
+
+	/** 守護光フラグを対象へ付与する(spell impact から呼ばれる). */
+	public static void applyWard(LivingEntity target) {
+		target.addEffect(new MobEffectInstance(WARD, WARD_TICKS, 0));
+	}
+
+	/** 残像フラグを術者へ付与する(spell impact から呼ばれる). */
+	public static void applyAfterimage(ServerPlayer caster) {
+		caster.addEffect(new MobEffectInstance(AFTERIMAGE, AFTERIMAGE_TICKS, 0));
 	}
 
 	// ---- B. ダメージ肩代わり ----

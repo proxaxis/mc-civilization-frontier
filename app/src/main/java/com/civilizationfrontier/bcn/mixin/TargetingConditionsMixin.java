@@ -40,9 +40,6 @@ public abstract class TargetingConditionsMixin {
 		}
 		int presence = BcnSkillTiers.presenceTier(player);
 		int aura = BcnSkillTiers.auraTier(player);
-		System.err.println("[BCN-DEBUG] detect " + attacker.getType() + " -> "
-				+ player.getName().getString() + " dist=" + Math.sqrt(distSqr)
-				+ " presence=" + presence + " aura=" + aura);
 		if (presence <= 0 && aura <= 0) {
 			return distSqr;
 		}

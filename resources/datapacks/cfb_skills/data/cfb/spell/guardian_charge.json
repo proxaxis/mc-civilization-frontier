@@ -35,6 +35,14 @@
                     "intent": "HELPFUL"
                 }
             }
+        },
+        {
+            "action": {
+                "type": "CUSTOM",
+                "custom": {
+                    "handler": "bcn:shield_charge"
+                }
+            }
         }
     ],
     "cost": {

@@ -299,6 +299,7 @@
   "entity.bcn.shadow_clone": "Shadow Clone",
   "effect.bcn.indomitability": "Vow of Indomitability",
   "effect.bcn.soul_repose": "Soul Repose",
+  "effect.bcn.spell_cache": "Spell Cache",
   "effect.bcn.shadow_clone": "Shadow Clone",
   "spell.cfb.assassin_abyss.name": "Abyssal Breath",
   "spell.cfb.assassin_afterimage.name": "Afterimage",
@@ -361,5 +362,9 @@
   "spell.cfb.paladin_ward.name": "Ward of Light",
   "effect.bcn.covering_shield": "Covering Shield",
   "effect.bcn.martyrs_bond": "Martyr's Bond",
-  "effect.bcn.deathblow": "Deathblow"
+  "effect.bcn.deathblow": "Deathblow",
+  "effect.bcn.abyssal_breath": "Abyssal Breath",
+  "effect.bcn.ward": "Ward of Light",
+  "effect.bcn.afterimage": "Afterimage",
+  "effect.bcn.consecrate": "Consecrate"
 }

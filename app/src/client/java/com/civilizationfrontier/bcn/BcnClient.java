@@ -43,6 +43,14 @@ public final class BcnClient implements ClientModInitializer {
                 com.civilizationfrontier.bcn.client.EnduranceWallRenderer::createLayer);
         EntityRendererRegistry.register(BcnEntities.SHADOW_CLONE,
                 com.civilizationfrontier.bcn.client.ShadowCloneRenderer::new);
+        EntityRendererRegistry.register(BcnEntities.GRAVITY_WELL,
+                context -> new net.minecraft.client.renderer.entity.EntityRenderer<com.civilizationfrontier.bcn.entity.GravityWellEntity,
+                        net.minecraft.client.renderer.entity.state.EntityRenderState>(context) {
+                    @Override
+                    public net.minecraft.client.renderer.entity.state.EntityRenderState createRenderState() {
+                        return new net.minecraft.client.renderer.entity.state.EntityRenderState();
+                    }
+                });
         EntityRendererRegistry.register(BcnEntities.ROBOT,
                 context -> new net.minecraft.client.renderer.entity.EntityRenderer<com.civilizationfrontier.bcn.entity.RobotEntity,
                         net.minecraft.client.renderer.entity.state.EntityRenderState>(context) {

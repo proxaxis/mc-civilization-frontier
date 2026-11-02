@@ -27,21 +27,9 @@
     "impacts": [
         {
             "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "minecraft:absorption",
-                    "duration": 10.0,
-                    "amplifier": 2
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "minecraft:resistance",
-                    "duration": 10.0,
-                    "amplifier": 0
+                "type": "CUSTOM",
+                "custom": {
+                    "handler": "bcn:ward"
                 }
             }
         }
