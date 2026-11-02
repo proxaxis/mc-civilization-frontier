@@ -1,48 +1,48 @@
 {
-  "school": "spell_power:arcane",
-  "range": 16.0,
-  "tier": 3,
-  "group": "cfb_mage",
-  "learn": {},
-  "active": {
-    "cast": {
-      "duration": 0.5,
-      "animation": {
-        "id": "spell_engine:one_handed_projectile_charge"
-      }
-    }
-  },
-  "release": {
-    "animation": {
-      "id": "spell_engine:one_handed_projectile_release"
-    }
-  },
-  "target": {
-    "type": "AIM",
-    "aim": {
-      "sticky": true
-    }
-  },
-  "impacts": [
-    {
-      "action": {
-        "type": "DAMAGE",
-        "damage": {
-          "spell_power_coefficient": 1.5,
-          "knockback": 0.3
+    "school": "spell_power:arcane",
+    "range": 16.0,
+    "tier": 3,
+    "group": "cfb_mage",
+    "learn": {},
+    "active": {
+        "cast": {
+            "duration": 0.5,
+            "animation": {
+                "id": "spell_engine:one_handed_projectile_charge"
+            }
         }
-      }
-    }
-  ],
-  "cost": {
-    "exhaust": 2.0,
-    "cooldown": {
-      "group": "weapon",
-      "duration": 18,
-      "proportional": true
     },
-    "item": {
-      "id": "runes:arcane_stone"
+    "release": {
+        "animation": {
+            "id": "spell_engine:one_handed_projectile_release"
+        }
+    },
+    "target": {
+        "type": "AIM",
+        "aim": {
+            "sticky": true
+        }
+    },
+    "impacts": [
+        {
+            "action": {
+                "type": "DAMAGE",
+                "damage": {
+                    "spell_power_coefficient": 1.5,
+                    "knockback": 0.3
+                }
+            }
+        }
+    ],
+    "cost": {
+        "exhaust": 6.0,
+        "cooldown": {
+            "group": "weapon",
+            "duration": 18,
+            "proportional": true
+        },
+        "item": {
+            "id": "runes:arcane_stone"
+        }
     }
-  }
 }

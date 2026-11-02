@@ -1,60 +1,60 @@
 {
-  "school": "spell_power:healing",
-  "range": 16.0,
-  "tier": 4,
-  "group": "cfb_paladin",
-  "learn": {},
-  "active": {
-    "cast": {
-      "duration": 1.0,
-      "animation": {
-        "id": "spell_engine:one_handed_area_charge"
-      }
-    }
-  },
-  "release": {
-    "animation": {
-      "id": "spell_engine:one_handed_area_release"
-    }
-  },
-  "target": {
-    "type": "AREA",
-    "area": {
-      "range": 6.0,
-      "include_caster": true
-    }
-  },
-  "impacts": [
-    {
-      "action": {
-        "type": "STATUS_EFFECT",
-        "status_effect": {
-          "effect_id": "minecraft:regeneration",
-          "duration": 15.0,
-          "amplifier": 0
+    "school": "spell_power:healing",
+    "range": 16.0,
+    "tier": 4,
+    "group": "cfb_paladin",
+    "learn": {},
+    "active": {
+        "cast": {
+            "duration": 1.0,
+            "animation": {
+                "id": "spell_engine:one_handed_area_charge"
+            }
         }
-      }
     },
-    {
-      "action": {
-        "type": "STATUS_EFFECT",
-        "status_effect": {
-          "effect_id": "minecraft:resistance",
-          "duration": 15.0,
-          "amplifier": 0
+    "release": {
+        "animation": {
+            "id": "spell_engine:one_handed_area_release"
         }
-      }
-    }
-  ],
-  "cost": {
-    "exhaust": 2.4,
-    "cooldown": {
-      "group": "weapon",
-      "duration": 54,
-      "proportional": true
     },
-    "item": {
-      "id": "runes:healing_stone"
+    "target": {
+        "type": "AREA",
+        "area": {
+            "range": 6.0,
+            "include_caster": true
+        }
+    },
+    "impacts": [
+        {
+            "action": {
+                "type": "STATUS_EFFECT",
+                "status_effect": {
+                    "effect_id": "minecraft:regeneration",
+                    "duration": 15.0,
+                    "amplifier": 0
+                }
+            }
+        },
+        {
+            "action": {
+                "type": "STATUS_EFFECT",
+                "status_effect": {
+                    "effect_id": "minecraft:resistance",
+                    "duration": 15.0,
+                    "amplifier": 0
+                }
+            }
+        }
+    ],
+    "cost": {
+        "exhaust": 7.2,
+        "cooldown": {
+            "group": "weapon",
+            "duration": 54,
+            "proportional": true
+        },
+        "item": {
+            "id": "runes:healing_stone"
+        }
     }
-  }
 }

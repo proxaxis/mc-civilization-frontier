@@ -1,46 +1,46 @@
 {
-  "school": "spell_power:arcane",
-  "range": 16.0,
-  "tier": 1,
-  "group": "cfb_assassin",
-  "learn": {},
-  "active": {
-    "cast": {
-      "duration": 0.0,
-      "animation": {
-        "id": "spell_engine:one_handed_projectile_charge"
-      }
-    }
-  },
-  "release": {
-    "animation": {
-      "id": "spell_engine:one_handed_projectile_release"
-    }
-  },
-  "target": {
-    "type": "AIM",
-    "aim": {
-      "sticky": true
-    }
-  },
-  "impacts": [
-    {
-      "action": {
-        "type": "STATUS_EFFECT",
-        "status_effect": {
-          "effect_id": "minecraft:glowing",
-          "duration": 15.0,
-          "amplifier": 0
+    "school": "spell_power:arcane",
+    "range": 16.0,
+    "tier": 1,
+    "group": "cfb_assassin",
+    "learn": {},
+    "active": {
+        "cast": {
+            "duration": 0.0,
+            "animation": {
+                "id": "spell_engine:one_handed_projectile_charge"
+            }
         }
-      }
+    },
+    "release": {
+        "animation": {
+            "id": "spell_engine:one_handed_projectile_release"
+        }
+    },
+    "target": {
+        "type": "AIM",
+        "aim": {
+            "sticky": true
+        }
+    },
+    "impacts": [
+        {
+            "action": {
+                "type": "STATUS_EFFECT",
+                "status_effect": {
+                    "effect_id": "minecraft:glowing",
+                    "duration": 15.0,
+                    "amplifier": 0
+                }
+            }
+        }
+    ],
+    "cost": {
+        "exhaust": 2.4,
+        "cooldown": {
+            "group": "weapon",
+            "duration": 18,
+            "proportional": true
+        }
     }
-  ],
-  "cost": {
-    "exhaust": 0.8,
-    "cooldown": {
-      "group": "weapon",
-      "duration": 18,
-      "proportional": true
-    }
-  }
 }

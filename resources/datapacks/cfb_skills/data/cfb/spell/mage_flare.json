@@ -1,55 +1,55 @@
 {
-  "school": "spell_power:arcane",
-  "range": 16.0,
-  "tier": 2,
-  "group": "cfb_mage",
-  "learn": {},
-  "active": {
-    "cast": {
-      "duration": 0.0,
-      "animation": {
-        "id": "spell_engine:one_handed_projectile_charge"
-      }
-    }
-  },
-  "release": {
-    "animation": {
-      "id": "spell_engine:one_handed_projectile_release"
-    }
-  },
-  "target": {
-    "type": "AIM",
-    "aim": {
-      "sticky": true
-    }
-  },
-  "impacts": [
-    {
-      "action": {
-        "type": "DAMAGE",
-        "damage": {
-          "spell_power_coefficient": 0.8,
-          "knockback": 0.3
+    "school": "spell_power:arcane",
+    "range": 16.0,
+    "tier": 2,
+    "group": "cfb_mage",
+    "learn": {},
+    "active": {
+        "cast": {
+            "duration": 0.0,
+            "animation": {
+                "id": "spell_engine:one_handed_projectile_charge"
+            }
         }
-      }
     },
-    {
-      "action": {
-        "type": "STATUS_EFFECT",
-        "status_effect": {
-          "effect_id": "minecraft:glowing",
-          "duration": 10.0,
-          "amplifier": 0
+    "release": {
+        "animation": {
+            "id": "spell_engine:one_handed_projectile_release"
         }
-      }
+    },
+    "target": {
+        "type": "AIM",
+        "aim": {
+            "sticky": true
+        }
+    },
+    "impacts": [
+        {
+            "action": {
+                "type": "DAMAGE",
+                "damage": {
+                    "spell_power_coefficient": 0.8,
+                    "knockback": 0.3
+                }
+            }
+        },
+        {
+            "action": {
+                "type": "STATUS_EFFECT",
+                "status_effect": {
+                    "effect_id": "minecraft:glowing",
+                    "duration": 10.0,
+                    "amplifier": 0
+                }
+            }
+        }
+    ],
+    "cost": {
+        "exhaust": 4.8,
+        "cooldown": {
+            "group": "weapon",
+            "duration": 15,
+            "proportional": true
+        }
     }
-  ],
-  "cost": {
-    "exhaust": 1.6,
-    "cooldown": {
-      "group": "weapon",
-      "duration": 15,
-      "proportional": true
-    }
-  }
 }

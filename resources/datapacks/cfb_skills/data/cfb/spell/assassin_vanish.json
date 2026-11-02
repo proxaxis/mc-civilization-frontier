@@ -1,58 +1,58 @@
 {
-  "school": "spell_power:arcane",
-  "range": 16.0,
-  "tier": 3,
-  "group": "cfb_assassin",
-  "learn": {},
-  "active": {
-    "cast": {
-      "duration": 0.0,
-      "animation": {
-        "id": "spell_engine:one_handed_area_charge"
-      }
-    }
-  },
-  "release": {
-    "animation": {
-      "id": "spell_engine:one_handed_area_release"
-    }
-  },
-  "target": {
-    "type": "CASTER"
-  },
-  "impacts": [
-    {
-      "action": {
-        "type": "STATUS_EFFECT",
-        "status_effect": {
-          "effect_id": "minecraft:invisibility",
-          "duration": 3.0,
-          "amplifier": 0
+    "school": "spell_power:arcane",
+    "range": 16.0,
+    "tier": 3,
+    "group": "cfb_assassin",
+    "learn": {},
+    "active": {
+        "cast": {
+            "duration": 0.0,
+            "animation": {
+                "id": "spell_engine:one_handed_area_charge"
+            }
         }
-      }
     },
-    {
-      "action": {
-        "type": "VELOCITY",
-        "velocity": {
-          "frame": "LOOK",
-          "push": {
-            "x": 0,
-            "y": 0.3,
-            "z": 1.0
-          },
-          "reset_velocity": false,
-          "intent": "HELPFUL"
+    "release": {
+        "animation": {
+            "id": "spell_engine:one_handed_area_release"
         }
-      }
+    },
+    "target": {
+        "type": "CASTER"
+    },
+    "impacts": [
+        {
+            "action": {
+                "type": "STATUS_EFFECT",
+                "status_effect": {
+                    "effect_id": "minecraft:invisibility",
+                    "duration": 3.0,
+                    "amplifier": 0
+                }
+            }
+        },
+        {
+            "action": {
+                "type": "VELOCITY",
+                "velocity": {
+                    "frame": "LOOK",
+                    "push": {
+                        "x": 0,
+                        "y": 0.3,
+                        "z": 1.0
+                    },
+                    "reset_velocity": false,
+                    "intent": "HELPFUL"
+                }
+            }
+        }
+    ],
+    "cost": {
+        "exhaust": 5.44,
+        "cooldown": {
+            "group": "weapon",
+            "duration": 42,
+            "proportional": true
+        }
     }
-  ],
-  "cost": {
-    "exhaust": 1.6,
-    "cooldown": {
-      "group": "weapon",
-      "duration": 42,
-      "proportional": true
-    }
-  }
 }

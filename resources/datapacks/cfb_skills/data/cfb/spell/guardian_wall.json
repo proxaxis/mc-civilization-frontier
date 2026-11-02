@@ -1,50 +1,50 @@
 {
-  "school": "spell_power:arcane",
-  "range": 16.0,
-  "tier": 2,
-  "group": "cfb_guardian",
-  "learn": {},
-  "active": {
-    "cast": {
-      "duration": 0.5,
-      "animation": {
-        "id": "spell_engine:one_handed_area_charge"
-      }
-    }
-  },
-  "release": {
-    "animation": {
-      "id": "spell_engine:one_handed_area_release"
-    }
-  },
-  "target": {
-    "type": "AREA",
-    "area": {
-      "range": 6.0,
-      "include_caster": true
-    }
-  },
-  "impacts": [
-    {
-      "action": {
-        "type": "STATUS_EFFECT",
-        "status_effect": {
-          "effect_id": "minecraft:resistance",
-          "duration": 10.0,
-          "amplifier": 1
+    "school": "spell_power:arcane",
+    "range": 16.0,
+    "tier": 2,
+    "group": "cfb_guardian",
+    "learn": {},
+    "active": {
+        "cast": {
+            "duration": 0.5,
+            "animation": {
+                "id": "spell_engine:one_handed_area_charge"
+            }
         }
-      }
-    }
-  ],
-  "cost": {
-    "exhaust": 1.6,
-    "cooldown": {
-      "group": "weapon",
-      "duration": 24,
-      "proportional": true
     },
-    "item": {
-      "id": "runes:protection_stone"
+    "release": {
+        "animation": {
+            "id": "spell_engine:one_handed_area_release"
+        }
+    },
+    "target": {
+        "type": "AREA",
+        "area": {
+            "range": 6.0,
+            "include_caster": true
+        }
+    },
+    "impacts": [
+        {
+            "action": {
+                "type": "STATUS_EFFECT",
+                "status_effect": {
+                    "effect_id": "minecraft:resistance",
+                    "duration": 10.0,
+                    "amplifier": 1
+                }
+            }
+        }
+    ],
+    "cost": {
+        "exhaust": 4.16,
+        "cooldown": {
+            "group": "weapon",
+            "duration": 24,
+            "proportional": true
+        },
+        "item": {
+            "id": "runes:protection_stone"
+        }
     }
-  }
 }

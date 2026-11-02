@@ -1,59 +1,59 @@
 {
-  "school": "spell_power:frost",
-  "range": 16.0,
-  "tier": 2,
-  "group": "cfb_mage",
-  "learn": {},
-  "active": {
-    "cast": {
-      "duration": 0.5,
-      "animation": {
-        "id": "spell_engine:one_handed_area_charge"
-      }
-    }
-  },
-  "release": {
-    "animation": {
-      "id": "spell_engine:one_handed_area_release"
-    }
-  },
-  "target": {
-    "type": "AREA",
-    "area": {
-      "range": 6.0,
-      "include_caster": true
-    }
-  },
-  "impacts": [
-    {
-      "action": {
-        "type": "STATUS_EFFECT",
-        "status_effect": {
-          "effect_id": "minecraft:slowness",
-          "duration": 8.0,
-          "amplifier": 1
+    "school": "spell_power:frost",
+    "range": 16.0,
+    "tier": 2,
+    "group": "cfb_mage",
+    "learn": {},
+    "active": {
+        "cast": {
+            "duration": 0.5,
+            "animation": {
+                "id": "spell_engine:one_handed_area_charge"
+            }
         }
-      }
     },
-    {
-      "action": {
-        "type": "DAMAGE",
-        "damage": {
-          "spell_power_coefficient": 0.5,
-          "knockback": 0.3
+    "release": {
+        "animation": {
+            "id": "spell_engine:one_handed_area_release"
         }
-      }
-    }
-  ],
-  "cost": {
-    "exhaust": 2.0,
-    "cooldown": {
-      "group": "weapon",
-      "duration": 24,
-      "proportional": true
     },
-    "item": {
-      "id": "runes:frost_stone"
+    "target": {
+        "type": "AREA",
+        "area": {
+            "range": 6.0,
+            "include_caster": true
+        }
+    },
+    "impacts": [
+        {
+            "action": {
+                "type": "STATUS_EFFECT",
+                "status_effect": {
+                    "effect_id": "minecraft:slowness",
+                    "duration": 8.0,
+                    "amplifier": 1
+                }
+            }
+        },
+        {
+            "action": {
+                "type": "DAMAGE",
+                "damage": {
+                    "spell_power_coefficient": 0.5,
+                    "knockback": 0.3
+                }
+            }
+        }
+    ],
+    "cost": {
+        "exhaust": 6.0,
+        "cooldown": {
+            "group": "weapon",
+            "duration": 24,
+            "proportional": true
+        },
+        "item": {
+            "id": "runes:frost_stone"
+        }
     }
-  }
 }

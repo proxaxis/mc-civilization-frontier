@@ -1,59 +1,59 @@
 {
-  "school": "spell_power:arcane",
-  "range": 16.0,
-  "tier": 5,
-  "group": "cfb_mage",
-  "learn": {},
-  "active": {
-    "cast": {
-      "duration": 2.0,
-      "animation": {
-        "id": "spell_engine:one_handed_area_charge"
-      }
-    }
-  },
-  "release": {
-    "animation": {
-      "id": "spell_engine:one_handed_area_release"
-    }
-  },
-  "target": {
-    "type": "AREA",
-    "area": {
-      "range": 6.0,
-      "include_caster": true
-    }
-  },
-  "impacts": [
-    {
-      "action": {
-        "type": "DAMAGE",
-        "damage": {
-          "spell_power_coefficient": 5.0,
-          "knockback": 1.5
+    "school": "spell_power:arcane",
+    "range": 16.0,
+    "tier": 5,
+    "group": "cfb_mage",
+    "learn": {},
+    "active": {
+        "cast": {
+            "duration": 2.0,
+            "animation": {
+                "id": "spell_engine:one_handed_area_charge"
+            }
         }
-      }
     },
-    {
-      "action": {
-        "type": "STATUS_EFFECT",
-        "status_effect": {
-          "effect_id": "minecraft:slowness",
-          "duration": 5.0,
-          "amplifier": 1
+    "release": {
+        "animation": {
+            "id": "spell_engine:one_handed_area_release"
         }
-      }
-    }
-  ],
-  "cost": {
-    "exhaust": 4.0,
-    "cooldown": {
-      "group": "weapon",
-      "duration": 120,
-      "proportional": true
     },
-    "item": {
-      "id": "runes:arcane_stone"
+    "target": {
+        "type": "AREA",
+        "area": {
+            "range": 6.0,
+            "include_caster": true
+        }
+    },
+    "impacts": [
+        {
+            "action": {
+                "type": "DAMAGE",
+                "damage": {
+                    "spell_power_coefficient": 5.0,
+                    "knockback": 1.5
+                }
+            }
+        },
+        {
+            "action": {
+                "type": "STATUS_EFFECT",
+                "status_effect": {
+                    "effect_id": "minecraft:slowness",
+                    "duration": 5.0,
+                    "amplifier": 1
+                }
+            }
+        }
+    ],
+    "cost": {
+        "exhaust": 14.0,
+        "cooldown": {
+            "group": "weapon",
+            "duration": 120,
+            "proportional": true
+        },
+        "item": {
+            "id": "runes:arcane_stone"
+        }
     }
-  }
 }

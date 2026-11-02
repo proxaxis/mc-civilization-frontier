@@ -142,4 +142,4 @@
 * [職業詳細: 守護者 - Guardian](./JOB_GUARDIAN.md)
 * [職業詳細: 暗殺者 - Assassin](./JOB_ASSASSIN.md)
 * [職業詳細: 魔道士 - Mage](./JOB_MAGE.md)
-* [職業詳細: 聖職者 - Healer](./JOB_PALADIN.md)
+* [職業詳細: 聖職者 - Paladin](./JOB_PALADIN.md)

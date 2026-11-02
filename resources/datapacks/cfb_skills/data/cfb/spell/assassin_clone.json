@@ -1,64 +1,64 @@
 {
-  "school": "spell_power:arcane",
-  "range": 16.0,
-  "tier": 4,
-  "group": "cfb_assassin",
-  "learn": {},
-  "active": {
-    "cast": {
-      "duration": 0.5,
-      "animation": {
-        "id": "spell_engine:one_handed_area_charge"
-      }
-    }
-  },
-  "release": {
-    "animation": {
-      "id": "spell_engine:one_handed_area_release"
-    }
-  },
-  "target": {
-    "type": "CASTER"
-  },
-  "impacts": [
-    {
-      "action": {
-        "type": "SPAWN",
-        "spawns": [
-          {
-            "entity_type_id": "minecraft:villager",
-            "time_to_live_seconds": 10.0
-          }
-        ]
-      }
-    },
-    {
-      "action": {
-        "type": "STATUS_EFFECT",
-        "status_effect": {
-          "effect_id": "minecraft:invisibility",
-          "duration": 4.0,
-          "amplifier": 0
+    "school": "spell_power:arcane",
+    "range": 16.0,
+    "tier": 4,
+    "group": "cfb_assassin",
+    "learn": {},
+    "active": {
+        "cast": {
+            "duration": 0.5,
+            "animation": {
+                "id": "spell_engine:one_handed_area_charge"
+            }
         }
-      }
     },
-    {
-      "action": {
-        "type": "STATUS_EFFECT",
-        "status_effect": {
-          "effect_id": "minecraft:speed",
-          "duration": 4.0,
-          "amplifier": 1
+    "release": {
+        "animation": {
+            "id": "spell_engine:one_handed_area_release"
         }
-      }
+    },
+    "target": {
+        "type": "CASTER"
+    },
+    "impacts": [
+        {
+            "action": {
+                "type": "SPAWN",
+                "spawns": [
+                    {
+                        "entity_type_id": "minecraft:villager",
+                        "time_to_live_seconds": 10.0
+                    }
+                ]
+            }
+        },
+        {
+            "action": {
+                "type": "STATUS_EFFECT",
+                "status_effect": {
+                    "effect_id": "minecraft:invisibility",
+                    "duration": 4.0,
+                    "amplifier": 0
+                }
+            }
+        },
+        {
+            "action": {
+                "type": "STATUS_EFFECT",
+                "status_effect": {
+                    "effect_id": "minecraft:speed",
+                    "duration": 4.0,
+                    "amplifier": 1
+                }
+            }
+        }
+    ],
+    "cost": {
+        "exhaust": 6.29,
+        "cooldown": {
+            "group": "weapon",
+            "duration": 48,
+            "proportional": true
+        }
     }
-  ],
-  "cost": {
-    "exhaust": 2.0,
-    "cooldown": {
-      "group": "weapon",
-      "duration": 48,
-      "proportional": true
-    }
-  }
 }
