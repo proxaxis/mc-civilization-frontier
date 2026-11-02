@@ -294,6 +294,7 @@
   "item.bcn.gate_quartz_or": "Quartz Gate OR",
   "effect.bcn.mana_shield": "Mana Shield",
   "spell.cfb.mage_mana_shield.name": "Mana Shield",
+  "spell.cfb.mage_mana_shield.description": "For 8 seconds, 30% of incoming damage is absorbed and paid for with hunger.",
   "entity.bcn.endurance_wall": "Wall of Endurance",
   "entity.bcn.shadow_clone": "Shadow Clone",
   "effect.bcn.indomitability": "Vow of Indomitability",

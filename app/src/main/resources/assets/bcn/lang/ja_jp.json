@@ -294,6 +294,7 @@
   "item.bcn.gate_quartz_or": "Quartzゲート OR",
   "effect.bcn.mana_shield": "魔力障壁",
   "spell.cfb.mage_mana_shield.name": "魔力障壁 - Mana Shield",
+  "spell.cfb.mage_mana_shield.description": "8秒間、被ダメージの30%を満腹度消費で相殺する魔力の障壁を展開する.",
   "entity.bcn.endurance_wall": "忍耐の壁",
   "entity.bcn.shadow_clone": "影分身",
   "effect.bcn.indomitability": "不屈の誓い",
