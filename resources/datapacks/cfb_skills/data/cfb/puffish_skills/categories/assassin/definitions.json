@@ -1,772 +1,787 @@
 {
- "step_lv1": {
-  "title": "影の歩法 Lv1 - Shadow Step",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "step_lv1": {
+    "title": "影の歩法 Tier 1 - Shadow Step",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "影に紛れる軽やかな歩法が、機動力を引き上げる.\n移動速度 +3%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:movement_speed",
+          "value": 0.03,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Shadow Step Lv1(累計 3%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:movement_speed",
-     "value": 0.03,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "step_lv2": {
-  "title": "影の歩法 Lv2 - Shadow Step",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "step_lv2": {
+    "title": "影の歩法 Tier 2 - Shadow Step",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "影に紛れる軽やかな歩法が、機動力を引き上げる.\n移動速度 +6%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:movement_speed",
+          "value": 0.0291262,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Shadow Step Lv2(累計 6%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:movement_speed",
-     "value": 0.0291262,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "step_lv3": {
-  "title": "影の歩法 Lv3 - Shadow Step",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "step_lv3": {
+    "title": "影の歩法 Tier 3 - Shadow Step",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "影に紛れる軽やかな歩法が、機動力を引き上げる.\n移動速度 +9%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:movement_speed",
+          "value": 0.0283019,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Shadow Step Lv3(累計 9%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:movement_speed",
-     "value": 0.0283019,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "step_lv4": {
-  "title": "影の歩法 Lv4 - Shadow Step",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "step_lv4": {
+    "title": "影の歩法 Tier 4 - Shadow Step",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "影に紛れる軽やかな歩法が、機動力を引き上げる.\n移動速度 +12%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:movement_speed",
+          "value": 0.0275229,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Shadow Step Lv4(累計 12%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:movement_speed",
-     "value": 0.0275229,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "step_lv5": {
-  "title": "影の歩法 Lv5 - Shadow Step",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "step_lv5": {
+    "title": "影の歩法 Tier 5 - Shadow Step",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "影に紛れる軽やかな歩法が、機動力を引き上げる.\n移動速度 +15%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:movement_speed",
+          "value": 0.0267857,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Shadow Step Lv5(累計 15%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:movement_speed",
-     "value": 0.0267857,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "eye_lv1": {
-  "title": "急所の目 Lv1 - Vital Eye",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "eye_lv1": {
+    "title": "急所の目 Tier 1 - Vital Eye",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "敵の急所を見抜く観察眼が、一撃の切れ味を増す.\nクリティカル発生率 +2%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Vital Eye Lv1(累計 2%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.02,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "eye_lv2": {
-  "title": "急所の目 Lv2 - Vital Eye",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "eye_lv2": {
+    "title": "急所の目 Tier 2 - Vital Eye",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "敵の急所を見抜く観察眼が、一撃の切れ味を増す.\nクリティカル発生率 +4%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0196078,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Vital Eye Lv2(累計 4%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0196078,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "eye_lv3": {
-  "title": "急所の目 Lv3 - Vital Eye",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "eye_lv3": {
+    "title": "急所の目 Tier 3 - Vital Eye",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "敵の急所を見抜く観察眼が、一撃の切れ味を増す.\nクリティカル発生率 +6%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0192308,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Vital Eye Lv3(累計 6%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0192308,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "eye_lv4": {
-  "title": "急所の目 Lv4 - Vital Eye",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "eye_lv4": {
+    "title": "急所の目 Tier 4 - Vital Eye",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "敵の急所を見抜く観察眼が、一撃の切れ味を増す.\nクリティカル発生率 +8%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0188679,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Vital Eye Lv4(累計 8%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0188679,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "eye_lv5": {
-  "title": "急所の目 Lv5 - Vital Eye",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "eye_lv5": {
+    "title": "急所の目 Tier 5 - Vital Eye",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "敵の急所を見抜く観察眼が、一撃の切れ味を増す.\nクリティカル発生率 +10%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0185185,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Vital Eye Lv5(累計 10%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0185185,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "measure_lv1": {
-  "title": "暗殺の間合い Lv1 - Assassin's Measure",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "measure_lv1": {
+    "title": "暗殺の間合い Tier 1 - Assassin's Measure",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "敵の背後からの攻撃精度が上がる.\n背後攻撃力 +4%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.04,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Assassin's Measure Lv1(累計 4%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.04,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "measure_lv2": {
-  "title": "暗殺の間合い Lv2 - Assassin's Measure",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "measure_lv2": {
+    "title": "暗殺の間合い Tier 2 - Assassin's Measure",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "敵の背後からの攻撃精度が上がる.\n背後攻撃力 +8%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0384615,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Assassin's Measure Lv2(累計 8%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0384615,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "measure_lv3": {
-  "title": "暗殺の間合い Lv3 - Assassin's Measure",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "measure_lv3": {
+    "title": "暗殺の間合い Tier 3 - Assassin's Measure",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "敵の背後からの攻撃精度が上がる.\n背後攻撃力 +12%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.037037,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Assassin's Measure Lv3(累計 12%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.037037,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "measure_lv4": {
-  "title": "暗殺の間合い Lv4 - Assassin's Measure",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "measure_lv4": {
+    "title": "暗殺の間合い Tier 4 - Assassin's Measure",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "敵の背後からの攻撃精度が上がる.\n背後攻撃力 +16%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0357143,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Assassin's Measure Lv4(累計 16%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0357143,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "measure_lv5": {
-  "title": "暗殺の間合い Lv5 - Assassin's Measure",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "measure_lv5": {
+    "title": "暗殺の間合い Tier 5 - Assassin's Measure",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "敵の背後からの攻撃精度が上がる.\n背後攻撃力 +20%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0344828,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Assassin's Measure Lv5(累計 20%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0344828,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "aura_lv1": {
-  "title": "沈黙の殺気 Lv1 - Silent Killing Aura",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "aura_lv1": {
+    "title": "沈黙の殺気 Tier 1 - Silent Killing Aura",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "殺気を絞った気配で、敵の探知から免れやすくなる.\n敵探知半径 -4%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 0.04,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Silent Killing Aura Lv1(累計 4%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:armor_toughness",
-     "value": 0.04,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "aura_lv2": {
-  "title": "沈黙の殺気 Lv2 - Silent Killing Aura",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "aura_lv2": {
+    "title": "沈黙の殺気 Tier 2 - Silent Killing Aura",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "殺気を絞った気配で、敵の探知から免れやすくなる.\n敵探知半径 -8%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 0.0384615,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Silent Killing Aura Lv2(累計 8%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:armor_toughness",
-     "value": 0.0384615,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "aura_lv3": {
-  "title": "沈黙の殺気 Lv3 - Silent Killing Aura",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "aura_lv3": {
+    "title": "沈黙の殺気 Tier 3 - Silent Killing Aura",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "殺気を絞った気配で、敵の探知から免れやすくなる.\n敵探知半径 -12%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 0.037037,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Silent Killing Aura Lv3(累計 12%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:armor_toughness",
-     "value": 0.037037,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "aura_lv4": {
-  "title": "沈黙の殺気 Lv4 - Silent Killing Aura",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "aura_lv4": {
+    "title": "沈黙の殺気 Tier 4 - Silent Killing Aura",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "殺気を絞った気配で、敵の探知から免れやすくなる.\n敵探知半径 -16%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 0.0357143,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Silent Killing Aura Lv4(累計 16%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:armor_toughness",
-     "value": 0.0357143,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "aura_lv5": {
-  "title": "沈黙の殺気 Lv5 - Silent Killing Aura",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "aura_lv5": {
+    "title": "沈黙の殺気 Tier 5 - Silent Killing Aura",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "殺気を絞った気配で、敵の探知から免れやすくなる.\n敵探知半径 -20%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 0.0344828,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Silent Killing Aura Lv5(累計 20%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:armor_toughness",
-     "value": 0.0344828,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "body_lv1": {
-  "title": "軽業の体 Lv1 - Acrobatic Body",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "body_lv1": {
+    "title": "軽業の体 Tier 1 - Acrobatic Body",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "鍛錬された体術で、落下と移動の精度が上がる.\n落下ダメージ -6%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:fall_damage_multiplier",
+          "value": -0.06,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Acrobatic Body Lv1(累計 2%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:fall_damage_multiplier",
-     "value": -0.06,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "body_lv2": {
-  "title": "軽業の体 Lv2 - Acrobatic Body",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "body_lv2": {
+    "title": "軽業の体 Tier 2 - Acrobatic Body",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "鍛錬された体術で、落下と移動の精度が上がる.\n落下ダメージ -12%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:fall_damage_multiplier",
+          "value": -0.06383,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Acrobatic Body Lv2(累計 4%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:fall_damage_multiplier",
-     "value": -0.06383,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "body_lv3": {
-  "title": "軽業の体 Lv3 - Acrobatic Body",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "body_lv3": {
+    "title": "軽業の体 Tier 3 - Acrobatic Body",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "鍛錬された体術で、落下と移動の精度が上がる.\n落下ダメージ -18%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:fall_damage_multiplier",
+          "value": -0.06818,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Acrobatic Body Lv3(累計 6%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:fall_damage_multiplier",
-     "value": -0.06818,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "body_lv4": {
-  "title": "軽業の体 Lv4 - Acrobatic Body",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "body_lv4": {
+    "title": "軽業の体 Tier 4 - Acrobatic Body",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "鍛錬された体術で、落下と移動の精度が上がる.\n落下ダメージ -24%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:fall_damage_multiplier",
+          "value": -0.07317,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Acrobatic Body Lv4(累計 8%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:fall_damage_multiplier",
-     "value": -0.07317,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "body_lv5": {
-  "title": "軽業の体 Lv5 - Acrobatic Body",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "body_lv5": {
+    "title": "軽業の体 Tier 5 - Acrobatic Body",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "鍛錬された体術で、落下と移動の精度が上がる.\n落下ダメージ -30%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:fall_damage_multiplier",
+          "value": -0.07895,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Acrobatic Body Lv5(累計 10%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:fall_damage_multiplier",
-     "value": -0.07895,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "flash": {
-  "title": "瞬刃 - Flash Blade",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "flash": {
+    "title": "瞬刃 - Flash Blade",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "一瞬の踏み込みで敵の間合いへ斬り込む.\nSE 接近+単体斬撃\nCD 10s / SL 9",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_flash\"],pool:\"rogues:spell_scroll/rogue\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Flash Blade アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_flash\"],pool:\"rogues:spell_scroll/rogue\"}]"
-    }
-   }
-  ]
- },
- "dash": {
-  "title": "影走り - Shadow Dash",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "dash": {
+    "title": "影走り - Shadow Dash",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "短距離を疾駆する機動技.\nME 前方へ高速ダッシュ\nCD 8s / SL 8",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_dash\"],pool:\"rogues:spell_scroll/rogue\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Shadow Dash アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_dash\"],pool:\"rogues:spell_scroll/rogue\"}]"
-    }
-   }
-  ]
- },
- "hamstring": {
-  "title": "断脚刃 - Hamstring",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "hamstring": {
+    "title": "断脚刃 - Hamstring",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "対象の脚部を斬り、移動速度を奪う.\nSE 移動速度 -40% / 4s\nCD 15s / SL 9",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_hamstring\"],pool:\"rogues:spell_scroll/rogue\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Hamstring アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_hamstring\"],pool:\"rogues:spell_scroll/rogue\"}]"
-    }
-   }
-  ]
- },
- "blood_trail": {
-  "title": "血痕の追跡 - Blood Trail",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "blood_trail": {
+    "title": "血痕の追跡 - Blood Trail",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "直近にダメージを与えた敵を強調表示し、追跡を助ける.\nME 対象をマーキング / 15s\nCD 20s / SL 6",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_blood_trail\"],pool:\"rogues:spell_scroll/rogue\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Blood Trail アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_blood_trail\"],pool:\"rogues:spell_scroll/rogue\"}]"
-    }
-   }
-  ]
- },
- "afterimage": {
-  "title": "残像 - Afterimage",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "afterimage": {
+    "title": "残像 - Afterimage",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "移動中に残像を残し、敵の攻撃を惑わす.\nME 敵の命中率低下 / 6s\nCD 20s / SL 12",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_afterimage\"],pool:\"rogues:spell_scroll/rogue\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Afterimage アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_afterimage\"],pool:\"rogues:spell_scroll/rogue\"}]"
-    }
-   }
-  ]
- },
- "smoke": {
-  "title": "煙幕 - Smoke Veil",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "smoke": {
+    "title": "煙幕 - Smoke Veil",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "煙幕を展開して自分と味方の姿を隠す.\nME 範囲味方をステルス化 / 6s\nCD 30s / SL 12",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_smoke\"],pool:\"rogues:spell_scroll/rogue\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Smoke Veil アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_smoke\"],pool:\"rogues:spell_scroll/rogue\"}]"
-    }
-   }
-  ]
- },
- "shadow_strike": {
-  "title": "影縫い - Shadow Strike",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "shadow_strike": {
+    "title": "影縫い - Shadow Strike",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "標的の背後へ瞬時に回り込み、毒と出血を付与する奇襲技.\nSE 毒+出血付与 / 5s\nCD 20s / SL 15",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_shadow_strike\"],pool:\"rogues:spell_scroll/rogue\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Shadow Strike アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_shadow_strike\"],pool:\"rogues:spell_scroll/rogue\"}]"
-    }
-   }
-  ]
- },
- "needle": {
-  "title": "麻痺針 - Paralytic Needle",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "needle": {
+    "title": "麻痺針 - Paralytic Needle",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "麻痺性の針を投げ、対象の動きを封じる.\nSE 対象を麻痺(行動不能) / 4s\nCD 25s / SL 12",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_needle\"],pool:\"rogues:spell_scroll/rogue\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Paralytic Needle アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_needle\"],pool:\"rogues:spell_scroll/rogue\"}]"
-    }
-   }
-  ]
- },
- "abyss": {
-  "title": "深淵の呼吸 - Abyssal Breath",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "abyss": {
+    "title": "深淵の呼吸 - Abyssal Breath",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "深い集中で次の一撃の威力を極限まで高める.\nME 次回攻撃力 +50% / 12s\nCD 40s / SL 15",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_abyss\"],pool:\"rogues:spell_scroll/rogue\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Abyssal Breath アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_abyss\"],pool:\"rogues:spell_scroll/rogue\"}]"
-    }
-   }
-  ]
- },
- "taunt": {
-  "title": "挑発の影 - Shadow Taunt",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "taunt": {
+    "title": "挑発の影 - Shadow Taunt",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "影で敵を誘い、自分から目標を逸らさせる.\nSE 対象のターゲットを攪乱 / 6s\nCD 30s / SL 12",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_taunt\"],pool:\"rogues:spell_scroll/rogue\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Shadow Taunt アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_taunt\"],pool:\"rogues:spell_scroll/rogue\"}]"
-    }
-   }
-  ]
- },
- "stealth": {
-  "title": "ステルス - Stealth",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "stealth": {
+    "title": "ステルス - Stealth",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "姿を消して敵の探知から完全に姿を隠す.\nME 完全透明化 / 8s\nCD 40s / SL 17",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_stealth\"],pool:\"rogues:spell_scroll/rogue\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Stealth アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_stealth\"],pool:\"rogues:spell_scroll/rogue\"}]"
-    }
-   }
-  ]
- },
- "deathblow": {
-  "title": "致命打 - Deathblow",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "deathblow": {
+    "title": "致命打 - Deathblow",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "クリティカルを必中させる必殺の一撃.\nSE 単体大ダメージ\nCD 40s / SL 18",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_deathblow\"],pool:\"rogues:spell_scroll/rogue\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Deathblow アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_deathblow\"],pool:\"rogues:spell_scroll/rogue\"}]"
-    }
-   }
-  ]
- },
- "vanish": {
-  "title": "闇遁 - Vanish",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "vanish": {
+    "title": "闇遁 - Vanish",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "即座に姿を消して戦線離脱する.\nME 即時透明化+移動 / 3s\nCD 60s / SL 17",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_vanish\"],pool:\"rogues:spell_scroll/rogue\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Vanish アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_vanish\"],pool:\"rogues:spell_scroll/rogue\"}]"
-    }
-   }
-  ]
- },
- "clone": {
-  "title": "影分身 - Shadow Clone",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "clone": {
+    "title": "影分身 - Shadow Clone",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "分身を出現させ、敵を攪乱する.\nME 分身召喚(ダメージ分散) / 8s\nCD 60s / SL 22",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_clone\"],pool:\"rogues:spell_scroll/rogue\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Shadow Clone アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_clone\"],pool:\"rogues:spell_scroll/rogue\"}]"
-    }
-   }
-  ]
- },
- "burial": {
-  "title": "影葬 - Shadow Burial",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
-  },
-  "description": "Shadow Burial アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_burial\"],pool:\"rogues:spell_scroll/rogue\"}]"
-    }
-   }
-  ]
- }
+  "burial": {
+    "title": "影葬 - Shadow Burial",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "完全な影に包まれ、標的を一撃で葬る最終奥義.\nSE 単体超特大ダメージ\nCD 90s / SL 30",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:assassin_burial\"],pool:\"rogues:spell_scroll/rogue\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
+  }
 }

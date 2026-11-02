@@ -1,772 +1,787 @@
 {
- "barrier_lv1": {
-  "title": "聖なる結界 Lv1 - Holy Barrier",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "barrier_lv1": {
+    "title": "聖なる結界 Tier 1 - Holy Barrier",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "聖別の力が、味方の受ける回復効果を増幅する.\n受回復効果 +4%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 0.04,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Holy Barrier Lv1(累計 4%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:armor_toughness",
-     "value": 0.04,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "barrier_lv2": {
-  "title": "聖なる結界 Lv2 - Holy Barrier",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "barrier_lv2": {
+    "title": "聖なる結界 Tier 2 - Holy Barrier",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "聖別の力が、味方の受ける回復効果を増幅する.\n受回復効果 +8%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 0.0384615,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Holy Barrier Lv2(累計 8%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:armor_toughness",
-     "value": 0.0384615,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "barrier_lv3": {
-  "title": "聖なる結界 Lv3 - Holy Barrier",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "barrier_lv3": {
+    "title": "聖なる結界 Tier 3 - Holy Barrier",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "聖別の力が、味方の受ける回復効果を増幅する.\n受回復効果 +12%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 0.037037,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Holy Barrier Lv3(累計 12%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:armor_toughness",
-     "value": 0.037037,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "barrier_lv4": {
-  "title": "聖なる結界 Lv4 - Holy Barrier",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "barrier_lv4": {
+    "title": "聖なる結界 Tier 4 - Holy Barrier",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "聖別の力が、味方の受ける回復効果を増幅する.\n受回復効果 +16%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 0.0357143,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Holy Barrier Lv4(累計 16%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:armor_toughness",
-     "value": 0.0357143,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "barrier_lv5": {
-  "title": "聖なる結界 Lv5 - Holy Barrier",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "barrier_lv5": {
+    "title": "聖なる結界 Tier 5 - Holy Barrier",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "聖別の力が、味方の受ける回復効果を増幅する.\n受回復効果 +20%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 0.0344828,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Holy Barrier Lv5(累計 20%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:armor_toughness",
-     "value": 0.0344828,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "faith_lv1": {
-  "title": "信仰の耐性 Lv1 - Faith Resilience",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "faith_lv1": {
+    "title": "信仰の耐性 Tier 1 - Faith Resilience",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "信仰が、状態異常への抵抗力を高める.\n状態異常耐性 +5%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:knockback_resistance",
+          "value": 0.05,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Faith Resilience Lv1(累計 5%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:knockback_resistance",
-     "value": 0.05,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "faith_lv2": {
-  "title": "信仰の耐性 Lv2 - Faith Resilience",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "faith_lv2": {
+    "title": "信仰の耐性 Tier 2 - Faith Resilience",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "信仰が、状態異常への抵抗力を高める.\n状態異常耐性 +10%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:knockback_resistance",
+          "value": 0.047619,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Faith Resilience Lv2(累計 10%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:knockback_resistance",
-     "value": 0.047619,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "faith_lv3": {
-  "title": "信仰の耐性 Lv3 - Faith Resilience",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "faith_lv3": {
+    "title": "信仰の耐性 Tier 3 - Faith Resilience",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "信仰が、状態異常への抵抗力を高める.\n状態異常耐性 +15%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:knockback_resistance",
+          "value": 0.0454545,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Faith Resilience Lv3(累計 15%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:knockback_resistance",
-     "value": 0.0454545,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "faith_lv4": {
-  "title": "信仰の耐性 Lv4 - Faith Resilience",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "faith_lv4": {
+    "title": "信仰の耐性 Tier 4 - Faith Resilience",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "信仰が、状態異常への抵抗力を高める.\n状態異常耐性 +20%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:knockback_resistance",
+          "value": 0.0434783,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Faith Resilience Lv4(累計 20%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:knockback_resistance",
-     "value": 0.0434783,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "faith_lv5": {
-  "title": "信仰の耐性 Lv5 - Faith Resilience",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "faith_lv5": {
+    "title": "信仰の耐性 Tier 5 - Faith Resilience",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "信仰が、状態異常への抵抗力を高める.\n状態異常耐性 +25%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:knockback_resistance",
+          "value": 0.0416667,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Faith Resilience Lv5(累計 25%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:knockback_resistance",
-     "value": 0.0416667,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "mercy_lv1": {
-  "title": "慈悲の供給 Lv1 - Merciful Supply",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "mercy_lv1": {
+    "title": "慈悲の供給 Tier 1 - Merciful Supply",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "味方の満腹度の消耗を緩和する祝福.\n満腹度消耗 -3%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.03,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Merciful Supply Lv1(累計 3%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.03,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "mercy_lv2": {
-  "title": "慈悲の供給 Lv2 - Merciful Supply",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "mercy_lv2": {
+    "title": "慈悲の供給 Tier 2 - Merciful Supply",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "味方の満腹度の消耗を緩和する祝福.\n満腹度消耗 -6%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0291262,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Merciful Supply Lv2(累計 6%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0291262,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "mercy_lv3": {
-  "title": "慈悲の供給 Lv3 - Merciful Supply",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "mercy_lv3": {
+    "title": "慈悲の供給 Tier 3 - Merciful Supply",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "味方の満腹度の消耗を緩和する祝福.\n満腹度消耗 -9%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0283019,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Merciful Supply Lv3(累計 9%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0283019,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "mercy_lv4": {
-  "title": "慈悲の供給 Lv4 - Merciful Supply",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "mercy_lv4": {
+    "title": "慈悲の供給 Tier 4 - Merciful Supply",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "味方の満腹度の消耗を緩和する祝福.\n満腹度消耗 -12%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0275229,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Merciful Supply Lv4(累計 12%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0275229,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "mercy_lv5": {
-  "title": "慈悲の供給 Lv5 - Merciful Supply",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "mercy_lv5": {
+    "title": "慈悲の供給 Tier 5 - Merciful Supply",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "味方の満腹度の消耗を緩和する祝福.\n満腹度消耗 -15%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0267857,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Merciful Supply Lv5(累計 15%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0267857,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "healing_lv1": {
-  "title": "回復術式熟達 Lv1 - Healing Mastery",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "healing_lv1": {
+    "title": "回復術式熟達 Tier 1 - Healing Mastery",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "回復術式の扱いに習熟し、効果量が増す.\n回復量 +5%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.05,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Healing Mastery Lv1(累計 5%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:healing",
-     "value": 0.05,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "healing_lv2": {
-  "title": "回復術式熟達 Lv2 - Healing Mastery",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "healing_lv2": {
+    "title": "回復術式熟達 Tier 2 - Healing Mastery",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "回復術式の扱いに習熟し、効果量が増す.\n回復量 +10%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.047619,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Healing Mastery Lv2(累計 10%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:healing",
-     "value": 0.047619,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "healing_lv3": {
-  "title": "回復術式熟達 Lv3 - Healing Mastery",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "healing_lv3": {
+    "title": "回復術式熟達 Tier 3 - Healing Mastery",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "回復術式の扱いに習熟し、効果量が増す.\n回復量 +15%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.0454545,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Healing Mastery Lv3(累計 15%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:healing",
-     "value": 0.0454545,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "healing_lv4": {
-  "title": "回復術式熟達 Lv4 - Healing Mastery",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "healing_lv4": {
+    "title": "回復術式熟達 Tier 4 - Healing Mastery",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "回復術式の扱いに習熟し、効果量が増す.\n回復量 +20%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.0434783,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Healing Mastery Lv4(累計 20%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:healing",
-     "value": 0.0434783,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "healing_lv5": {
-  "title": "回復術式熟達 Lv5 - Healing Mastery",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "healing_lv5": {
+    "title": "回復術式熟達 Tier 5 - Healing Mastery",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "回復術式の扱いに習熟し、効果量が増す.\n回復量 +25%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.0416667,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Healing Mastery Lv5(累計 25%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:healing",
-     "value": 0.0416667,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "breath_lv1": {
-  "title": "清らかな息吹 Lv1 - Pure Breath",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "breath_lv1": {
+    "title": "清らかな息吹 Tier 1 - Pure Breath",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "周囲の味方の体力自然回復を緩やかに助ける.\n範囲味方の自然回復 +2%/s",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Pure Breath Lv1(累計 2%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.02,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "breath_lv2": {
-  "title": "清らかな息吹 Lv2 - Pure Breath",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "breath_lv2": {
+    "title": "清らかな息吹 Tier 2 - Pure Breath",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "周囲の味方の体力自然回復を緩やかに助ける.\n範囲味方の自然回復 +2%/s +4%/s",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0196078,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Pure Breath Lv2(累計 4%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0196078,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "breath_lv3": {
-  "title": "清らかな息吹 Lv3 - Pure Breath",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "breath_lv3": {
+    "title": "清らかな息吹 Tier 3 - Pure Breath",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "周囲の味方の体力自然回復を緩やかに助ける.\n範囲味方の自然回復 +2%/s +6%/s",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0192308,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Pure Breath Lv3(累計 6%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0192308,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "breath_lv4": {
-  "title": "清らかな息吹 Lv4 - Pure Breath",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "breath_lv4": {
+    "title": "清らかな息吹 Tier 4 - Pure Breath",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "周囲の味方の体力自然回復を緩やかに助ける.\n範囲味方の自然回復 +2%/s +8%/s",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0188679,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Pure Breath Lv4(累計 8%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0188679,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "breath_lv5": {
-  "title": "清らかな息吹 Lv5 - Pure Breath",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "breath_lv5": {
+    "title": "清らかな息吹 Tier 5 - Pure Breath",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "周囲の味方の体力自然回復を緩やかに助ける.\n範囲味方の自然回復 +2%/s +10%/s",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0185185,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Pure Breath Lv5(累計 10%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0185185,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "quick": {
-  "title": "迅速回復 - Quick Mend",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "quick": {
+    "title": "迅速回復 - Quick Mend",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "短時間で小さく回復する応急術式.\nME 対象の体力を少し回復\nCD 4s / SL 6",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_quick\"],pool:\"paladins:spell_scroll/priest\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Quick Mend アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_quick\"],pool:\"paladins:spell_scroll/priest\"}]"
-    }
-   }
-  ]
- },
- "heal": {
-  "title": "即時回復 - Heal",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "heal": {
+    "title": "即時回復 - Heal",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "味方を即座に回復する聖別術式.\nME 単体または範囲の即時体力回復\nCD 8s / SL 9",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_heal\"],pool:\"paladins:spell_scroll/priest\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Heal アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_heal\"],pool:\"paladins:spell_scroll/priest\"}]"
-    }
-   }
-  ]
- },
- "purify": {
-  "title": "浄化 - Purify",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "purify": {
+    "title": "浄化 - Purify",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "味方のデバフ・状態異常を除去する浄化術式.\nME 対象のデバフ全解除\nCD 20s / SL 12",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_purify\"],pool:\"paladins:spell_scroll/priest\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Purify アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_purify\"],pool:\"paladins:spell_scroll/priest\"}]"
-    }
-   }
-  ]
- },
- "rally": {
-  "title": "鼓舞の祈祷 - Rallying Prayer",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "rally": {
+    "title": "鼓舞の祈祷 - Rallying Prayer",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "味方の士気を高め、移動速度と攻撃速度を上げる.\nME 移動・攻撃速度 +15% / 12s\nCD 25s / SL 12",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_rally\"],pool:\"paladins:spell_scroll/priest\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Rallying Prayer アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_rally\"],pool:\"paladins:spell_scroll/priest\"}]"
-    }
-   }
-  ]
- },
- "consecrate": {
-  "title": "聖別 - Consecrate",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "consecrate": {
+    "title": "聖別 - Consecrate",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "範囲内のアンデッドに対し継続ダメージを与える聖域術式.\nSE 範囲内アンデッドに継続ダメージ / 8s\nCD 30s / SL 15",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_consecrate\"],pool:\"paladins:spell_scroll/priest\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Consecrate アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_consecrate\"],pool:\"paladins:spell_scroll/priest\"}]"
-    }
-   }
-  ]
- },
- "blessing": {
-  "title": "祝福 - Blessing",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "blessing": {
+    "title": "祝福 - Blessing",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "味方の攻撃力と防御力を同時に引き上げる加護術式.\nME 攻撃・防御力 +20% / 12s\nCD 40s / SL 15",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_blessing\"],pool:\"paladins:spell_scroll/priest\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Blessing アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_blessing\"],pool:\"paladins:spell_scroll/priest\"}]"
-    }
-   }
-  ]
- },
- "ward": {
-  "title": "守護光 - Ward of Light",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "ward": {
+    "title": "守護光 - Ward of Light",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "対象を光の膜で覆い、次に受けるダメージを無効化する.\nME 次回被ダメージ 1 回無効 / 10s\nCD 30s / SL 15",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_ward\"],pool:\"paladins:spell_scroll/priest\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Ward of Light アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_ward\"],pool:\"paladins:spell_scroll/priest\"}]"
-    }
-   }
-  ]
- },
- "regen": {
-  "title": "再生の誓い - Vow of Regeneration",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "regen": {
+    "title": "再生の誓い - Vow of Regeneration",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "対象に継続回復効果を付与する.\nME 対象に継続回復 / 20s\nCD 30s / SL 12",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_regen\"],pool:\"paladins:spell_scroll/priest\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Vow of Regeneration アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_regen\"],pool:\"paladins:spell_scroll/priest\"}]"
-    }
-   }
-  ]
- },
- "hymn": {
-  "title": "力の賛歌 - Hymn of Might",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "hymn": {
+    "title": "力の賛歌 - Hymn of Might",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "範囲内の味方の攻撃力を強化する祈祷.\nME 範囲内味方の攻撃力 +20% / 10s\nCD 30s / SL 15",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_hymn\"],pool:\"paladins:spell_scroll/priest\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Hymn of Might アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_hymn\"],pool:\"paladins:spell_scroll/priest\"}]"
-    }
-   }
-  ]
- },
- "martyr": {
-  "title": "苦痛の代償 - Martyr's Bond",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "martyr": {
+    "title": "苦痛の代償 - Martyr's Bond",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "対象の受けるダメージの一部を自分が代わりに引き受ける.\nME 対象の被ダメージを50%代償 / 6s\nCD 30s / SL 18",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_martyr\"],pool:\"paladins:spell_scroll/priest\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Martyr's Bond アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_martyr\"],pool:\"paladins:spell_scroll/priest\"}]"
-    }
-   }
-  ]
- },
- "circle": {
-  "title": "治癒の輪 - Circle of Healing",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "circle": {
+    "title": "治癒の輪 - Circle of Healing",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "範囲内の全味方を一斉に回復する広域術式.\nME 範囲内全味方を即時回復\nCD 40s / SL 18",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_circle\"],pool:\"paladins:spell_scroll/priest\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Circle of Healing アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_circle\"],pool:\"paladins:spell_scroll/priest\"}]"
-    }
-   }
-  ]
- },
- "eruption": {
-  "title": "信仰の爆発 - Faith Eruption",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "eruption": {
+    "title": "信仰の爆発 - Faith Eruption",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "聖なる力を爆発させ、周囲の敵を退ける.\nSE 周囲の敵に聖別ダメージ+ノックバック\nCD 20s / SL 15",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_eruption\"],pool:\"paladins:spell_scroll/priest\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Faith Eruption アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_eruption\"],pool:\"paladins:spell_scroll/priest\"}]"
-    }
-   }
-  ]
- },
- "sanctuary": {
-  "title": "聖域の展開 - Sanctuary",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "sanctuary": {
+    "title": "聖域の展開 - Sanctuary",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "範囲内に持続回復の聖域を展開する高位術式.\nME 範囲内味方に継続回復 / 10s\nCD 50s / SL 18",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_sanctuary\"],pool:\"paladins:spell_scroll/priest\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Sanctuary アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_sanctuary\"],pool:\"paladins:spell_scroll/priest\"}]"
-    }
-   }
-  ]
- },
- "repose": {
-  "title": "魂の安寧 - Soul Repose",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "repose": {
+    "title": "魂の安寧 - Soul Repose",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "倒れた味方を蘇生させる最終術式.\nME 倒れた味方を復活\nCD 90s / SL 24",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_repose\"],pool:\"paladins:spell_scroll/priest\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Soul Repose アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_repose\"],pool:\"paladins:spell_scroll/priest\"}]"
-    }
-   }
-  ]
- },
- "grand": {
-  "title": "大聖域 - Grand Sanctuary",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
-  },
-  "description": "Grand Sanctuary アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_grand\"],pool:\"paladins:spell_scroll/priest\"}]"
-    }
-   }
-  ]
- }
+  "grand": {
+    "title": "大聖域 - Grand Sanctuary",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "広範囲に強力な聖域を展開し、味方を総回復・強化する究極術式.\nME 広域継続回復+防御強化 / 20s\nCD 120s / SL 32",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:paladin_grand\"],pool:\"paladins:spell_scroll/priest\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
+  }
 }

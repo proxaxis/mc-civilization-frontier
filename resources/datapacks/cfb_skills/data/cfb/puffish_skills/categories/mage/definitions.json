@@ -1,858 +1,873 @@
 {
- "mana_lv1": {
-  "title": "深き魔力 Lv1 - Deep Mana",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "mana_lv1": {
+    "title": "深き魔力 Tier 1 - Deep Mana",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "研ぎ澄まされた魔力回路が、術式を支える隠し満腹度の容量を拡大する. BCN の拡張により、隠し満腹度はバニラ上限を超えて蓄積できる.\n隠し満腹度の最大値 +6%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Deep Mana Lv1(累計 2%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.02,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "mana_lv2": {
-  "title": "深き魔力 Lv2 - Deep Mana",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "mana_lv2": {
+    "title": "深き魔力 Tier 2 - Deep Mana",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "研ぎ澄まされた魔力回路が、術式を支える隠し満腹度の容量を拡大する. BCN の拡張により、隠し満腹度はバニラ上限を超えて蓄積できる.\n隠し満腹度の最大値 +12%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0196078,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Deep Mana Lv2(累計 4%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0196078,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "mana_lv3": {
-  "title": "深き魔力 Lv3 - Deep Mana",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "mana_lv3": {
+    "title": "深き魔力 Tier 3 - Deep Mana",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "研ぎ澄まされた魔力回路が、術式を支える隠し満腹度の容量を拡大する. BCN の拡張により、隠し満腹度はバニラ上限を超えて蓄積できる.\n隠し満腹度の最大値 +18%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0192308,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Deep Mana Lv3(累計 6%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0192308,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "mana_lv4": {
-  "title": "深き魔力 Lv4 - Deep Mana",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "mana_lv4": {
+    "title": "深き魔力 Tier 4 - Deep Mana",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "研ぎ澄まされた魔力回路が、術式を支える隠し満腹度の容量を拡大する. BCN の拡張により、隠し満腹度はバニラ上限を超えて蓄積できる.\n隠し満腹度の最大値 +24%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0188679,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Deep Mana Lv4(累計 8%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0188679,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "mana_lv5": {
-  "title": "深き魔力 Lv5 - Deep Mana",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "mana_lv5": {
+    "title": "深き魔力 Tier 5 - Deep Mana",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "研ぎ澄まされた魔力回路が、術式を支える隠し満腹度の容量を拡大する. BCN の拡張により、隠し満腹度はバニラ上限を超えて蓄積できる.\n隠し満腹度の最大値 +30%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 0.0185185,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Deep Mana Lv5(累計 10%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:luck",
-     "value": 0.0185185,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "circulation_lv1": {
-  "title": "魔力循環 Lv1 - Mana Circulation",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "circulation_lv1": {
+    "title": "魔力循環 Tier 1 - Mana Circulation",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "体内の魔力循環が、術コストとなる満腹度の消耗を緩和する.\n術の満腹度消費 -5%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 0.05,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Mana Circulation Lv1(累計 5%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:armor_toughness",
-     "value": 0.05,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "circulation_lv2": {
-  "title": "魔力循環 Lv2 - Mana Circulation",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "circulation_lv2": {
+    "title": "魔力循環 Tier 2 - Mana Circulation",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "体内の魔力循環が、術コストとなる満腹度の消耗を緩和する.\n術の満腹度消費 -10%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 0.047619,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Mana Circulation Lv2(累計 10%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:armor_toughness",
-     "value": 0.047619,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "circulation_lv3": {
-  "title": "魔力循環 Lv3 - Mana Circulation",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "circulation_lv3": {
+    "title": "魔力循環 Tier 3 - Mana Circulation",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "体内の魔力循環が、術コストとなる満腹度の消耗を緩和する.\n術の満腹度消費 -15%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 0.0454545,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Mana Circulation Lv3(累計 15%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:armor_toughness",
-     "value": 0.0454545,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "circulation_lv4": {
-  "title": "魔力循環 Lv4 - Mana Circulation",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "circulation_lv4": {
+    "title": "魔力循環 Tier 4 - Mana Circulation",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "体内の魔力循環が、術コストとなる満腹度の消耗を緩和する.\n術の満腹度消費 -20%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 0.0434783,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Mana Circulation Lv4(累計 20%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:armor_toughness",
-     "value": 0.0434783,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "circulation_lv5": {
-  "title": "魔力循環 Lv5 - Mana Circulation",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "circulation_lv5": {
+    "title": "魔力循環 Tier 5 - Mana Circulation",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "体内の魔力循環が、術コストとなる満腹度の消耗を緩和する.\n術の満腹度消費 -25%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 0.0416667,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Mana Circulation Lv5(累計 25%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:armor_toughness",
-     "value": 0.0416667,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "amplify_lv1": {
-  "title": "術式強化 Lv1 - Spell Amplification",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "amplify_lv1": {
+    "title": "術式強化 Tier 1 - Spell Amplification",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "組み込まれた術式回路が、魔法の威力を引き上げる.\n魔法攻撃力 +4%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:generic",
+          "value": 0.04,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Spell Amplification Lv1(累計 4%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:generic",
-     "value": 0.04,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "amplify_lv2": {
-  "title": "術式強化 Lv2 - Spell Amplification",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "amplify_lv2": {
+    "title": "術式強化 Tier 2 - Spell Amplification",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "組み込まれた術式回路が、魔法の威力を引き上げる.\n魔法攻撃力 +8%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:generic",
+          "value": 0.0384615,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Spell Amplification Lv2(累計 8%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:generic",
-     "value": 0.0384615,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "amplify_lv3": {
-  "title": "術式強化 Lv3 - Spell Amplification",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "amplify_lv3": {
+    "title": "術式強化 Tier 3 - Spell Amplification",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "組み込まれた術式回路が、魔法の威力を引き上げる.\n魔法攻撃力 +12%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:generic",
+          "value": 0.037037,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Spell Amplification Lv3(累計 12%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:generic",
-     "value": 0.037037,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "amplify_lv4": {
-  "title": "術式強化 Lv4 - Spell Amplification",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "amplify_lv4": {
+    "title": "術式強化 Tier 4 - Spell Amplification",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "組み込まれた術式回路が、魔法の威力を引き上げる.\n魔法攻撃力 +16%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:generic",
+          "value": 0.0357143,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Spell Amplification Lv4(累計 16%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:generic",
-     "value": 0.0357143,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "amplify_lv5": {
-  "title": "術式強化 Lv5 - Spell Amplification",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "amplify_lv5": {
+    "title": "術式強化 Tier 5 - Spell Amplification",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "組み込まれた術式回路が、魔法の威力を引き上げる.\n魔法攻撃力 +20%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:generic",
+          "value": 0.0344828,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Spell Amplification Lv5(累計 20%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:generic",
-     "value": 0.0344828,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "chant_lv1": {
-  "title": "詠唱熟達 Lv1 - Chanting Mastery",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "chant_lv1": {
+    "title": "詠唱熟達 Tier 1 - Chanting Mastery",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "詠唱技術の習熟で、術式の回転効率が上がる.\n術のクールダウン -3%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:haste",
+          "value": 0.03,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Chanting Mastery Lv1(累計 3%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:haste",
-     "value": 0.03,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "chant_lv2": {
-  "title": "詠唱熟達 Lv2 - Chanting Mastery",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "chant_lv2": {
+    "title": "詠唱熟達 Tier 2 - Chanting Mastery",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "詠唱技術の習熟で、術式の回転効率が上がる.\n術のクールダウン -6%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:haste",
+          "value": 0.0291262,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Chanting Mastery Lv2(累計 6%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:haste",
-     "value": 0.0291262,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "chant_lv3": {
-  "title": "詠唱熟達 Lv3 - Chanting Mastery",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "chant_lv3": {
+    "title": "詠唱熟達 Tier 3 - Chanting Mastery",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "詠唱技術の習熟で、術式の回転効率が上がる.\n術のクールダウン -9%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:haste",
+          "value": 0.0283019,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Chanting Mastery Lv3(累計 9%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:haste",
-     "value": 0.0283019,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "chant_lv4": {
-  "title": "詠唱熟達 Lv4 - Chanting Mastery",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "chant_lv4": {
+    "title": "詠唱熟達 Tier 4 - Chanting Mastery",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "詠唱技術の習熟で、術式の回転効率が上がる.\n術のクールダウン -12%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:haste",
+          "value": 0.0275229,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Chanting Mastery Lv4(累計 12%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:haste",
-     "value": 0.0275229,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "chant_lv5": {
-  "title": "詠唱熟達 Lv5 - Chanting Mastery",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "chant_lv5": {
+    "title": "詠唱熟達 Tier 5 - Chanting Mastery",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "詠唱技術の習熟で、術式の回転効率が上がる.\n術のクールダウン -15%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:haste",
+          "value": 0.0267857,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Chanting Mastery Lv5(累計 15%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:haste",
-     "value": 0.0267857,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "affinity_lv1": {
-  "title": "属性適性 Lv1 - Elemental Affinity",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "affinity_lv1": {
+    "title": "属性適性 Tier 1 - Elemental Affinity",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "属性術式との親和性が高まる.\n属性術式の威力 +4%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:fire",
+          "value": 0.04,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:frost",
+          "value": 0.04,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:lightning",
+          "value": 0.04,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Elemental Affinity Lv1(累計 2%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:fire",
-     "value": 0.04,
-     "operation": "multiply_total"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:frost",
-     "value": 0.04,
-     "operation": "multiply_total"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:lightning",
-     "value": 0.04,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "affinity_lv2": {
-  "title": "属性適性 Lv2 - Elemental Affinity",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "affinity_lv2": {
+    "title": "属性適性 Tier 2 - Elemental Affinity",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "属性術式との親和性が高まる.\n属性術式の威力 +8%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:fire",
+          "value": 0.0384615,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:frost",
+          "value": 0.0384615,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:lightning",
+          "value": 0.0384615,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Elemental Affinity Lv2(累計 4%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:fire",
-     "value": 0.0384615,
-     "operation": "multiply_total"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:frost",
-     "value": 0.0384615,
-     "operation": "multiply_total"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:lightning",
-     "value": 0.0384615,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "affinity_lv3": {
-  "title": "属性適性 Lv3 - Elemental Affinity",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "affinity_lv3": {
+    "title": "属性適性 Tier 3 - Elemental Affinity",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "属性術式との親和性が高まる.\n属性術式の威力 +12%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:fire",
+          "value": 0.037037,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:frost",
+          "value": 0.037037,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:lightning",
+          "value": 0.037037,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Elemental Affinity Lv3(累計 6%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:fire",
-     "value": 0.037037,
-     "operation": "multiply_total"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:frost",
-     "value": 0.037037,
-     "operation": "multiply_total"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:lightning",
-     "value": 0.037037,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "affinity_lv4": {
-  "title": "属性適性 Lv4 - Elemental Affinity",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "affinity_lv4": {
+    "title": "属性適性 Tier 4 - Elemental Affinity",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "属性術式との親和性が高まる.\n属性術式の威力 +16%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:fire",
+          "value": 0.0357143,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:frost",
+          "value": 0.0357143,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:lightning",
+          "value": 0.0357143,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Elemental Affinity Lv4(累計 8%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:fire",
-     "value": 0.0357143,
-     "operation": "multiply_total"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:frost",
-     "value": 0.0357143,
-     "operation": "multiply_total"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:lightning",
-     "value": 0.0357143,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "affinity_lv5": {
-  "title": "属性適性 Lv5 - Elemental Affinity",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:book"
-   }
+  "affinity_lv5": {
+    "title": "属性適性 Tier 5 - Elemental Affinity",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "description": "属性術式との親和性が高まる.\n属性術式の威力 +20%",
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:fire",
+          "value": 0.0344828,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:frost",
+          "value": 0.0344828,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:lightning",
+          "value": 0.0344828,
+          "operation": "multiply_total"
+        }
+      }
+    ]
   },
-  "description": "Elemental Affinity Lv5(累計 10%%)",
-  "rewards": [
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:fire",
-     "value": 0.0344828,
-     "operation": "multiply_total"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:frost",
-     "value": 0.0344828,
-     "operation": "multiply_total"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "spell_power:lightning",
-     "value": 0.0344828,
-     "operation": "multiply_total"
-    }
-   }
-  ]
- },
- "firebolt": {
-  "title": "火炎弾 - Firebolt",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "firebolt": {
+    "title": "火炎弾 - Firebolt",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "火炎の投射体を放つ基本攻撃術式.\nSE 単体火炎ダメージ+火傷 / 2s\nCD 4s / SL 6",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_firebolt\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Firebolt アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_firebolt\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   }
-  ]
- },
- "frostbolt": {
-  "title": "氷結弾 - Frostbolt",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "frostbolt": {
+    "title": "氷結弾 - Frostbolt",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "氷の投射体で対象を遅滞させる攻撃術式.\nSE 単体凍結ダメージ+鈍足 / 4s\nCD 10s / SL 8",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_frostbolt\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Frostbolt アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_frostbolt\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   }
-  ]
- },
- "blink": {
-  "title": "瞬間移動 - Blink",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "blink": {
+    "title": "瞬間移動 - Blink",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "短距離を瞬時にワープする移動術式.\nME 前方へ瞬間移動\nCD 12s / SL 12",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_blink\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Blink アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_blink\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   }
-  ]
- },
- "cache": {
-  "title": "術式保存 - Spell Cache",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "cache": {
+    "title": "術式保存 - Spell Cache",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "次の術の消費を一時的にゼロにする蓄積術.\nME 次回術コスト0 / 10s\nCD 90s / SL 15",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_cache\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Spell Cache アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_cache\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   }
-  ]
- },
- "mana_shield": {
-  "title": "魔力障壁 - Mana Shield",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "mana_shield": {
+    "title": "魔力障壁 - Mana Shield",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "魔力で障壁を展開し、被ダメージを満腹度の消耗で相殺する.\nME 被ダメージの30%を満腹度消費で相殺 / 8s\nCD 20s / SL 12",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_mana_shield\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Mana Shield アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_mana_shield\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   }
-  ]
- },
- "inferno": {
-  "title": "範囲火炎 - Inferno Wave",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "inferno": {
+    "title": "範囲火炎 - Inferno Wave",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "前方に火炎の波を放ち、複数の敵を焼く.\nSE 扇状範囲火炎ダメージ\nCD 15s / SL 12",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_inferno\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Inferno Wave アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_inferno\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   }
-  ]
- },
- "frost_domain": {
-  "title": "氷結領域 - Frost Domain",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "frost_domain": {
+    "title": "氷結領域 - Frost Domain",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "周囲に氷の領域を展開し、敵の動きを封じる.\nSE 範囲内の敵に鈍足+継続凍結 / 6s\nCD 25s / SL 15",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_frost_domain\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Frost Domain アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_frost_domain\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   }
-  ]
- },
- "flare": {
-  "title": "魔力鮮明 - Mana Flare",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "flare": {
+    "title": "魔力鮮明 - Mana Flare",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "蓄積した魔力を放出し、範囲内の敵を押し飛ばす.\nSE 周囲の敵に衝撃+ノックバック\nCD 15s / SL 12",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_flare\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Mana Flare アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_flare\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   }
-  ]
- },
- "surge": {
-  "title": "魔道加速 - Arcane Surge",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "surge": {
+    "title": "魔道加速 - Arcane Surge",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "一時的に詠唱速度を跳ね上げ、術式を連射する自己強化.\nME 詠唱速度 +50% / 8s\nCD 40s / SL 18",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_surge\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Arcane Surge アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_surge\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   }
-  ]
- },
- "chain": {
-  "title": "雷鎖 - Chain Lightning",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "chain": {
+    "title": "雷鎖 - Chain Lightning",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "敵を数珠つなぎに雷撃で貫く範囲攻撃.\nSE 最大5体に連鎖雷撃\nCD 20s / SL 15",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_chain\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Chain Lightning アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_chain\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   }
-  ]
- },
- "shockbolt": {
-  "title": "雷撃弾 - Shockbolt",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "shockbolt": {
+    "title": "雷撃弾 - Shockbolt",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "稲妻を放ち、対象を痺れさせる攻撃術式.\nSE 単体雷撃ダメージ+スタン / 2s\nCD 12s / SL 9",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_shockbolt\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Shockbolt アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_shockbolt\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   }
-  ]
- },
- "attune": {
-  "title": "属性同調 - Elemental Attunement",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "attune": {
+    "title": "属性同調 - Elemental Attunement",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "属性への適合を強化し、術威力を底上げする.\nME 属性術式威力 +30% / 15s\nCD 90s / SL 18",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_attune\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Elemental Attunement アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_attune\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   }
-  ]
- },
- "gravity": {
-  "title": "重力操作 - Gravity Well",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "gravity": {
+    "title": "重力操作 - Gravity Well",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "地点に重力場を生成し、敵を吸い寄せる制御術式.\nSE 範囲内の敵を吸い寄せ+移動封じ / 6s\nCD 30s / SL 18",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_gravity\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Gravity Well アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_gravity\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   }
-  ]
- },
- "burst": {
-  "title": "属性爆発 - Elemental Burst",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
+  "burst": {
+    "title": "属性爆発 - Elemental Burst",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "杖から属性爆発を放ち、広範囲の敵を焼き払う.\nSE 火炎または雷撃の範囲爆発\nCD 20s / SL 18",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_burst\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_burst_lightning\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
   },
-  "description": "Elemental Burst アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_burst\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_burst_lightning\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   }
-  ]
- },
- "final": {
-  "title": "終末術式 - Final Incantation",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:paper"
-   }
-  },
-  "description": "Final Incantation アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-  "rewards": [
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_final\"],pool:\"wizards:spell_scroll/arcane\"}]"
-    }
-   }
-  ]
- }
+  "final": {
+    "title": "終末術式 - Final Incantation",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "description": "全魔力を解放する最終術式. 広範囲を焼き尽くす.\nSE 超広範囲属性大爆発\nCD 120s / SL 35",
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:mage_final\"],pool:\"wizards:spell_scroll/arcane\"}]"
+        }
+      }
+    ],
+    "extra_description": "巻物を獲得し、結合台で呪文書へ結合"
+  }
 }
