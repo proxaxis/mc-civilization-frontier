@@ -27,7 +27,7 @@
                 "status_effect": {
                     "effect_id": "minecraft:resistance",
                     "duration": 8.0,
-                    "amplifier": 1
+                    "amplifier": 2
                 }
             }
         }
@@ -36,7 +36,7 @@
         "exhaust": 4.8,
         "cooldown": {
             "group": "weapon",
-            "duration": 18,
+            "duration": 15,
             "proportional": true
         }
     }

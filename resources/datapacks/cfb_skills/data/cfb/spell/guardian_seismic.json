@@ -39,7 +39,7 @@
                 "type": "STATUS_EFFECT",
                 "status_effect": {
                     "effect_id": "minecraft:slowness",
-                    "duration": 3.0,
+                    "duration": 4.0,
                     "amplifier": 0
                 }
             }
@@ -49,7 +49,7 @@
         "exhaust": 4.4,
         "cooldown": {
             "group": "weapon",
-            "duration": 15,
+            "duration": 10,
             "proportional": true
         }
     }

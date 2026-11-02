@@ -38,7 +38,7 @@
                 "type": "STATUS_EFFECT",
                 "status_effect": {
                     "effect_id": "minecraft:weakness",
-                    "duration": 6.0,
+                    "duration": 10.0,
                     "amplifier": 0
                 }
             }
@@ -48,7 +48,7 @@
         "exhaust": 4.8,
         "cooldown": {
             "group": "weapon",
-            "duration": 27,
+            "duration": 15,
             "proportional": true
         }
     }

@@ -27,19 +27,9 @@
     "impacts": [
         {
             "action": {
-                "type": "HEAL",
-                "heal": {
-                    "spell_power_coefficient": 1.5
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "minecraft:resistance",
-                    "duration": 10.0,
-                    "amplifier": 0
+                "type": "CUSTOM",
+                "custom": {
+                    "handler": "bcn:martyrs_bond"
                 }
             }
         }
@@ -48,7 +38,7 @@
         "exhaust": 6.0,
         "cooldown": {
             "group": "weapon",
-            "duration": 33,
+            "duration": 30,
             "proportional": true
         }
     }

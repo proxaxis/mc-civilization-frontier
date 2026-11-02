@@ -30,7 +30,7 @@
                 "type": "STATUS_EFFECT",
                 "status_effect": {
                     "effect_id": "minecraft:absorption",
-                    "duration": 15.0,
+                    "duration": 6.0,
                     "amplifier": 2
                 }
             }
@@ -40,7 +40,7 @@
                 "type": "STATUS_EFFECT",
                 "status_effect": {
                     "effect_id": "minecraft:resistance",
-                    "duration": 15.0,
+                    "duration": 6.0,
                     "amplifier": 0
                 }
             }
@@ -50,11 +50,11 @@
         "exhaust": 7.2,
         "cooldown": {
             "group": "weapon",
-            "duration": 36,
+            "duration": 30,
             "proportional": true
         },
         "item": {
-            "id": "runes:protection_stone"
+            "id": "#cfb:sigil_or_scroll"
         }
     }
 }

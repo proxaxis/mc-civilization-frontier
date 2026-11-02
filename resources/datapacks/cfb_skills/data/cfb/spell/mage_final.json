@@ -53,7 +53,8 @@
             "proportional": true
         },
         "item": {
-            "id": "runes:arcane_stone"
+            "id": "#cfb:high_tier_scroll",
+            "amount": 3
         }
     }
 }

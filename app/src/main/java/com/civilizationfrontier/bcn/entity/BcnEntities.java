@@ -33,6 +33,19 @@ public final class BcnEntities {
 					.fireImmune()
 					.noSave());
 
+	public static final EntityType<EnduranceWallEntity> ENDURANCE_WALL = register("endurance_wall",
+			EntityType.Builder.<EnduranceWallEntity>of(EnduranceWallEntity::new, MobCategory.MISC)
+					.sized(3.0F, 2.0F)
+					.clientTrackingRange(10)
+					.updateInterval(20)
+					.noSave());
+	public static final EntityType<ShadowCloneEntity> SHADOW_CLONE = register("shadow_clone",
+			EntityType.Builder.<ShadowCloneEntity>of(ShadowCloneEntity::new, MobCategory.MISC)
+					.sized(0.6F, 1.8F)
+					.clientTrackingRange(10)
+					.updateInterval(2)
+					.noSave());
+
 	private static <T extends Entity> EntityType<T> register(String name, EntityType.Builder<T> builder) {
 		ResourceKey<EntityType<?>> key = ResourceKey.create(Registries.ENTITY_TYPE, Bcn.id(name));
 		return Registry.register(BuiltInRegistries.ENTITY_TYPE, key, builder.build(key));
@@ -45,5 +58,9 @@ public final class BcnEntities {
 	}
 
 	public static void init() {
+		net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry
+				.register(ENDURANCE_WALL, EnduranceWallEntity.createWallAttributes());
+		net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry
+				.register(SHADOW_CLONE, ShadowCloneEntity.createCloneAttributes());
 	}
 }

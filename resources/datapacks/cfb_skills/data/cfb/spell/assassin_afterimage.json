@@ -26,7 +26,7 @@
                 "type": "STATUS_EFFECT",
                 "status_effect": {
                     "effect_id": "minecraft:speed",
-                    "duration": 8.0,
+                    "duration": 6.0,
                     "amplifier": 1
                 }
             }
@@ -36,7 +36,7 @@
                 "type": "STATUS_EFFECT",
                 "status_effect": {
                     "effect_id": "minecraft:jump_boost",
-                    "duration": 8.0,
+                    "duration": 6.0,
                     "amplifier": 0
                 }
             }
@@ -46,7 +46,7 @@
         "exhaust": 3.6,
         "cooldown": {
             "group": "weapon",
-            "duration": 18,
+            "duration": 20,
             "proportional": true
         }
     }

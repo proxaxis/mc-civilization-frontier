@@ -6,7 +6,8 @@
 		"FoodDataAccessor",
 		"FoodDataMixin",
 		"LivingEntityMixin",
-		"PlayerMixin"
+		"PlayerMixin",
+		"TargetingConditionsMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

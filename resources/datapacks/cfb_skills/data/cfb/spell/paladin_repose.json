@@ -27,19 +27,12 @@
     "impacts": [
         {
             "action": {
-                "type": "HEAL",
-                "heal": {
-                    "spell_power_coefficient": 4.0
-                }
-            }
-        },
-        {
-            "action": {
                 "type": "STATUS_EFFECT",
                 "status_effect": {
-                    "effect_id": "minecraft:regeneration",
-                    "duration": 10.0,
-                    "amplifier": 0
+                    "effect_id": "bcn:soul_repose",
+                    "duration": 300.0,
+                    "amplifier": 0,
+                    "show_particles": false
                 }
             }
         }

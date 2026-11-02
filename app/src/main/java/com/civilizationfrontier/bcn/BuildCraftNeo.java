@@ -36,5 +36,7 @@ public class BuildCraftNeo implements ModInitializer {
 		BcnProcessingRecipes.init();
 		BcnHungerHooks.init();
 		com.civilizationfrontier.bcn.skills.BcnSpecialMechanics.init();
+		com.civilizationfrontier.bcn.skills.BcnCombatHooks.init();
+		com.civilizationfrontier.bcn.skills.BcnPassiveAuras.init();
 	}
 }

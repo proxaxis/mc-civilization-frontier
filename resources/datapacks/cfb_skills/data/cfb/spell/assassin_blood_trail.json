@@ -39,7 +39,7 @@
         "exhaust": 2.4,
         "cooldown": {
             "group": "weapon",
-            "duration": 18,
+            "duration": 20,
             "proportional": true
         }
     }

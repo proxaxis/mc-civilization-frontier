@@ -27,21 +27,9 @@
     "impacts": [
         {
             "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "minecraft:resistance",
-                    "duration": 8.0,
-                    "amplifier": 0
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "minecraft:absorption",
-                    "duration": 8.0,
-                    "amplifier": 0
+                "type": "CUSTOM",
+                "custom": {
+                    "handler": "bcn:covering_shield"
                 }
             }
         }
@@ -50,7 +38,7 @@
         "exhaust": 4.8,
         "cooldown": {
             "group": "weapon",
-            "duration": 21,
+            "duration": 20,
             "proportional": true
         }
     }

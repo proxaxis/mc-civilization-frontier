@@ -58,11 +58,12 @@
         "exhaust": 11.52,
         "cooldown": {
             "group": "weapon",
-            "duration": 108,
+            "duration": 120,
             "proportional": true
         },
         "item": {
-            "id": "runes:healing_stone"
+            "id": "#cfb:high_tier_scroll",
+            "amount": 3
         }
     }
 }

@@ -18,20 +18,14 @@
         }
     },
     "target": {
-        "type": "AREA",
-        "area": {
-            "range": 6.0,
-            "include_caster": true
-        }
+        "type": "CASTER"
     },
     "impacts": [
         {
             "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "minecraft:resistance",
-                    "duration": 10.0,
-                    "amplifier": 1
+                "type": "CUSTOM",
+                "custom": {
+                    "handler": "bcn:endurance_wall"
                 }
             }
         }

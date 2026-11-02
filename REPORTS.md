@@ -1068,3 +1068,81 @@
   * 占位報酬 (mana→luck, circulation→armor_toughness, mercy→luck) が puffish 側に残存し二重適用中 (task-112 報告と同じ保留判断)
   * Mana Shield の換算率は blocked*4.0 exhaustion を暫定採用 (1 相殺点=半肉1個分). 仕様の「満腹度消費」量の再調整余地あり
   * 範囲味方への慈悲適用は未実装 (術者自身のみ). HUD への超過 saturation 表示もスコープ外
+
+## task-111 BCN 特殊スキル機構 (不屈の誓い/魂の安寧/忍耐の壁/影分身)
+
+* 結果: 4 機構すべて実装し、testserver で実機検証済み. IMPLEMENTATION.md の該当行を `[x]` 化、進捗サマリと設計論点 4/7 も更新
+* 実装:
+  * `skills/BcnSpecialMechanics` — `bcn:indomitability` / `bcn:soul_repose` / `bcn:shadow_clone` の MobEffect フラグを登録し、Fabric `ALLOW_DEATH` / `AFTER_DEATH` / `AFTER_RESPAWN` / `AFTER_DAMAGE` で各機構を駆動
+  * A. 不屈の誓い: フラグ保有プレイヤーが ALLOW_DEATH(致死確定, 体力<=0, インベントリ損失前の時点)で `setHealth(1)` + entity event 35(トーテムパーティクル+サウンド) + Resistance II 10s/火炎耐性 40s/Absorption 5s を付与し death をキャンセル. フラグは消費される
+  * B. 魂の安寧: ALLOW_DEATH で死亡座標+全インベントリをスナップショット、AFTER_DEATH(die() 完了後)で死亡 tick に生成された ItemEntity(age==0)を UUID 特定、AFTER_RESPAWN でドロップ削除→死亡座標へ TP(ディメンション跨ぎ対応)→スロット単位で復元. レコードは pending/confirmed の二段で管理し、不屈の誓いでのキャンセル時に誤発動しない
+  * C. 忍耐の壁: `entity/EnduranceWallEntity`(Mob 派生, HP60=耐久, 3x2 の当たり判定, noAi+noGravity+push 無効, `canBeCollidedWith`=true で実際に移動を遮断, 200tick で消滅). Spell Engine CUSTOM impact `bcn:endurance_wall` が術者の正面(カーディナル方向にスナップ)へ召喚
+  * D. 影分身: `entity/ShadowCloneEntity`(Mannequin 派生, `ResolvableProfile` に術者の GameProfile を複写 → 術者スキンで描画, HP40, 160tick). tick 毎(10tick 間隔)に術者を狙う Mob を半径 16m で自分へ引き受け. 術者の AFTER_DAMAGE で被弾の 50% を分身へ転送(heal+分身 hurt). CUSTOM impact `bcn:shadow_clone` が召喚+術者へフラグ付与
+  * スペル JSON: guardian_vow(BCN エフェクト 60s, CASTER), paladin_repose(bcn:soul_repose 300s, AIM), guardian_wall(CUSTOM impact), assassin_clone(CUSTOM impact) — 占位の Villager SPAWN/Resistance 等は撤去, コストは task-112 調整済み値を維持
+  * クライアント: `client/EnduranceWallRenderer`(ModelPart 薄板+entityTranslucent, 生成済みテクスチャ) / `client/ShadowCloneRenderer`(LivingEntityRenderer+PlayerModel+`PlayerSkinRenderCache` でスキン解決, 淡い青の tint), `ModelLayerRegistry` 登録
+  * アセット: mob_effect アイコン 3 種, `entity/endurance_wall.png`, lang(en/ja)に entity/effect 名追加. 検証用に `/bcn_wall` `/bcn_clone` デバッグコマンド追加(BcnCommands)
+* 実機検証 (testserver, carpet fake player Bot + RCON):
+  * 不屈の誓い: `damage Bot 99999` → 生存(約1HP), Resistance/火炎耐性/Absorption 付与, フラグ消費を確認
+  * 魂の安寧: フラグ付与→ダイヤ+土を持たせ `/kill` → リスポーン時に死亡座標[16,74,-48]へ TP, インベントリ復元(5+10), ドロップ品削除を確認
+  * 忍耐の壁: 召喚→HP60, 10秒で消滅. 壁越しのゾンビは壁 AABB を通過できず地形の下側を迂回(衝突の実効を確認)
+  * 影分身: `damage Bot 10` → Bot -5, 分身 -5(合計10分散を確認). ゾンビが Bot を無視して分身を集中攻撃→撃破(ターゲット引き受けを確認). 分身 NBT に `profile:{name:"Bot"}` を確認
+* 判明したこと:
+  * 26.3 のトーテム演出は LivingEntity.handleEntityEvent ではなく ClientPacketListener が entity event 35(パーティクル+TOTEM_USE+手元 totem アニメ)を処理する — サーバから `broadcastEntityEvent(entity,35)` で完全再現できる
+  * `ServerLivingEntityEvents.ALLOW_DEATH` は `actuallyHurt` 後の `isDeadOrDying() && die()` ラップ点で発火 → インベントリ損失前のスナップショットが取れる
+  * carpet fake player は死亡後 `/player X spawn` で respawn し AFTER_RESPAWN が発火する (自動蘇生なし). gamemode はリスポーン後も creative に戻る
+  * Mannequin は `setComponent(DataComponents.PROFILE, ResolvableProfile.createResolved(gp))` で任意プレイヤーのスキンを持つ人型エンティティになる (レンダラーは ClientAvatarEntity 必須の AvatarRenderer が使えないため独自実装)
+* 未解決・要判断:
+  * クライアント目視未検証 (分身スキン/壁テクスチャ/トーテム演出の見た目). クライアント接続時に要確認
+  * testserver は cfb_skills datapack 未マウントのためスペル巻物→impact の e2e は未検証 (handler 呼出しと同じ関数を /bcn_wall /bcn_clone で検証済み)
+  * 安寧レコードはメモリ保持のみ — 死亡→リスポーン間の再起動では復元されない
+  * ユーザーが ShadowCloneEntity の `removeWhenFarAway` override を削除 (そのまま採用, デプロイ済み jar は同等機能のまま)
+
+## task-109 BCN 戦闘と回復フック (クリティカル/肩代わり/受回復/デバフ耐性)
+
+* 結果: 4 機構すべて実装し、testserver で実機検証済み. IMPLEMENTATION.md の該当 6 行を `[x]` 化、進捗サマリと設計論点 4/5/7 も更新
+* 実装:
+  * `skills/BcnCombatHooks` — `bcn:covering_shield` / `bcn:martyrs_bond` / `bcn:deathblow` の MobEffect フラグを登録し、近接クリティカル, ダメージ肩代わり, 受回復増幅, 状態異常耐性の各機構を集約
+  * `mixin/LivingEntityMixin` — hurtServer の amount 書き換えに近接クリティカルを追加 (mana_shield と併存)、heal() 書き換えで受回復増幅、addEffect() の Inject+ModifyVariable で有害効果抑止
+  * A. 近接クリティカル: `source.is(PLAYER_ATTACK)` && 攻撃者がプレイヤーの被弾で、基礎 25% + `eye_lv`×2% の乱数判定. 成立時 1.5 倍 + `Player#crit` パーティクル + `level().playSound(PLAYER_ATTACK_CRIT)` のバニラ同演出. バニラ跳躍クリティカルとは別系統で乗算併存
+  * 致命打: `bcn:deathblow` 20s フラグ保有中の最初の近接攻撃を強制クリティカルにしフラグ消費. `assassin_deathblow.json` に CUSTOM impact `bcn:deathblow` を追加 (DMG impact は維持)
+  * B. ダメージ肩代わり: AFTER_DAMAGE で実被弾の 50% を `victim.heal` で返し、同量を術者へ `hurtServer(generic)` で転嫁 (術者防御で再計算される). `transferring` フラグで転嫁由来の再転嫁を防止
+  * 覆い隠す盾: `bcn:covering_shield` 6s フラグ保有術者の背後半球 (水平視線と術者→被害者ベクトルの内積<0) かつ半径 6m 内の味方プレイヤーに適用. `guardian_cover.json` は占位 Resistance/Absorption を撤去し CUSTOM impact `bcn:covering_shield` に置換
+  * 苦痛の代償: CUSTOM impact `bcn:martyrs_bond` が対象→術者のペアを期限付きメモリ記録 + 対象へ 6s フラグ付与. 術者が同一ディメンション半径 16m 内に生存中のみ適用. `paladin_martyr.json` は占位 HEAL/Resistance を撤去
+  * C. 聖なる結界: heal() の amount を `barrier_lv`×4% 増幅 (自然回復, ポーション, スペル回復を含む全 heal 経路)
+  * D. 信仰の耐性: 有害効果の付与で `faith_lv`×5% の持続時間割引 (`withScaledDuration` 複製). 即効系または残り 1 tick 以下は同確率で付与自体をキャンセル
+  * `BcnSkillTiers` に `vitalEyeTier`/`holyBarrierTier`/`faithResilienceTier` を追加 (タスク 108 の puffish 連携を再利用). cfb datapack 未搭載環境向けに `/bcn_tier <cat> <base> <tier>` デバッグ上書きを追加、`/bcn_bond <target>` で結束検証を可能にした
+  * アセット: mob_effect アイコン 3 種, lang(en/ja)に効果名追加
+* 実機検証 (testserver, carpet fake player Bot/Bot2 + RCON):
+  * クリティカル: 石剣連続攻撃で通常 ~0.94 / クリティカル ~1.425(×1.5) の 2 水準を確認. `bcn:deathblow` 付与後の初撃でフラグ消費+クリティカル化を確認
+  * 覆い隠す盾: Bot 北向き, Bot2 を背後(+Z 2m)へ配置し `damage Bot2 8` → 実被弾を折半して双方 -2.5. Bot2 を前面(-Z)へ移すと転嫁なしで全額被弾(背後判定の実効確認)
+  * 苦痛の代償: `/bcn_bond` で Bot2→Bot のペア記録後 `damage Bot2 10` → Bot2 実損 5 + Bot 転嫁 5 (位置非依存を確認)
+  * 聖なる結界: `barrier_lv` T5 上書き後 `instant_health` → 基礎 4.0 が 4.8 回復 (+20%)
+  * 信仰の耐性: `faith_lv` T5 上書き後 poison 100s → 持続 1499tick (2000×0.75, -25%). `instant_damage` 複数回試行で無効化事象(体力不変)を確認
+* 判明したこと:
+  * 26.3 の `Player#crit(Entity)` は `ClientboundAnimatePacket`(パーティクル)のみ送出する — バニラは `attackVisualEffects` 内で private の `playServerSideSound(PLAYER_ATTACK_CRIT)` を別途呼ぶため、BCN 側でも `level().playSound` で音を補完した
+  * hurtServer の ModifyVariable を複数登録しても amount は逐次適用される (mana_shield → meleeCrit の順で独立に動作)
+  * `/damage` は汎用タイプでも invulnerableTime の減算対象 — 検証で実被弾が申告値より小さくなることがある (AFTER_DAMAGE の damageTaken は実測値なので肩代わり量は正確に折半された)
+  * carpet fake player は `Bot`/`Bot2` 名で spawn 可能 (実在プロファイルに依存する環境差あり)
+* 未解決・要判断:
+  * 苦痛の代償のペア記録はメモリ保持のみ — サーバ再起動で消失 (フラグ効果時間と同じ短命なので実害は限定的)
+  * 覆い隠す盾の"味方" 判定はプレイヤー限定 (パーティシステム不在のため). Mob 味方への拡張は未対応
+  * バニラ跳躍クリティカルと本機構は独立に乗算される (併存時 2.25 倍). 設計上の別系統扱いを採用
+  * クリティカル演出のクライアント目視は未確認 (サーバ側では `Player#crit` 呼出を実施)
+  * testserver は cfb_skills datapack 未マウントのためスペル巻物→CUSTOM impact の e2e は未検証 (handler と同じ関数をコマンド/エフェクト経由で検証済み)
+
+## task-110 BCN 探知半径・オーラ機構 (威圧/殺気/清らかな息吹)
+
+* 結果: 3 機構すべて実装し `gradle build` 成功 (実機検証は docker 操作禁止のため未実施). IMPLEMENTATION.md の該当 3 行を `[x]` 化、進捗サマリと設計論点 2/7 も更新
+* 実装:
+  * `mixin/TargetingConditionsMixin` — `TargetingConditions.test(ServerLevel,LivingEntity,LivingEntity)` 内の `LivingEntity.distanceToSqr(DDD)` 呼出を Redirect. `isCombat` かつターゲットがプレイヤーの時のみ、距離を `max(0, dist - 2m×presenceTier) / (1 - 0.04×auraTier)` へ変換 → 実効探知半径は `(1-0.04×auraTier)×max(follow_range×可視率,2) + 2m×presenceTier`. 合成ルール: 殺気の乗算割引を基礎半径へ先に、威圧の加算メートルを後に適用 (非戦闘条件は除外)
+  * `skills/BcnPassiveAuras` — `ServerTickEvents.END_SERVER_TICK` で 20tick 毎に稼働. 各 breath 保持者の周囲 8m (同一ディメンション, 生存, 非スペクテイター) の全プレイヤー (保持者自身を含む) へ、対象自身の最大体力の 2%×Tier を `heal`. 重複オーラは対象単位で最大 Tier のみ適用し加算しない
+  * 解釈の確定: 「自然回復 +X%/s」は対象の最大体力 X%/s を直接回復する常時オーラとし、バニラ自然回復の加速ではなく独立回復. 半径は 8m
+  * `BuildCraftNeo` に `BcnPassiveAuras.init()` を登録、`bcn.mixins.json` に `TargetingConditionsMixin` を追加、`BcnSkillTiers` に presence/aura/breath Tier 取得を追加 (puffish 未存在時は 0)
+* 判明したこと:
+  * 26.3 (mojmap) の敵対 Mob 探知は `NearestAttackableTargetGoal` が `TargetingConditions.forCombat().range(getFollowRange())` を組み `test()` で評価する経路. ターゲット距離判定は `distSqr > max(range×getVisibilityPercent,2)^2` の 1 箇所のみで、ここを潰せば取得・維持の両経路に効く
+  * プレイヤー走査 (`ServerEntityGetter.getNearestPlayer` → `getNearestEntity(List,…)`) は全プレイヤー列挙で AABB 事前フィルタが無いため、威圧の +Xm 延長が探知ボックスでクリップされない. 非プレイヤー経路 (`getEntitiesOfClass`) には follow_range の AABB 事前フィルタがあるが本パッシブの対象はプレイヤーのみ
+  * `getVisibilityPercent` (スニーク/不可視の可視率) は range 側の乗算なので、殺気割引は可視率低下後の半径に掛かり、威圧加算はその外側で機能する (ステルス系との相性はこの順序で自然に成立)
+* 未解決・要判断:
+  * 実機検証は未実施 (docker 操作・サーバ再起動禁止の指示). `/bcn_tier <category> <base> <tier>` デバッグコマンドで Tier を強制して検証可能
+  * 威圧の +Xm は可視率乗算後の半径に対する加算のため、スニーク/不可視中も +Xm は有効. 「探知されやすい」仕様と整合するが解釈の余地あり
+  * aura T5 で割引係数は 0.8 が下限 (係数が 0 以下にはならない設計)

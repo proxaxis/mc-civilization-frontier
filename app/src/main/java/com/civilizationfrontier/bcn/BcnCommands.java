@@ -40,6 +40,83 @@ public final class BcnCommands {
 				.then(Commands.argument("amount", LongArgumentType.longArg())
 						.executes(ctx -> addEfp(ctx.getSource(),
 								LongArgumentType.getLong(ctx, "amount")))));
+		d.register(Commands.literal("bcn_wall")
+				.requires(src -> src.permissions().hasPermission(Permissions.COMMANDS_GAMEMASTER))
+				.executes(ctx -> spawnWall(ctx.getSource())));
+		d.register(Commands.literal("bcn_clone")
+				.requires(src -> src.permissions().hasPermission(Permissions.COMMANDS_GAMEMASTER))
+				.executes(ctx -> spawnClone(ctx.getSource())));
+		d.register(Commands.literal("bcn_bond")
+				.requires(src -> src.permissions().hasPermission(Permissions.COMMANDS_GAMEMASTER))
+				.then(Commands.argument("target",
+								net.minecraft.commands.arguments.EntityArgument.entity())
+						.executes(ctx -> bond(ctx.getSource(),
+								net.minecraft.commands.arguments.EntityArgument
+										.getEntity(ctx, "target")))));
+		d.register(Commands.literal("bcn_tier")
+				.requires(src -> src.permissions().hasPermission(Permissions.COMMANDS_GAMEMASTER))
+				.then(Commands.argument("category",
+								com.mojang.brigadier.arguments.StringArgumentType.word())
+						.then(Commands.argument("base",
+								com.mojang.brigadier.arguments.StringArgumentType.word())
+								.then(Commands.argument("tier",
+												com.mojang.brigadier.arguments.IntegerArgumentType
+														.integer(-1, 5))
+										.executes(ctx -> debugTier(ctx.getSource(),
+												com.mojang.brigadier.arguments.StringArgumentType
+														.getString(ctx, "category"),
+												com.mojang.brigadier.arguments.StringArgumentType
+														.getString(ctx, "base"),
+												com.mojang.brigadier.arguments.IntegerArgumentType
+														.getInteger(ctx, "tier")))))));
+	}
+
+	private static int bond(CommandSourceStack src, net.minecraft.world.entity.Entity target) {
+		if (!(src.getEntity() instanceof net.minecraft.server.level.ServerPlayer caster)) {
+			src.sendSystemMessage(Component.literal("only players can bond"));
+			return 0;
+		}
+		if (!(target instanceof net.minecraft.world.entity.LivingEntity living)) {
+			src.sendSystemMessage(Component.literal("target must be a living entity"));
+			return 0;
+		}
+		com.civilizationfrontier.bcn.skills.BcnCombatHooks.applyMartyrBond(caster, living);
+		src.sendSystemMessage(Component.literal("bonded " + target.getUUID() + " to " + caster.getName().getString()));
+		return 1;
+	}
+
+	private static int debugTier(CommandSourceStack src, String category, String base, int tier) {
+		if (!(src.getEntity() instanceof net.minecraft.server.level.ServerPlayer player)) {
+			src.sendSystemMessage(Component.literal("only players can set debug tiers"));
+			return 0;
+		}
+		com.civilizationfrontier.bcn.skills.BcnSkillTiers
+				.setDebugTier(player, category, base, tier);
+		src.sendSystemMessage(Component.literal(
+				"debug tier " + category + "/" + base + " = " + tier));
+		return 1;
+	}
+
+	private static int spawnWall(CommandSourceStack src) {
+		var entity = com.civilizationfrontier.bcn.skills.BcnSpecialMechanics
+				.spawnEnduranceWall(src.getEntity() instanceof net.minecraft.world.entity.LivingEntity living
+						? living : null);
+		if (entity == null) {
+			src.sendSystemMessage(Component.literal("wall spawn failed"));
+			return 0;
+		}
+		src.sendSystemMessage(Component.literal("wall spawned: " + entity.getUUID()));
+		return 1;
+	}
+
+	private static int spawnClone(CommandSourceStack src) {
+		if (!(src.getEntity() instanceof net.minecraft.server.level.ServerPlayer player)) {
+			src.sendSystemMessage(Component.literal("only players can spawn clones"));
+			return 0;
+		}
+		var clone = com.civilizationfrontier.bcn.skills.BcnSpecialMechanics.spawnShadowClone(player);
+		src.sendSystemMessage(Component.literal("clone spawned: " + clone.getUUID()));
+		return 1;
 	}
 
 	private static int feedMj(CommandSourceStack src, BlockPos pos, long amount) {

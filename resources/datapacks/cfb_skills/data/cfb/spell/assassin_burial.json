@@ -38,11 +38,8 @@
         "exhaust": 9.6,
         "cooldown": {
             "group": "weapon",
-            "duration": 108,
+            "duration": 90,
             "proportional": true
-        },
-        "item": {
-            "id": "runes:arcane_stone"
         }
     }
 }

@@ -26,8 +26,8 @@
                 "type": "STATUS_EFFECT",
                 "status_effect": {
                     "effect_id": "minecraft:strength",
-                    "duration": 5.0,
-                    "amplifier": 1
+                    "duration": 12.0,
+                    "amplifier": 0
                 }
             }
         },
@@ -36,7 +36,7 @@
                 "type": "STATUS_EFFECT",
                 "status_effect": {
                     "effect_id": "minecraft:speed",
-                    "duration": 5.0,
+                    "duration": 12.0,
                     "amplifier": 0
                 }
             }
@@ -46,7 +46,7 @@
         "exhaust": 4.8,
         "cooldown": {
             "group": "weapon",
-            "duration": 24,
+            "duration": 40,
             "proportional": true
         }
     }

@@ -50,7 +50,7 @@
                 "type": "STATUS_EFFECT",
                 "status_effect": {
                     "effect_id": "spell_engine:immobilize",
-                    "duration": 2.0,
+                    "duration": 6.0,
                     "amplifier": 0
                 }
             }
@@ -64,7 +64,7 @@
             "proportional": true
         },
         "item": {
-            "id": "runes:arcane_stone"
+            "id": "#cfb:high_tier_scroll"
         }
     }
 }

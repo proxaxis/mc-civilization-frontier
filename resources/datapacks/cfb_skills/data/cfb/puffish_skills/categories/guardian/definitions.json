@@ -1,772 +1,772 @@
 {
-  "physique_lv1": {
-    "title": "鋼の肉体 Lv1 - Iron Physique",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Iron Physique Lv1(累計 4%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:max_health",
-          "value": 0.04,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+ "physique_lv1": {
+  "title": "鋼の肉体 Lv1 - Iron Physique",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "physique_lv2": {
-    "title": "鋼の肉体 Lv2 - Iron Physique",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Iron Physique Lv2(累計 8%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:max_health",
-          "value": 0.08,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Iron Physique Lv1(累計 4%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:max_health",
+     "value": 0.04,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "physique_lv2": {
+  "title": "鋼の肉体 Lv2 - Iron Physique",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "physique_lv3": {
-    "title": "鋼の肉体 Lv3 - Iron Physique",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Iron Physique Lv3(累計 12%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:max_health",
-          "value": 0.12,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Iron Physique Lv2(累計 8%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:max_health",
+     "value": 0.0384615,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "physique_lv3": {
+  "title": "鋼の肉体 Lv3 - Iron Physique",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "physique_lv4": {
-    "title": "鋼の肉体 Lv4 - Iron Physique",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Iron Physique Lv4(累計 16%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:max_health",
-          "value": 0.16,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Iron Physique Lv3(累計 12%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:max_health",
+     "value": 0.037037,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "physique_lv4": {
+  "title": "鋼の肉体 Lv4 - Iron Physique",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "physique_lv5": {
-    "title": "鋼の肉体 Lv5 - Iron Physique",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Iron Physique Lv5(累計 20%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:max_health",
-          "value": 0.2,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Iron Physique Lv4(累計 16%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:max_health",
+     "value": 0.0357143,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "physique_lv5": {
+  "title": "鋼の肉体 Lv5 - Iron Physique",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "plating_lv1": {
-    "title": "重装甲適性 Lv1 - Heavy Plating",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Heavy Plating Lv1(累計 3%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:armor",
-          "value": 0.03,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Iron Physique Lv5(累計 20%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:max_health",
+     "value": 0.0344828,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "plating_lv1": {
+  "title": "重装甲適性 Lv1 - Heavy Plating",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "plating_lv2": {
-    "title": "重装甲適性 Lv2 - Heavy Plating",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Heavy Plating Lv2(累計 6%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:armor",
-          "value": 0.06,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Heavy Plating Lv1(累計 3%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:armor",
+     "value": 0.03,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "plating_lv2": {
+  "title": "重装甲適性 Lv2 - Heavy Plating",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "plating_lv3": {
-    "title": "重装甲適性 Lv3 - Heavy Plating",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Heavy Plating Lv3(累計 9%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:armor",
-          "value": 0.09,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Heavy Plating Lv2(累計 6%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:armor",
+     "value": 0.0291262,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "plating_lv3": {
+  "title": "重装甲適性 Lv3 - Heavy Plating",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "plating_lv4": {
-    "title": "重装甲適性 Lv4 - Heavy Plating",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Heavy Plating Lv4(累計 12%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:armor",
-          "value": 0.12,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Heavy Plating Lv3(累計 9%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:armor",
+     "value": 0.0283019,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "plating_lv4": {
+  "title": "重装甲適性 Lv4 - Heavy Plating",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "plating_lv5": {
-    "title": "重装甲適性 Lv5 - Heavy Plating",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Heavy Plating Lv5(累計 15%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:armor",
-          "value": 0.15,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Heavy Plating Lv4(累計 12%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:armor",
+     "value": 0.0275229,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "plating_lv5": {
+  "title": "重装甲適性 Lv5 - Heavy Plating",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "stance_lv1": {
-    "title": "不動の足場 Lv1 - Stalwart Stance",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Stalwart Stance Lv1(累計 10%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:knockback_resistance",
-          "value": 0.1,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Heavy Plating Lv5(累計 15%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:armor",
+     "value": 0.0267857,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "stance_lv1": {
+  "title": "不動の足場 Lv1 - Stalwart Stance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "stance_lv2": {
-    "title": "不動の足場 Lv2 - Stalwart Stance",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Stalwart Stance Lv2(累計 20%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:knockback_resistance",
-          "value": 0.2,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Stalwart Stance Lv1(累計 10%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:knockback_resistance",
+     "value": 0.1,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "stance_lv2": {
+  "title": "不動の足場 Lv2 - Stalwart Stance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "stance_lv3": {
-    "title": "不動の足場 Lv3 - Stalwart Stance",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Stalwart Stance Lv3(累計 30%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:knockback_resistance",
-          "value": 0.3,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Stalwart Stance Lv2(累計 20%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:knockback_resistance",
+     "value": 0.0909091,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "stance_lv3": {
+  "title": "不動の足場 Lv3 - Stalwart Stance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "stance_lv4": {
-    "title": "不動の足場 Lv4 - Stalwart Stance",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Stalwart Stance Lv4(累計 40%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:knockback_resistance",
-          "value": 0.4,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Stalwart Stance Lv3(累計 30%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:knockback_resistance",
+     "value": 0.0833333,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "stance_lv4": {
+  "title": "不動の足場 Lv4 - Stalwart Stance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "stance_lv5": {
-    "title": "不動の足場 Lv5 - Stalwart Stance",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Stalwart Stance Lv5(累計 50%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:knockback_resistance",
-          "value": 0.5,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Stalwart Stance Lv4(累計 40%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:knockback_resistance",
+     "value": 0.0769231,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "stance_lv5": {
+  "title": "不動の足場 Lv5 - Stalwart Stance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "shield_lv1": {
-    "title": "巨盾の心得 Lv1 - Greatshield Mastery",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Greatshield Mastery Lv1(累計 6%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:armor_toughness",
-          "value": 0.06,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Stalwart Stance Lv5(累計 50%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:knockback_resistance",
+     "value": 0.0714286,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "shield_lv1": {
+  "title": "巨盾の心得 Lv1 - Greatshield Mastery",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "shield_lv2": {
-    "title": "巨盾の心得 Lv2 - Greatshield Mastery",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Greatshield Mastery Lv2(累計 12%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:armor_toughness",
-          "value": 0.12,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Greatshield Mastery Lv1(累計 6%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:armor_toughness",
+     "value": 0.06,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "shield_lv2": {
+  "title": "巨盾の心得 Lv2 - Greatshield Mastery",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "shield_lv3": {
-    "title": "巨盾の心得 Lv3 - Greatshield Mastery",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Greatshield Mastery Lv3(累計 18%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:armor_toughness",
-          "value": 0.18,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Greatshield Mastery Lv2(累計 12%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:armor_toughness",
+     "value": 0.0566038,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "shield_lv3": {
+  "title": "巨盾の心得 Lv3 - Greatshield Mastery",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "shield_lv4": {
-    "title": "巨盾の心得 Lv4 - Greatshield Mastery",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Greatshield Mastery Lv4(累計 24%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:armor_toughness",
-          "value": 0.24,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Greatshield Mastery Lv3(累計 18%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:armor_toughness",
+     "value": 0.0535714,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "shield_lv4": {
+  "title": "巨盾の心得 Lv4 - Greatshield Mastery",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "shield_lv5": {
-    "title": "巨盾の心得 Lv5 - Greatshield Mastery",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Greatshield Mastery Lv5(累計 30%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:armor_toughness",
-          "value": 0.3,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Greatshield Mastery Lv4(累計 24%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:armor_toughness",
+     "value": 0.0508475,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "shield_lv5": {
+  "title": "巨盾の心得 Lv5 - Greatshield Mastery",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "presence_lv1": {
-    "title": "挑発の威圧 Lv1 - Provoking Presence",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Provoking Presence Lv1(累計 2%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:luck",
-          "value": 0.02,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Greatshield Mastery Lv5(累計 30%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:armor_toughness",
+     "value": 0.0483871,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "presence_lv1": {
+  "title": "挑発の威圧 Lv1 - Provoking Presence",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "presence_lv2": {
-    "title": "挑発の威圧 Lv2 - Provoking Presence",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Provoking Presence Lv2(累計 4%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:luck",
-          "value": 0.04,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Provoking Presence Lv1(累計 2%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:luck",
+     "value": 0.02,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "presence_lv2": {
+  "title": "挑発の威圧 Lv2 - Provoking Presence",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "presence_lv3": {
-    "title": "挑発の威圧 Lv3 - Provoking Presence",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Provoking Presence Lv3(累計 6%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:luck",
-          "value": 0.06,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Provoking Presence Lv2(累計 4%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:luck",
+     "value": 0.0196078,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "presence_lv3": {
+  "title": "挑発の威圧 Lv3 - Provoking Presence",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "presence_lv4": {
-    "title": "挑発の威圧 Lv4 - Provoking Presence",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Provoking Presence Lv4(累計 8%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:luck",
-          "value": 0.08,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Provoking Presence Lv3(累計 6%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:luck",
+     "value": 0.0192308,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "presence_lv4": {
+  "title": "挑発の威圧 Lv4 - Provoking Presence",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "presence_lv5": {
-    "title": "挑発の威圧 Lv5 - Provoking Presence",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "description": "Provoking Presence Lv5(累計 10%%)",
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "minecraft:luck",
-          "value": 0.1,
-          "operation": "multiply_total"
-        }
-      }
-    ]
+  "description": "Provoking Presence Lv4(累計 8%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:luck",
+     "value": 0.0188679,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "presence_lv5": {
+  "title": "挑発の威圧 Lv5 - Provoking Presence",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
   },
-  "bulwark": {
-    "title": "鉄壁の構え - Bulwark Stance",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:paper"
-      }
-    },
-    "description": "Bulwark Stance アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_bulwark\"],pool:\"rogues:spell_scroll/warrior\"}]"
-        }
-      }
-    ]
+  "description": "Provoking Presence Lv5(累計 10%%)",
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:luck",
+     "value": 0.0185185,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "bulwark": {
+  "title": "鉄壁の構え - Bulwark Stance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
   },
-  "charge": {
-    "title": "盾突撃 - Shield Charge",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:paper"
-      }
-    },
-    "description": "Shield Charge アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_charge\"],pool:\"rogues:spell_scroll/warrior\"}]"
-        }
-      }
-    ]
+  "description": "Bulwark Stance アンロック(巻物を獲得し、結合台で呪文書へ結合)",
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_bulwark\"],pool:\"rogues:spell_scroll/warrior\"}]"
+    }
+   }
+  ]
+ },
+ "charge": {
+  "title": "盾突撃 - Shield Charge",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
   },
-  "barrage": {
-    "title": "楯の乱打 - Shield Barrage",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:paper"
-      }
-    },
-    "description": "Shield Barrage アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_barrage\"],pool:\"rogues:spell_scroll/warrior\"}]"
-        }
-      }
-    ]
+  "description": "Shield Charge アンロック(巻物を獲得し、結合台で呪文書へ結合)",
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_charge\"],pool:\"rogues:spell_scroll/warrior\"}]"
+    }
+   }
+  ]
+ },
+ "barrage": {
+  "title": "楯の乱打 - Shield Barrage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
   },
-  "roar": {
-    "title": "守護の咆哮 - Guardian's Roar",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:paper"
-      }
-    },
-    "description": "Guardian's Roar アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_roar\"],pool:\"rogues:spell_scroll/warrior\"}]"
-        }
-      }
-    ]
+  "description": "Shield Barrage アンロック(巻物を獲得し、結合台で呪文書へ結合)",
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_barrage\"],pool:\"rogues:spell_scroll/warrior\"}]"
+    }
+   }
+  ]
+ },
+ "roar": {
+  "title": "守護の咆哮 - Guardian's Roar",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
   },
-  "resolve": {
-    "title": "鉄の抵抗 - Iron Resolve",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:paper"
-      }
-    },
-    "description": "Iron Resolve アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_resolve\"],pool:\"rogues:spell_scroll/warrior\"}]"
-        }
-      }
-    ]
+  "description": "Guardian's Roar アンロック(巻物を獲得し、結合台で呪文書へ結合)",
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_roar\"],pool:\"rogues:spell_scroll/warrior\"}]"
+    }
+   }
+  ]
+ },
+ "resolve": {
+  "title": "鉄の抵抗 - Iron Resolve",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
   },
-  "bastion": {
-    "title": "城塞の号令 - Bastion Call",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:paper"
-      }
-    },
-    "description": "Bastion Call アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_bastion\"],pool:\"rogues:spell_scroll/warrior\"}]"
-        }
-      }
-    ]
+  "description": "Iron Resolve アンロック(巻物を獲得し、結合台で呪文書へ結合)",
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_resolve\"],pool:\"rogues:spell_scroll/warrior\"}]"
+    }
+   }
+  ]
+ },
+ "bastion": {
+  "title": "城塞の号令 - Bastion Call",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
   },
-  "wall": {
-    "title": "忍耐の壁 - Wall of Endurance",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:paper"
-      }
-    },
-    "description": "Wall of Endurance アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_wall\"],pool:\"rogues:spell_scroll/warrior\"}]"
-        }
-      }
-    ]
+  "description": "Bastion Call アンロック(巻物を獲得し、結合台で呪文書へ結合)",
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_bastion\"],pool:\"rogues:spell_scroll/warrior\"}]"
+    }
+   }
+  ]
+ },
+ "wall": {
+  "title": "忍耐の壁 - Wall of Endurance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
   },
-  "cover": {
-    "title": "覆い隠す盾 - Covering Shield",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:paper"
-      }
-    },
-    "description": "Covering Shield アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_cover\"],pool:\"rogues:spell_scroll/warrior\"}]"
-        }
-      }
-    ]
+  "description": "Wall of Endurance アンロック(巻物を獲得し、結合台で呪文書へ結合)",
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_wall\"],pool:\"rogues:spell_scroll/warrior\"}]"
+    }
+   }
+  ]
+ },
+ "cover": {
+  "title": "覆い隠す盾 - Covering Shield",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
   },
-  "flesh_roar": {
-    "title": "肉壁の咆哮 - Flesh Wall Roar",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:paper"
-      }
-    },
-    "description": "Flesh Wall Roar アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_flesh_roar\"],pool:\"rogues:spell_scroll/warrior\"}]"
-        }
-      }
-    ]
+  "description": "Covering Shield アンロック(巻物を獲得し、結合台で呪文書へ結合)",
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_cover\"],pool:\"rogues:spell_scroll/warrior\"}]"
+    }
+   }
+  ]
+ },
+ "flesh_roar": {
+  "title": "肉壁の咆哮 - Flesh Wall Roar",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
   },
-  "second_wind": {
-    "title": "起死回生 - Second Wind",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:paper"
-      }
-    },
-    "description": "Second Wind アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_second_wind\"],pool:\"rogues:spell_scroll/warrior\"}]"
-        }
-      }
-    ]
+  "description": "Flesh Wall Roar アンロック(巻物を獲得し、結合台で呪文書へ結合)",
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_flesh_roar\"],pool:\"rogues:spell_scroll/warrior\"}]"
+    }
+   }
+  ]
+ },
+ "second_wind": {
+  "title": "起死回生 - Second Wind",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
   },
-  "seismic": {
-    "title": "地震槌 - Seismic Slam",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:paper"
-      }
-    },
-    "description": "Seismic Slam アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_seismic\"],pool:\"rogues:spell_scroll/warrior\"}]"
-        }
-      }
-    ]
+  "description": "Second Wind アンロック(巻物を獲得し、結合台で呪文書へ結合)",
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_second_wind\"],pool:\"rogues:spell_scroll/warrior\"}]"
+    }
+   }
+  ]
+ },
+ "seismic": {
+  "title": "地震槌 - Seismic Slam",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
   },
-  "def_field": {
-    "title": "防戦結界 - Defensive Field",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:paper"
-      }
-    },
-    "description": "Defensive Field アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_def_field\"],pool:\"rogues:spell_scroll/warrior\"}]"
-        }
-      }
-    ]
+  "description": "Seismic Slam アンロック(巻物を獲得し、結合台で呪文書へ結合)",
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_seismic\"],pool:\"rogues:spell_scroll/warrior\"}]"
+    }
+   }
+  ]
+ },
+ "def_field": {
+  "title": "防戦結界 - Defensive Field",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
   },
-  "vow": {
-    "title": "不屈の誓い - Vow of Indomitability",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:paper"
-      }
-    },
-    "description": "Vow of Indomitability アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_vow\"],pool:\"rogues:spell_scroll/warrior\"}]"
-        }
-      }
-    ]
+  "description": "Defensive Field アンロック(巻物を獲得し、結合台で呪文書へ結合)",
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_def_field\"],pool:\"rogues:spell_scroll/warrior\"}]"
+    }
+   }
+  ]
+ },
+ "vow": {
+  "title": "不屈の誓い - Vow of Indomitability",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
   },
-  "aegis": {
-    "title": "聖盾の加護 - Aegis Ward",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:paper"
-      }
-    },
-    "description": "Aegis Ward アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_aegis\"],pool:\"rogues:spell_scroll/warrior\"}]"
-        }
-      }
-    ]
+  "description": "Vow of Indomitability アンロック(巻物を獲得し、結合台で呪文書へ結合)",
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_vow\"],pool:\"rogues:spell_scroll/warrior\"}]"
+    }
+   }
+  ]
+ },
+ "aegis": {
+  "title": "聖盾の加護 - Aegis Ward",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
   },
-  "unbreakable": {
-    "title": "断固たる防壁 - Unbreakable Bulwark",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:paper"
-      }
-    },
-    "description": "Unbreakable Bulwark アンロック(巻物を獲得し、結合台で呪文書へ結合)",
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_unbreakable\"],pool:\"rogues:spell_scroll/warrior\"}]"
-        }
-      }
-    ]
-  }
+  "description": "Aegis Ward アンロック(巻物を獲得し、結合台で呪文書へ結合)",
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_aegis\"],pool:\"rogues:spell_scroll/warrior\"}]"
+    }
+   }
+  ]
+ },
+ "unbreakable": {
+  "title": "断固たる防壁 - Unbreakable Bulwark",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:paper"
+   }
+  },
+  "description": "Unbreakable Bulwark アンロック(巻物を獲得し、結合台で呪文書へ結合)",
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "give @s spell_engine:spell_scroll[spell_engine:spell_container={spell_ids:[\"cfb:guardian_unbreakable\"],pool:\"rogues:spell_scroll/warrior\"}]"
+    }
+   }
+  ]
+ }
 }

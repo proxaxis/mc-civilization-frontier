@@ -27,7 +27,7 @@
                 "status_effect": {
                     "effect_id": "spell_power:fire",
                     "duration": 15.0,
-                    "amplifier": 1
+                    "amplifier": 2
                 }
             }
         },
@@ -37,7 +37,7 @@
                 "status_effect": {
                     "effect_id": "spell_power:frost",
                     "duration": 15.0,
-                    "amplifier": 1
+                    "amplifier": 2
                 }
             }
         },
@@ -47,7 +47,7 @@
                 "status_effect": {
                     "effect_id": "spell_power:lightning",
                     "duration": 15.0,
-                    "amplifier": 1
+                    "amplifier": 2
                 }
             }
         }
@@ -56,7 +56,7 @@
         "exhaust": 6.0,
         "cooldown": {
             "group": "weapon",
-            "duration": 42,
+            "duration": 90,
             "proportional": true
         }
     }

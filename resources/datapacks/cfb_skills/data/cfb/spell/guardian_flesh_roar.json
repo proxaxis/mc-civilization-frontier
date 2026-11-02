@@ -37,7 +37,7 @@
             "action": {
                 "type": "STATUS_EFFECT",
                 "status_effect": {
-                    "effect_id": "minecraft:strength",
+                    "effect_id": "minecraft:resistance",
                     "duration": 10.0,
                     "amplifier": 0
                 }

@@ -34,7 +34,7 @@
                 "type": "STATUS_EFFECT",
                 "status_effect": {
                     "effect_id": "minecraft:regeneration",
-                    "duration": 5.0,
+                    "duration": 10.0,
                     "amplifier": 0
                 }
             }
@@ -44,7 +44,7 @@
         "exhaust": 5.33,
         "cooldown": {
             "group": "weapon",
-            "duration": 42,
+            "duration": 50,
             "proportional": true
         }
     }

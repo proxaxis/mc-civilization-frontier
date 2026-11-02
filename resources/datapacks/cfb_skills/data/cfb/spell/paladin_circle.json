@@ -48,11 +48,8 @@
         "exhaust": 6.0,
         "cooldown": {
             "group": "weapon",
-            "duration": 30,
+            "duration": 40,
             "proportional": true
-        },
-        "item": {
-            "id": "runes:healing_stone"
         }
     }
 }

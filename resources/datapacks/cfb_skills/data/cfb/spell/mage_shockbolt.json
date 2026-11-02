@@ -48,11 +48,11 @@
         "exhaust": 3.6,
         "cooldown": {
             "group": "weapon",
-            "duration": 7,
+            "duration": 12,
             "proportional": true
         },
         "item": {
-            "id": "runes:arcane_stone"
+            "id": "runes:lightning_stone"
         }
     }
 }

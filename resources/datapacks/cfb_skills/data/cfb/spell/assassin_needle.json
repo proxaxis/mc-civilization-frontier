@@ -58,11 +58,11 @@
         "exhaust": 4.8,
         "cooldown": {
             "group": "weapon",
-            "duration": 21,
+            "duration": 25,
             "proportional": true
         },
         "item": {
-            "id": "runes:arcane_stone"
+            "id": "minecraft:fermented_spider_eye"
         }
     }
 }

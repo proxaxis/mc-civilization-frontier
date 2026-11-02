@@ -50,11 +50,11 @@
         "exhaust": 4.8,
         "cooldown": {
             "group": "weapon",
-            "duration": 24,
+            "duration": 30,
             "proportional": true
         },
         "item": {
-            "id": "runes:protection_stone"
+            "id": "minecraft:gunpowder"
         }
     }
 }

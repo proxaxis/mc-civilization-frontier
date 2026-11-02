@@ -47,11 +47,12 @@
         "exhaust": 4.8,
         "cooldown": {
             "group": "weapon",
-            "duration": 12,
+            "duration": 15,
             "proportional": true
         },
         "item": {
-            "id": "runes:fire_stone"
+            "id": "runes:fire_stone",
+            "amount": 2
         }
     }
 }

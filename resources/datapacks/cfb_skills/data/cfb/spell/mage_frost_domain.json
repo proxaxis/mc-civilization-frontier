@@ -30,7 +30,7 @@
                 "type": "STATUS_EFFECT",
                 "status_effect": {
                     "effect_id": "minecraft:slowness",
-                    "duration": 8.0,
+                    "duration": 6.0,
                     "amplifier": 1
                 }
             }
@@ -49,11 +49,12 @@
         "exhaust": 6.0,
         "cooldown": {
             "group": "weapon",
-            "duration": 24,
+            "duration": 25,
             "proportional": true
         },
         "item": {
-            "id": "runes:frost_stone"
+            "id": "runes:frost_stone",
+            "amount": 2
         }
     }
 }

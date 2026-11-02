@@ -36,6 +36,13 @@ public final class BcnClient implements ClientModInitializer {
 
         BlockEntityRenderers.register(MachineBlockEntities.ITEM_PIPE, ItemPipeRenderer::new);
         BlockEntityRenderers.register(MachineBlockEntities.LASER, LaserBeamRenderer::new);
+        EntityRendererRegistry.register(BcnEntities.ENDURANCE_WALL,
+                com.civilizationfrontier.bcn.client.EnduranceWallRenderer::new);
+        net.fabricmc.fabric.api.client.rendering.v1.ModelLayerRegistry.registerModelLayer(
+                com.civilizationfrontier.bcn.client.EnduranceWallRenderer.LAYER,
+                com.civilizationfrontier.bcn.client.EnduranceWallRenderer::createLayer);
+        EntityRendererRegistry.register(BcnEntities.SHADOW_CLONE,
+                com.civilizationfrontier.bcn.client.ShadowCloneRenderer::new);
         EntityRendererRegistry.register(BcnEntities.ROBOT,
                 context -> new net.minecraft.client.renderer.entity.EntityRenderer<com.civilizationfrontier.bcn.entity.RobotEntity,
                         net.minecraft.client.renderer.entity.state.EntityRenderState>(context) {

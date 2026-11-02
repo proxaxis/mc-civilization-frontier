@@ -18,30 +18,17 @@
         }
     },
     "target": {
-        "type": "AREA",
-        "area": {
-            "range": 6.0,
-            "include_caster": true
-        }
+        "type": "CASTER"
     },
     "impacts": [
         {
             "action": {
                 "type": "STATUS_EFFECT",
                 "status_effect": {
-                    "effect_id": "minecraft:resistance",
-                    "duration": 30.0,
-                    "amplifier": 1
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "minecraft:fire_resistance",
-                    "duration": 30.0,
-                    "amplifier": 0
+                    "effect_id": "bcn:indomitability",
+                    "duration": 60.0,
+                    "amplifier": 0,
+                    "show_particles": false
                 }
             }
         }

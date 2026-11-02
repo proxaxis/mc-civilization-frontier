@@ -28,11 +28,54 @@ public final class BcnSkillTiers {
 		return tier(player, "paladin", "mercy_lv");
 	}
 
+	public static int presenceTier(Player player) {
+		return tier(player, "guardian", "presence_lv");
+	}
+
+	public static int auraTier(Player player) {
+		return tier(player, "assassin", "aura_lv");
+	}
+
+	public static int breathTier(Player player) {
+		return tier(player, "paladin", "breath_lv");
+	}
+
+	public static int vitalEyeTier(Player player) {
+		return tier(player, "assassin", "eye_lv");
+	}
+
+	public static int holyBarrierTier(Player player) {
+		return tier(player, "paladin", "barrier_lv");
+	}
+
+	public static int faithResilienceTier(Player player) {
+		return tier(player, "paladin", "faith_lv");
+	}
+
 	/** Highest unlocked index of baseId + 1..5 in category cfb:{category}. */
 	public static int tier(Player player, String category, String baseId) {
+		Integer debug = DEBUG_TIERS.get(player.getUUID() + "/" + category + "/" + baseId);
+		if (debug != null) {
+			return debug;
+		}
 		if (PUFFISH && player instanceof ServerPlayer serverPlayer) {
 			return PuffishSkillTiers.tier(serverPlayer, category, baseId);
 		}
 		return 0;
+	}
+
+	/**
+	 * cfb datapack が無い検証環境向けの Tier 上書き(/bcn_tier から設定).
+	 * key は "{uuid}/{category}/{baseId}".
+	 */
+	private static final java.util.Map<String, Integer> DEBUG_TIERS = new java.util.HashMap<>();
+
+	public static void setDebugTier(Player player, String category, String baseId, int tier) {
+		String key = player.getUUID() + "/" + category + "/" + baseId;
+		if (tier < 0) {
+			DEBUG_TIERS.remove(key);
+		} else {
+			DEBUG_TIERS.put(key, tier);
+		}
 	}
 }
