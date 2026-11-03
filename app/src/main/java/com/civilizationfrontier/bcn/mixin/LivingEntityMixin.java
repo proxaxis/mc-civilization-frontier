@@ -46,6 +46,8 @@ public abstract class LivingEntityMixin {
 				&& amount > 0.0f) {
 			float blocked = amount * BcnHungerHooks.MANA_SHIELD_ABSORB;
 			player.causeFoodExhaustion(blocked * BcnHungerHooks.MANA_SHIELD_EXHAUST_PER_DAMAGE);
+			System.out.println("[bcn] manaShield blocked " + blocked + " "
+					+ player.getName().getString());
 			return amount - blocked;
 		}
 		return amount;

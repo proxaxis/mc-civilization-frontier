@@ -128,6 +128,9 @@ public final class BcnCombatHooks {
 		attacker.crit(victim);
 		victim.level().playSound(null, victim.getX(), victim.getY(), victim.getZ(),
 				SoundEvents.PLAYER_ATTACK_CRIT, attacker.getSoundSource(), 1.0f, 1.0f);
+		System.out.println("[bcn] crit " + (forced ? "forced " : "")
+				+ attacker.getName().getString()
+				+ " amount=" + amount * CRIT_DAMAGE_MULT);
 		return amount * CRIT_DAMAGE_MULT;
 	}
 
@@ -151,10 +154,13 @@ public final class BcnCombatHooks {
 		if (ABYSSAL_BREATH != null && attacker.hasEffect(ABYSSAL_BREATH)) {
 			attacker.removeEffect(ABYSSAL_BREATH);
 			amount *= ABYSS_DAMAGE_MULT;
+			System.out.println("[bcn] abyssal x1.5 " + attacker.getName().getString());
 		}
 		int tier = BcnSkillTiers.measureTier(attacker);
 		if (tier > 0 && isBehind(victim, attacker)) {
 			amount *= 1.0f + BACKSTAB_PER_TIER * tier;
+			System.out.println("[bcn] backstab +" + BACKSTAB_PER_TIER * tier * 100
+					+ "% " + attacker.getName().getString());
 		}
 		return amount;
 	}
@@ -187,12 +193,14 @@ public final class BcnCombatHooks {
 			entity.removeEffect(WARD);
 			entity.level().playSound(null, entity.getX(), entity.getY(), entity.getZ(),
 					SoundEvents.SHIELD_BLOCK, entity.getSoundSource(), 1.0f, 1.0f);
+			System.out.println("[bcn] ward negated " + entity.getName().getString());
 			return true;
 		}
 		if (AFTERIMAGE != null && entity.hasEffect(AFTERIMAGE)
 				&& entity.getRandom().nextDouble() < AFTERIMAGE_DODGE) {
 			entity.level().playSound(null, entity.getX(), entity.getY(), entity.getZ(),
 					SoundEvents.ENDERMAN_TELEPORT, entity.getSoundSource(), 1.0f, 1.0f);
+			System.out.println("[bcn] afterimage dodged " + entity.getName().getString());
 			return true;
 		}
 		return false;
@@ -209,6 +217,10 @@ public final class BcnCombatHooks {
 			return amount;
 		}
 		int tier = BcnSkillTiers.greatshieldTier(player);
+		if (tier > 0) {
+			System.out.println("[bcn] shieldGuard -" + SHIELD_GUARD_PER_TIER * tier * 100
+					+ "% " + player.getName().getString());
+		}
 		return tier > 0 ? amount * (1.0f - SHIELD_GUARD_PER_TIER * tier) : amount;
 	}
 
@@ -258,6 +270,8 @@ public final class BcnCombatHooks {
 		try {
 			victim.heal(share);
 			bearer.hurtServer(victim.level(), victim.damageSources().generic(), share);
+			System.out.println("[bcn] share " + share + " " + victim.getName().getString()
+					+ " -> " + bearer.getName().getString());
 		} finally {
 			transferring = false;
 		}
@@ -327,6 +341,10 @@ public final class BcnCombatHooks {
 			return amount;
 		}
 		int tier = BcnSkillTiers.holyBarrierTier(serverPlayer);
+		if (tier > 0) {
+			System.out.println("[bcn] holyBarrier +" + 0.04f * tier * 100
+					+ "% heal " + serverPlayer.getName().getString());
+		}
 		return tier > 0 ? amount * (1.0f + 0.04f * tier) : amount;
 	}
 
@@ -346,7 +364,12 @@ public final class BcnCombatHooks {
 			return false;
 		}
 		int tier = BcnSkillTiers.faithResilienceTier(player);
-		return tier > 0 && player.getRandom().nextDouble() < 0.05 * tier;
+		if (tier > 0 && player.getRandom().nextDouble() < 0.05 * tier) {
+			System.out.println("[bcn] faithResist cancelled " + effect + " "
+					+ player.getName().getString());
+			return true;
+		}
+		return false;
 	}
 
 	/** 持続型の有害効果を Tier ×5% 割引した複製を返す(対象外はそのまま). */
@@ -366,8 +389,11 @@ public final class BcnCombatHooks {
 			return instance;
 		}
 		float scale = 1.0f - 0.05f * tier;
-		return instance.getDuration() * scale >= 1.0f
-				? instance.withScaledDuration(scale)
-				: instance;
+		if (instance.getDuration() * scale >= 1.0f) {
+			System.out.println("[bcn] faithResist -" + 0.05f * tier * 100
+					+ "% " + effect + " " + player.getName().getString());
+			return instance.withScaledDuration(scale);
+		}
+		return instance;
 	}
 }

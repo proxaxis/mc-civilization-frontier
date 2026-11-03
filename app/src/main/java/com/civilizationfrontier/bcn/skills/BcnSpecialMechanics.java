@@ -210,6 +210,7 @@ public final class BcnSpecialMechanics {
 			player.addEffect(new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 800, 0));
 			player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 100, 1));
 			player.level().broadcastEntityEvent(player, TOTEM_EVENT);
+			System.out.println("[bcn] indomitability saved " + player.getName().getString());
 			return false;
 		}
 		return true;
@@ -260,6 +261,8 @@ public final class BcnSpecialMechanics {
 		for (int i = 0; i < record.stacks.length && i < inv.getContainerSize(); i++) {
 			inv.setItem(i, record.stacks[i].copy());
 		}
+		System.out.println("[bcn] soulRepose restored " + newPlayer.getName().getString()
+				+ " at " + record.dimension);
 	}
 
 	// ---- D. 影分身のダメージ分散 ----
@@ -282,6 +285,8 @@ public final class BcnSpecialMechanics {
 			if (player.level() instanceof ServerLevel level) {
 				clone.hurtServer(level, player.damageSources().generic(), shared);
 			}
+			System.out.println("[bcn] cloneShare " + shared + " "
+					+ player.getName().getString());
 			return;
 		}
 	}

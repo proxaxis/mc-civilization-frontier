@@ -35,7 +35,13 @@ public abstract class FoodDataMixin implements BcnFoodDataAccess {
 	private float bcn$widenSaturationCap(float value, float min, float max) {
 		int tier = BcnSkillTiers.deepManaTier(bcn$owner);
 		if (tier > 0) {
-			max = max * (1.0f + 0.06f * tier);
+			float widened = max * (1.0f + 0.06f * tier);
+			if (value > max) {
+				System.out.println("[bcn] deepMana T" + tier + " cap " + max + " -> "
+						+ widened + " " + (bcn$owner == null ? "?"
+								: bcn$owner.getName().getString()));
+			}
+			max = widened;
 		}
 		return Mth.clamp(value, min, max);
 	}

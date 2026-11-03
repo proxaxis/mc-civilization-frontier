@@ -55,8 +55,11 @@ public final class BcnPassiveAuras {
 		}
 		for (Map.Entry<ServerPlayer, Integer> entry : healTiers.entrySet()) {
 			ServerPlayer target = entry.getKey();
-			target.heal((float) (target.getMaxHealth()
-					* PURE_BREATH_FRACTION_PER_TIER * entry.getValue()));
+			float amount = (float) (target.getMaxHealth()
+					* PURE_BREATH_FRACTION_PER_TIER * entry.getValue());
+			target.heal(amount);
+			System.out.println("[bcn] breathAura heal " + amount + " "
+					+ target.getName().getString());
 		}
 	}
 }

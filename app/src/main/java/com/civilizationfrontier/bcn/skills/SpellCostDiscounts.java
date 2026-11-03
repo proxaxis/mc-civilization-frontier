@@ -29,18 +29,23 @@ final class SpellCostDiscounts {
 			float exhaust = args.spell().value().cost.exhaust
 					* SpellEngineMod.config.spell_cost_exhaust_multiplier;
 			float refund;
+			String kind;
 			if (player.hasEffect(BcnSpecialMechanics.SPELL_CACHE)) {
 				player.removeEffect(BcnSpecialMechanics.SPELL_CACHE);
 				refund = exhaust;
+				kind = "spellCache";
 			} else {
 				int tier = BcnSkillTiers.circulationTier(player);
 				if (tier <= 0) {
 					return;
 				}
 				refund = exhaust * 0.05f * tier;
+				kind = "circulation T" + tier;
 			}
 			FoodDataAccessor data = (FoodDataAccessor) player.getFoodData();
 			data.bcn$setExhaustion(Math.max(0.0f, data.bcn$getExhaustion() - refund));
+			System.out.println("[bcn] " + kind + " exhaust refund " + refund
+					+ " " + player.getName().getString());
 		});
 	}
 }

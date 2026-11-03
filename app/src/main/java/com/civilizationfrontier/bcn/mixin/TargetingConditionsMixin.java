@@ -7,6 +7,7 @@ import net.minecraft.world.entity.ai.targeting.TargetingConditions;
 import net.minecraft.world.entity.player.Player;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
+import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
@@ -27,6 +28,9 @@ public abstract class TargetingConditionsMixin {
 	@Shadow
 	private boolean isCombat;
 
+	@Unique
+	private final java.util.Map<java.util.UUID, Long> bcn$detectLogAt = new java.util.HashMap<>();
+
 	@Redirect(method = "test(Lnet/minecraft/server/level/ServerLevel;"
 			+ "Lnet/minecraft/world/entity/LivingEntity;"
 			+ "Lnet/minecraft/world/entity/LivingEntity;)Z",
@@ -42,6 +46,13 @@ public abstract class TargetingConditionsMixin {
 		int aura = BcnSkillTiers.auraTier(player);
 		if (presence <= 0 && aura <= 0) {
 			return distSqr;
+		}
+		long now = level.getGameTime();
+		java.util.UUID key = attacker.getUUID();
+		if (now - bcn$detectLogAt.getOrDefault(key, -1000L) >= 100) {
+			bcn$detectLogAt.put(key, now);
+			System.out.println("[bcn] detect presence=" + presence + " aura=" + aura
+					+ " by " + attacker.getType() + " vs " + player.getName().getString());
 		}
 		double dist = Math.max(0.0, Math.sqrt(distSqr) - presence * 2.0);
 		dist /= 1.0 - aura * 0.04;
