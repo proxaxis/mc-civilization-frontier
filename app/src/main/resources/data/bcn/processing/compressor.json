@@ -4,9 +4,8 @@
       "in": [
         [
           "bcn:coal_chunk",
-          1
-        ],
-        8
+          8
+        ]
       ],
       "out": [
         "minecraft:diamond",
@@ -19,9 +18,8 @@
       "in": [
         [
           "minecraft:snowball",
-          1
-        ],
-        4
+          4
+        ]
       ],
       "out": [
         "minecraft:ice",
@@ -34,9 +32,8 @@
       "in": [
         [
           "minecraft:sand",
-          1
-        ],
-        4
+          4
+        ]
       ],
       "out": [
         "minecraft:sandstone",
@@ -49,9 +46,8 @@
       "in": [
         [
           "bcn:coal_chunk",
-          1
-        ],
-        2
+          2
+        ]
       ],
       "out": [
         "minecraft:coal_block",

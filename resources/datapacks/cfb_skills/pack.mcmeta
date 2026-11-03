@@ -2,6 +2,10 @@
   "pack": {
     "min_format": 81,
     "max_format": 121,
-    "description": "CFB datapack"
+    "description": "CFB datapack",
+    "supported_formats": [
+      81,
+      121
+    ]
   }
 }

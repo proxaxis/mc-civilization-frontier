@@ -1247,3 +1247,10 @@
   * スペル JSON 変更は `/reload` では反映されずサーバー再起動が必要
 * 未検証 (協力系で他プレイヤー必要): 覆い隠す盾、苦痛の代償
 * 未検証 (パッシブ数値): 深き魔力、魔力循環、急所の目クリ率、探知半径
+
+## 残件修正 (commit 対象)
+
+* `cfb:quest/gen_load` パース失敗を修正 — 26.3 では `minecraft.killed:<ns>:<path>` は不正で `<ns>.<path>` 形式(ドット区切り)が正しい. graveyard/remnants/undeadnights の 9 件を変換、vanilla も `minecraft.blaze` 形式に統一
+* `bcn:processing/compressor.json` — `in` 配列に素の数値が混ざっていた構文エラーを修正(個数を `[item, count]` に統合). 石炭片 8 個→ダイヤ等の意図を保持
+* pack.mcmeta 4 pack に `supported_formats: [81,121]` を追加(26.3 の必須化に対応)
+* 残る起動ノイズは他 mod 内蔵 pack のもの(flan 任意連携, 他 mod pack.mcmeta)で、うちの管理外

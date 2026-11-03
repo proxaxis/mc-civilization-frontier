@@ -2,6 +2,10 @@
   "pack": {
     "min_format": 81,
     "max_format": 121,
-    "description": "CFB enemy mapping and boss gimmicks"
+    "description": "CFB enemy mapping and boss gimmicks",
+    "supported_formats": [
+      81,
+      121
+    ]
   }
 }
