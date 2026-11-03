@@ -38,5 +38,6 @@ public class BuildCraftNeo implements ModInitializer {
 		com.civilizationfrontier.bcn.skills.BcnSpecialMechanics.init();
 		com.civilizationfrontier.bcn.skills.BcnCombatHooks.init();
 		com.civilizationfrontier.bcn.skills.BcnPassiveAuras.init();
+		com.civilizationfrontier.bcn.skills.SpellMechanicImpacts.register();
 	}
 }

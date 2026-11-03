@@ -1,57 +1,58 @@
 {
-    "school": "spell_power:arcane",
-    "range": 16.0,
-    "tier": 3,
-    "group": "cfb_mage",
-    "learn": {},
-    "active": {
-        "cast": {
-            "duration": 0.5,
-            "animation": {
-                "id": "spell_engine:one_handed_projectile_charge"
-            }
-        }
-    },
-    "release": {
-        "animation": {
-            "id": "spell_engine:one_handed_projectile_release"
-        }
-    },
-    "target": {
-        "type": "AIM",
-        "aim": {
-            "sticky": true
-        }
-    },
-    "impacts": [
-        {
-            "action": {
-                "type": "DAMAGE",
-                "damage": {
-                    "spell_power_coefficient": 1.5,
-                    "knockback": 0.3
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "CUSTOM",
-                "custom": {
-                    "handler": "bcn:chain_lightning"
-                }
-            }
-        }
-    ],
-    "cost": {
-        "exhaust": 6.0,
-        "cooldown": {
-            "group": "weapon",
-            "duration": 20,
-            "proportional": true
-        },
-        "item": {
-            "id": "runes:lightning_stone",
-            "amount": 2
-        }
+  "school": "spell_power:arcane",
+  "range": 16.0,
+  "tier": 3,
+  "group": "cfb_mage",
+  "learn": {},
+  "active": {
+    "cast": {
+      "duration": 0.5,
+      "animation": {
+        "id": "spell_engine:one_handed_projectile_charge"
+      }
     }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_projectile_release"
+    }
+  },
+  "target": {
+    "type": "AIM",
+    "aim": {
+      "sticky": true
+    }
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "DAMAGE",
+        "damage": {
+          "spell_power_coefficient": 1.5,
+          "knockback": 0.3
+        }
+      }
+    },
+    {
+      "action": {
+        "type": "CUSTOM",
+        "custom": {
+          "handler": "bcn:chain_lightning",
+          "intent": "HARMFUL"
+        }
+      }
+    }
+  ],
+  "cost": {
+    "exhaust": 6.0,
+    "cooldown": {
+      "group": "cfb_mage_chain",
+      "duration": 20,
+      "proportional": true
+    },
+    "item": {
+      "id": "runes:lightning_stone",
+      "amount": 2
+    }
+  }
 }

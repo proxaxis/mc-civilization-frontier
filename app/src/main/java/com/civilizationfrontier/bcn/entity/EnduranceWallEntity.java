@@ -18,12 +18,30 @@ import net.minecraft.world.phys.Vec3;
 public class EnduranceWallEntity extends Mob {
 	public static final int LIFETIME_TICKS = 200;
 	public static final float WALL_HEALTH = 60.0f;
+	private net.minecraft.core.Direction facing = net.minecraft.core.Direction.NORTH;
 
 	public EnduranceWallEntity(EntityType<? extends Mob> type, Level level) {
 		super(type, level);
 		this.setNoAi(true);
 		this.setNoGravity(true);
 		this.setPersistenceRequired();
+	}
+
+	public void setFacingDirection(net.minecraft.core.Direction direction) {
+		this.facing = direction;
+	}
+
+	@Override
+	public void setPos(double x, double y, double z) {
+		super.setPos(x, y, z);
+		// 幅3x奥行1x高さ5の当たり判定(向きで回転). setPos 内部で
+		// 型サイズの箱に再計算されるため、ここでカスタム箱を再適用する.
+		net.minecraft.core.Direction f = facing == null ? net.minecraft.core.Direction.NORTH : facing;
+		boolean northSouth = f.getAxis() == net.minecraft.core.Direction.Axis.Z;
+		double halfW = northSouth ? 2.5 : 0.5;
+		double halfD = northSouth ? 0.5 : 2.5;
+		this.setBoundingBox(new net.minecraft.world.phys.AABB(
+				x - halfW, y, z - halfD, x + halfW, y + 3.0, z + halfD));
 	}
 
 	public static AttributeSupplier.Builder createWallAttributes() {

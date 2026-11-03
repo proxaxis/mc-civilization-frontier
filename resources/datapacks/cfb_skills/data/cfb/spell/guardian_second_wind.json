@@ -1,51 +1,51 @@
 {
-    "school": "spell_power:arcane",
-    "range": 16.0,
-    "tier": 3,
-    "group": "cfb_guardian",
-    "learn": {},
-    "active": {
-        "cast": {
-            "duration": 1.0,
-            "animation": {
-                "id": "spell_engine:one_handed_area_charge"
-            }
-        }
-    },
-    "release": {
-        "animation": {
-            "id": "spell_engine:one_handed_area_release"
-        }
-    },
-    "target": {
-        "type": "CASTER"
-    },
-    "impacts": [
-        {
-            "action": {
-                "type": "HEAL",
-                "heal": {
-                    "spell_power_coefficient": 3.0
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "minecraft:regeneration",
-                    "duration": 10.0,
-                    "amplifier": 0
-                }
-            }
-        }
-    ],
-    "cost": {
-        "exhaust": 5.33,
-        "cooldown": {
-            "group": "weapon",
-            "duration": 50,
-            "proportional": true
-        }
+  "school": "spell_power:arcane",
+  "range": 16.0,
+  "tier": 3,
+  "group": "cfb_guardian",
+  "learn": {},
+  "active": {
+    "cast": {
+      "duration": 1.0,
+      "animation": {
+        "id": "spell_engine:one_handed_area_charge"
+      }
     }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_area_release"
+    }
+  },
+  "target": {
+    "type": "CASTER"
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "HEAL",
+        "heal": {
+          "spell_power_coefficient": 3.0
+        }
+      }
+    },
+    {
+      "action": {
+        "type": "STATUS_EFFECT",
+        "status_effect": {
+          "effect_id": "minecraft:regeneration",
+          "duration": 10.0,
+          "amplifier": 0
+        }
+      }
+    }
+  ],
+  "cost": {
+    "exhaust": 5.33,
+    "cooldown": {
+      "group": "cfb_guardian_second_wind",
+      "duration": 50,
+      "proportional": true
+    }
+  }
 }

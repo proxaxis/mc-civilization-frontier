@@ -1,48 +1,49 @@
 {
-    "school": "spell_power:arcane",
-    "range": 16.0,
-    "tier": 4,
-    "group": "cfb_mage",
-    "learn": {},
-    "active": {
-        "cast": {
-            "duration": 0.5,
-            "animation": {
-                "id": "spell_engine:one_handed_area_charge"
-            }
-        }
-    },
-    "release": {
-        "animation": {
-            "id": "spell_engine:one_handed_area_release"
-        }
-    },
-    "target": {
-        "type": "AREA",
-        "area": {
-            "range": 6.0,
-            "include_caster": true
-        }
-    },
-    "impacts": [
-        {
-            "action": {
-                "type": "CUSTOM",
-                "custom": {
-                    "handler": "bcn:gravity_well"
-                }
-            }
-        }
-    ],
-    "cost": {
-        "exhaust": 7.2,
-        "cooldown": {
-            "group": "weapon",
-            "duration": 30,
-            "proportional": true
-        },
-        "item": {
-            "id": "#cfb:high_tier_scroll"
-        }
+  "school": "spell_power:arcane",
+  "range": 16.0,
+  "tier": 4,
+  "group": "cfb_mage",
+  "learn": {},
+  "active": {
+    "cast": {
+      "duration": 0.5,
+      "animation": {
+        "id": "spell_engine:one_handed_area_charge"
+      }
     }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_area_release"
+    }
+  },
+  "target": {
+    "type": "AREA",
+    "area": {
+      "range": 6.0,
+      "include_caster": true
+    }
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "CUSTOM",
+        "custom": {
+          "handler": "bcn:gravity_well",
+          "intent": "HARMFUL"
+        }
+      }
+    }
+  ],
+  "cost": {
+    "exhaust": 7.2,
+    "cooldown": {
+      "group": "cfb_mage_gravity",
+      "duration": 30,
+      "proportional": true
+    },
+    "item": {
+      "id": "#cfb:high_tier_scroll"
+    }
+  }
 }

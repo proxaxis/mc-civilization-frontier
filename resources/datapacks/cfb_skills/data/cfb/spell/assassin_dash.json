@@ -1,48 +1,48 @@
 {
-    "school": "spell_power:arcane",
-    "range": 16.0,
-    "tier": 1,
-    "group": "cfb_assassin",
-    "learn": {},
-    "active": {
-        "cast": {
-            "duration": 0.0,
-            "animation": {
-                "id": "spell_engine:one_handed_area_charge"
-            }
-        }
-    },
-    "release": {
-        "animation": {
-            "id": "spell_engine:one_handed_area_release"
-        }
-    },
-    "target": {
-        "type": "CASTER"
-    },
-    "impacts": [
-        {
-            "action": {
-                "type": "VELOCITY",
-                "velocity": {
-                    "frame": "LOOK",
-                    "push": {
-                        "x": 0,
-                        "y": 0.2,
-                        "z": 1.8
-                    },
-                    "reset_velocity": false,
-                    "intent": "HELPFUL"
-                }
-            }
-        }
-    ],
-    "cost": {
-        "exhaust": 2.13,
-        "cooldown": {
-            "group": "weapon",
-            "duration": 8,
-            "proportional": true
-        }
+  "school": "spell_power:arcane",
+  "range": 16.0,
+  "tier": 1,
+  "group": "cfb_assassin",
+  "learn": {},
+  "active": {
+    "cast": {
+      "duration": 0.0,
+      "animation": {
+        "id": "spell_engine:one_handed_area_charge"
+      }
     }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_area_release"
+    }
+  },
+  "target": {
+    "type": "CASTER"
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "VELOCITY",
+        "velocity": {
+          "frame": "LOOK",
+          "push": {
+            "x": 0,
+            "y": 0.2,
+            "z": 1.8
+          },
+          "reset_velocity": false,
+          "intent": "HELPFUL"
+        }
+      }
+    }
+  ],
+  "cost": {
+    "exhaust": 2.13,
+    "cooldown": {
+      "group": "cfb_assassin_dash",
+      "duration": 8,
+      "proportional": true
+    }
+  }
 }

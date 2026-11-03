@@ -1,56 +1,56 @@
 {
-    "school": "spell_power:fire",
-    "range": 16.0,
-    "tier": 1,
-    "group": "cfb_mage",
-    "learn": {},
-    "active": {
-        "cast": {
-            "duration": 0.0,
-            "animation": {
-                "id": "spell_engine:one_handed_projectile_charge"
-            }
-        }
-    },
-    "release": {
-        "animation": {
-            "id": "spell_engine:one_handed_projectile_release"
-        }
-    },
-    "target": {
-        "type": "AIM",
-        "aim": {
-            "sticky": true
-        }
-    },
-    "impacts": [
-        {
-            "action": {
-                "type": "DAMAGE",
-                "damage": {
-                    "spell_power_coefficient": 1.2,
-                    "knockback": 0.3
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "FIRE",
-                "fire": {
-                    "duration": 2.0
-                }
-            }
-        }
-    ],
-    "cost": {
-        "exhaust": 2.4,
-        "cooldown": {
-            "group": "weapon",
-            "duration": 4,
-            "proportional": true
-        },
-        "item": {
-            "id": "runes:fire_stone"
-        }
+  "school": "spell_power:fire",
+  "range": 16.0,
+  "tier": 1,
+  "group": "cfb_mage",
+  "learn": {},
+  "active": {
+    "cast": {
+      "duration": 0.0,
+      "animation": {
+        "id": "spell_engine:one_handed_projectile_charge"
+      }
     }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_projectile_release"
+    }
+  },
+  "target": {
+    "type": "AIM",
+    "aim": {
+      "sticky": true
+    }
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "DAMAGE",
+        "damage": {
+          "spell_power_coefficient": 1.2,
+          "knockback": 0.3
+        }
+      }
+    },
+    {
+      "action": {
+        "type": "FIRE",
+        "fire": {
+          "duration": 2.0
+        }
+      }
+    }
+  ],
+  "cost": {
+    "exhaust": 2.4,
+    "cooldown": {
+      "group": "cfb_mage_firebolt",
+      "duration": 4,
+      "proportional": true
+    },
+    "item": {
+      "id": "runes:fire_stone"
+    }
+  }
 }

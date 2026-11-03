@@ -35,7 +35,7 @@ public final class BcnEntities {
 
 	public static final EntityType<EnduranceWallEntity> ENDURANCE_WALL = register("endurance_wall",
 			EntityType.Builder.<EnduranceWallEntity>of(EnduranceWallEntity::new, MobCategory.MISC)
-					.sized(3.0F, 2.0F)
+					.sized(5.0F, 3.0F)
 					.clientTrackingRange(10)
 					.updateInterval(20)
 					.noSave());

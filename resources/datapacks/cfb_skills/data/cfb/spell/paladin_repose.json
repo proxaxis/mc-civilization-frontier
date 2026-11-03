@@ -1,51 +1,51 @@
 {
-    "school": "spell_power:healing",
-    "range": 16.0,
-    "tier": 4,
-    "group": "cfb_paladin",
-    "learn": {},
-    "active": {
-        "cast": {
-            "duration": 1.5,
-            "animation": {
-                "id": "spell_engine:one_handed_area_charge"
-            }
-        }
-    },
-    "release": {
-        "animation": {
-            "id": "spell_engine:one_handed_area_release"
-        }
-    },
-    "target": {
-        "type": "AIM",
-        "aim": {
-            "sticky": true,
-            "use_caster_as_fallback": true
-        }
-    },
-    "impacts": [
-        {
-            "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "bcn:soul_repose",
-                    "duration": 300.0,
-                    "amplifier": 0,
-                    "show_particles": false
-                }
-            }
-        }
-    ],
-    "cost": {
-        "exhaust": 8.4,
-        "cooldown": {
-            "group": "weapon",
-            "duration": 72,
-            "proportional": true
-        },
-        "item": {
-            "id": "runes:healing_stone"
-        }
+  "school": "spell_power:healing",
+  "range": 16.0,
+  "tier": 4,
+  "group": "cfb_paladin",
+  "learn": {},
+  "active": {
+    "cast": {
+      "duration": 1.5,
+      "animation": {
+        "id": "spell_engine:one_handed_area_charge"
+      }
     }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_area_release"
+    }
+  },
+  "target": {
+    "type": "AIM",
+    "aim": {
+      "sticky": true,
+      "use_caster_as_fallback": true
+    }
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "STATUS_EFFECT",
+        "status_effect": {
+          "effect_id": "bcn:soul_repose",
+          "duration": 300.0,
+          "amplifier": 0,
+          "show_particles": false
+        }
+      }
+    }
+  ],
+  "cost": {
+    "exhaust": 8.4,
+    "cooldown": {
+      "group": "cfb_paladin_repose",
+      "duration": 72,
+      "proportional": true
+    },
+    "item": {
+      "id": "runes:healing_stone"
+    }
+  }
 }

@@ -1,53 +1,42 @@
 {
-    "school": "spell_power:arcane",
-    "range": 16.0,
-    "tier": 4,
-    "group": "cfb_assassin",
-    "learn": {},
-    "active": {
-        "cast": {
-            "duration": 0.0,
-            "animation": {
-                "id": "spell_engine:one_handed_projectile_charge"
-            }
-        }
-    },
-    "release": {
-        "animation": {
-            "id": "spell_engine:one_handed_projectile_release"
-        }
-    },
-    "target": {
-        "type": "AIM",
-        "aim": {
-            "sticky": true
-        }
-    },
-    "impacts": [
-        {
-            "action": {
-                "type": "DAMAGE",
-                "damage": {
-                    "spell_power_coefficient": 3.0,
-                    "knockback": 0.6
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "CUSTOM",
-                "custom": {
-                    "handler": "bcn:deathblow"
-                }
-            }
-        }
-    ],
-    "cost": {
-        "exhaust": 6.0,
-        "cooldown": {
-            "group": "weapon",
-            "duration": 40,
-            "proportional": true
-        }
+  "school": "spell_power:arcane",
+  "range": 16.0,
+  "tier": 4,
+  "group": "cfb_assassin",
+  "learn": {},
+  "active": {
+    "cast": {
+      "duration": 0.0,
+      "animation": {
+        "id": "spell_engine:one_handed_projectile_charge"
+      }
     }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_projectile_release"
+    }
+  },
+  "target": {
+    "type": "CASTER"
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "CUSTOM",
+        "custom": {
+          "handler": "bcn:deathblow",
+          "intent": "HELPFUL"
+        }
+      }
+    }
+  ],
+  "cost": {
+    "exhaust": 6.0,
+    "cooldown": {
+      "group": "cfb_assassin_deathblow",
+      "duration": 40,
+      "proportional": true
+    }
+  }
 }

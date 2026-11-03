@@ -1,12 +1,5 @@
 {
   "values": [
-    "spell_engine:spell_scroll",
-    "wizards:spell_scroll/arcane",
-    "wizards:spell_scroll/fire",
-    "wizards:spell_scroll/frost",
-    "paladins:spell_scroll/paladin",
-    "paladins:spell_scroll/priest",
-    "rogues:spell_scroll/rogue",
-    "rogues:spell_scroll/warrior"
+    "spell_engine:spell_scroll"
   ]
 }

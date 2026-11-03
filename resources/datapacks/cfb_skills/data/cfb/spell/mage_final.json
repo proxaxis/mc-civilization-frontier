@@ -1,87 +1,87 @@
 {
-    "school": "spell_power:arcane",
-    "range": 16.0,
-    "tier": 5,
-    "group": "cfb_mage",
-    "learn": {},
-    "active": {
-        "cast": {
-            "duration": 2.0,
-            "animation": {
-                "id": "spell_engine:one_handed_area_charge"
-            }
-        }
-    },
-    "release": {
-        "animation": {
-            "id": "spell_engine:one_handed_area_release"
-        }
-    },
-    "target": {
-        "type": "AREA",
-        "area": {
-            "range": 12.0,
-            "include_caster": true
-        }
-    },
-    "impacts": [
-        {
-            "school": "spell_power:fire",
-            "action": {
-                "type": "DAMAGE",
-                "damage": {
-                    "spell_power_coefficient": 2.0,
-                    "knockback": 1.5
-                }
-            }
-        },
-        {
-            "school": "spell_power:frost",
-            "action": {
-                "type": "DAMAGE",
-                "damage": {
-                    "spell_power_coefficient": 2.0
-                }
-            }
-        },
-        {
-            "school": "spell_power:lightning",
-            "action": {
-                "type": "DAMAGE",
-                "damage": {
-                    "spell_power_coefficient": 2.0
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "FIRE",
-                "fire": {
-                    "duration": 6.0
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "minecraft:slowness",
-                    "duration": 5.0,
-                    "amplifier": 1
-                }
-            }
-        }
-    ],
-    "cost": {
-        "exhaust": 14.0,
-        "cooldown": {
-            "group": "weapon",
-            "duration": 120,
-            "proportional": true
-        },
-        "item": {
-            "id": "#cfb:high_tier_scroll",
-            "amount": 3
-        }
+  "school": "spell_power:arcane",
+  "range": 16.0,
+  "tier": 5,
+  "group": "cfb_mage",
+  "learn": {},
+  "active": {
+    "cast": {
+      "duration": 2.0,
+      "animation": {
+        "id": "spell_engine:one_handed_area_charge"
+      }
     }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_area_release"
+    }
+  },
+  "target": {
+    "type": "AREA",
+    "area": {
+      "range": 12.0,
+      "include_caster": true
+    }
+  },
+  "impacts": [
+    {
+      "school": "spell_power:fire",
+      "action": {
+        "type": "DAMAGE",
+        "damage": {
+          "spell_power_coefficient": 2.0,
+          "knockback": 1.5
+        }
+      }
+    },
+    {
+      "school": "spell_power:frost",
+      "action": {
+        "type": "DAMAGE",
+        "damage": {
+          "spell_power_coefficient": 2.0
+        }
+      }
+    },
+    {
+      "school": "spell_power:lightning",
+      "action": {
+        "type": "DAMAGE",
+        "damage": {
+          "spell_power_coefficient": 2.0
+        }
+      }
+    },
+    {
+      "action": {
+        "type": "FIRE",
+        "fire": {
+          "duration": 6.0
+        }
+      }
+    },
+    {
+      "action": {
+        "type": "STATUS_EFFECT",
+        "status_effect": {
+          "effect_id": "minecraft:slowness",
+          "duration": 5.0,
+          "amplifier": 1
+        }
+      }
+    }
+  ],
+  "cost": {
+    "exhaust": 14.0,
+    "cooldown": {
+      "group": "cfb_mage_final",
+      "duration": 120,
+      "proportional": true
+    },
+    "item": {
+      "id": "#cfb:high_tier_scroll",
+      "amount": 3
+    }
+  }
 }

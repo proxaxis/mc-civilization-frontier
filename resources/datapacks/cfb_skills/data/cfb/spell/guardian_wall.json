@@ -1,44 +1,45 @@
 {
-    "school": "spell_power:arcane",
-    "range": 16.0,
-    "tier": 2,
-    "group": "cfb_guardian",
-    "learn": {},
-    "active": {
-        "cast": {
-            "duration": 0.5,
-            "animation": {
-                "id": "spell_engine:one_handed_area_charge"
-            }
-        }
-    },
-    "release": {
-        "animation": {
-            "id": "spell_engine:one_handed_area_release"
-        }
-    },
-    "target": {
-        "type": "CASTER"
-    },
-    "impacts": [
-        {
-            "action": {
-                "type": "CUSTOM",
-                "custom": {
-                    "handler": "bcn:endurance_wall"
-                }
-            }
-        }
-    ],
-    "cost": {
-        "exhaust": 4.16,
-        "cooldown": {
-            "group": "weapon",
-            "duration": 24,
-            "proportional": true
-        },
-        "item": {
-            "id": "runes:protection_stone"
-        }
+  "school": "spell_power:arcane",
+  "range": 16.0,
+  "tier": 2,
+  "group": "cfb_guardian",
+  "learn": {},
+  "active": {
+    "cast": {
+      "duration": 0.5,
+      "animation": {
+        "id": "spell_engine:one_handed_area_charge"
+      }
     }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_area_release"
+    }
+  },
+  "target": {
+    "type": "CASTER"
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "CUSTOM",
+        "custom": {
+          "handler": "bcn:endurance_wall",
+          "intent": "HELPFUL"
+        }
+      }
+    }
+  ],
+  "cost": {
+    "exhaust": 4.16,
+    "cooldown": {
+      "group": "cfb_guardian_wall",
+      "duration": 24,
+      "proportional": true
+    },
+    "item": {
+      "id": "runes:arcane_stone"
+    }
+  }
 }

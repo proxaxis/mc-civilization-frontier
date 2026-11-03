@@ -1,45 +1,46 @@
 {
-    "school": "spell_power:healing",
-    "range": 16.0,
-    "tier": 3,
-    "group": "cfb_paladin",
-    "learn": {},
-    "active": {
-        "cast": {
-            "duration": 0.5,
-            "animation": {
-                "id": "spell_engine:one_handed_area_charge"
-            }
-        }
-    },
-    "release": {
-        "animation": {
-            "id": "spell_engine:one_handed_area_release"
-        }
-    },
-    "target": {
-        "type": "AREA",
-        "area": {
-            "range": 6.0,
-            "include_caster": true
-        }
-    },
-    "impacts": [
-        {
-            "action": {
-                "type": "CUSTOM",
-                "custom": {
-                    "handler": "bcn:martyrs_bond"
-                }
-            }
-        }
-    ],
-    "cost": {
-        "exhaust": 6.0,
-        "cooldown": {
-            "group": "weapon",
-            "duration": 30,
-            "proportional": true
-        }
+  "school": "spell_power:healing",
+  "range": 16.0,
+  "tier": 3,
+  "group": "cfb_paladin",
+  "learn": {},
+  "active": {
+    "cast": {
+      "duration": 0.5,
+      "animation": {
+        "id": "spell_engine:one_handed_area_charge"
+      }
     }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_area_release"
+    }
+  },
+  "target": {
+    "type": "AREA",
+    "area": {
+      "range": 6.0,
+      "include_caster": true
+    }
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "CUSTOM",
+        "custom": {
+          "handler": "bcn:martyrs_bond",
+          "intent": "HELPFUL"
+        }
+      }
+    }
+  ],
+  "cost": {
+    "exhaust": 6.0,
+    "cooldown": {
+      "group": "cfb_paladin_martyr",
+      "duration": 30,
+      "proportional": true
+    }
+  }
 }

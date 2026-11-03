@@ -44,6 +44,8 @@ import net.minecraft.world.level.gamerules.GameRules;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * Spell Engine の impact だけでは表現できない特殊機構.
@@ -74,6 +76,8 @@ import net.minecraft.world.phys.Vec3;
  *    bcn:consecrate DoT(毎秒マジックダメージ, 8 秒)を付与する.
  */
 public final class BcnSpecialMechanics {
+
+	private static final Logger LOGGER = LoggerFactory.getLogger("bcn");
 	/** バニラの不死のトーテム entity event(パーティクル+サウンド). */
 	private static final byte TOTEM_EVENT = 35;
 	/** 死亡地点ドロップ品の特定に使う半径. */
@@ -85,7 +89,7 @@ public final class BcnSpecialMechanics {
 	/** 盾突撃が届く、ダッシュ経路線分からの距離(m). */
 	private static final double CHARGE_HIT_RADIUS = 2.0;
 	/** 雷鎖の連鎖半径(m). */
-	private static final double CHAIN_RANGE = 5.0;
+	private static final double CHAIN_RANGE = 8.0;
 	/** 雷鎖の最大ヒット数(初撃を含む). */
 	private static final int CHAIN_MAX_TARGETS = 5;
 	/** 重力井戸を術者の前方へ置く距離(m). */
@@ -321,7 +325,8 @@ public final class BcnSpecialMechanics {
 		Direction facing = Direction.fromYRot(caster.getYRot());
 		BlockPos pos = caster.blockPosition().relative(facing, 2);
 		EnduranceWallEntity wall = new EnduranceWallEntity(BcnEntities.ENDURANCE_WALL, level);
-		wall.snapTo(pos.getX() + 0.5, pos.getY(), pos.getZ() + 0.5,
+		wall.setFacingDirection(facing);
+		wall.snapTo(pos.getX() + 0.5, caster.getY(), pos.getZ() + 0.5,
 				facing.toYRot(), 0.0f);
 		wall.setHealth(EnduranceWallEntity.WALL_HEALTH);
 		level.addFreshEntity(wall);
@@ -332,8 +337,11 @@ public final class BcnSpecialMechanics {
 	public static ShadowCloneEntity spawnShadowClone(ServerPlayer caster) {
 		ServerLevel level = caster.level();
 		ShadowCloneEntity clone = new ShadowCloneEntity(BcnEntities.SHADOW_CLONE, level);
-		Vec3 pos = caster.position().add(caster.getLookAngle().scale(0.5));
-		clone.snapTo(pos.x, pos.y, pos.z, caster.getYRot(), 0.0f);
+		Vec3 look = caster.getLookAngle().multiply(1, 0, 1).normalize().scale(0.5);
+		clone.snapTo(caster.getX() + look.x, caster.getY(), caster.getZ() + look.z,
+				caster.getYRot(), 0.0f);
+		clone.setYBodyRot(caster.getYRot());
+		clone.setYHeadRot(caster.getYRot());
 		clone.setOwner(caster);
 		clone.setHealth(ShadowCloneEntity.CLONE_HEALTH);
 		level.addFreshEntity(clone);
@@ -390,10 +398,12 @@ public final class BcnSpecialMechanics {
 	/** 命中体から 5m 内の未ヒット敵へ順に連鎖し、最大 5 体へ DMG+稲妻演出を落とす. */
 	public static void chainLightning(LivingEntity caster, Entity target,
 			double powerValue) {
-		if (!(target instanceof LivingEntity first) || !first.isAlive()
+		if (!(target instanceof LivingEntity first)
 				|| !(caster.level() instanceof ServerLevel level)) {
+			LOGGER.info("[bcn] chainLightning: skipped target={}", target);
 			return;
 		}
+		LOGGER.info("[bcn] chainLightning: fired on {}", first);
 		float damage = (float) Math.max(2.0, powerValue);
 		Set<UUID> hit = new HashSet<>();
 		hit.add(first.getUUID());
@@ -417,16 +427,25 @@ public final class BcnSpecialMechanics {
 			LivingEntity from, Set<UUID> hit) {
 		LivingEntity best = null;
 		double bestSqr = CHAIN_RANGE * CHAIN_RANGE;
+		java.util.concurrent.atomic.AtomicInteger inBox = new java.util.concurrent.atomic.AtomicInteger();
+		java.util.concurrent.atomic.AtomicInteger hostile = new java.util.concurrent.atomic.AtomicInteger();
 		for (LivingEntity candidate : level.getEntitiesOfClass(LivingEntity.class,
 				from.getBoundingBox().inflate(CHAIN_RANGE),
-				e -> e.isAlive() && e != caster && !hit.contains(e.getUUID())
-						&& isHostile(e, caster))) {
+				e -> {
+					inBox.incrementAndGet();
+					boolean ok = e.isAlive() && e != caster && !hit.contains(e.getUUID())
+							&& isHostile(e, caster);
+					if (ok) hostile.incrementAndGet();
+					return ok;
+				})) {
 			double distSqr = candidate.distanceToSqr(from);
 			if (distSqr < bestSqr) {
 				bestSqr = distSqr;
 				best = candidate;
 			}
 		}
+		LOGGER.info("[bcn] chainLightning: inBox={} hostileOk={} best={}",
+				inBox.get(), hostile.get(), best);
 		return best;
 	}
 

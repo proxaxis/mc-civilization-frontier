@@ -38,7 +38,7 @@ docs/JOB_GUARDIAN.md、docs/JOB_ASSASSIN.md、docs/JOB_MAGE.md、docs/JOB_PALADI
 - [x] 鉄壁の構え - Bulwark Stance: ⬆️被ダメージ -60% / ↔️8秒 / 🔄15秒 / 🍖12 / 💎盾装備必須 — 実装: Resistance III(-60%) 8s、CD15s. 盾装備必須は BCN `CASTING_ATTEMPT` 拒否フック(#cfb:required_shield)で実装
 - [x] 守護の咆哮 - Guardian's Roar: ⬆️敵のターゲットを自身へ / ↔️10秒 / 🔄15秒 / 🍖15 — 実装: AGGRO pull + Weakness 10s、CD15s
 - [x] 聖盾の加護 - Aegis Ward: ⬆️ダメージ吸収バリア 20% / ↔️6秒 / 🔄30秒 / 🍖18 / 💎聖印または高位巻物 — 実装: Absorption III+Resistance I 6s、CD30s、💎`#cfb:sigil_or_scroll`(healing_stone/soul_stone または各種巻物)消費
-- [x] 盾突撃 - Shield Charge: ⬇️対象をノックバック+スタン / ↔️3秒 / 🔄10秒 / 🍖10 — 実装: VELOCITY ダッシュ + CUSTOM impact `bcn:shield_charge`、発動から 10tick 後に発進点→着地点線分 2m 内の敵へ DMG(4+power×0.5)+前方ノックバック+`spell_engine:stun` 3s、CD10s
+- [x] 盾突撃 - Shield Charge: ⬇️対象をノックバック+スタン / ↔️3秒 / 🔄10秒 / 🍖10 / 💎盾装備必須 — 実装: VELOCITY ダッシュ + CUSTOM impact `bcn:shield_charge`(HELPFUL)、発動から 10tick 後に発進点→着地点線分 2m 内の敵へ DMG(4+power×0.5)+前方ノックバック+`spell_engine:stun` 3s、CD10s. 盾装備必須は BCN フック(#cfb:required_shield)で実装. 実機検証済み
 - [x] 城塞の号令 - Bastion Call: ⬆️範囲味方の防御力 +15% / ↔️8秒 / 🔄20秒 / 🍖15 — 実装: 範囲 Resistance I(-20%、+15% の近似) 8s、CD20s
 - [x] 忍耐の壁 - Wall of Endurance: ⬆️障壁展開(耐久値付き) / ↔️10秒 / 🔄40秒 / 🍖13 / 💎鉄ブロック1 — 実装: CUSTOM impact → bcn:endurance_wall エンティティ召喚(HP60耐久, 3x2当たり判定で敵を物理遮断, 10秒消滅)、💎`minecraft:iron_block` 消費
 - [x] 鉄の抵抗 - Iron Resolve: ⬆️デバフ無効 / ↔️8秒 / 🔄20秒 / 🍖12 — 実装: Spell Engine `IMMUNITY` アクション(160tick、有害効果を無効化)、CD20s
@@ -70,7 +70,7 @@ docs/JOB_GUARDIAN.md、docs/JOB_ASSASSIN.md、docs/JOB_MAGE.md、docs/JOB_PALADI
 - [x] ステルス - Stealth: ⬆️完全透明化 / ↔️8秒 / 🔄40秒 / 🍖17 — 実装: Invisibility+Speed 8s、CD40s
 - [x] 瞬刃 - Flash Blade: ⬇️接近+単体斬撃 / 🔄10秒 / 🍖9 — 実装: AIM 命中時に VELOCITY(LOOK 前方 push、`apply_to_caster` で術者へ転送)による突進+DMG の斬撃、CD10s. 対象目前への厳密 TP ではなく前方プッシュ近似、命中時のみ突進が発火
 - [x] 影走り - Shadow Dash: ⬆️前方へ高速ダッシュ / 🔄8秒 / 🍖8 — 実装: VELOCITY 前方ダッシュ、CD8s
-- [x] 致命打 - Deathblow: ⬇️単体大ダメージ / 🔄40秒 / 🍖18 / 💎短剣装備必須 — 実装: DMG + bcn:deathblow 20s フラグ(次の近接攻撃が確定クリティカル). 短剣装備必須は BCN フックで実装
+- [x] 致命打 - Deathblow: ⬆️次の近接攻撃が確定クリティカル / 🔄40秒 / 🍖18 / 💎短剣装備必須 — 実装: CASTER 対象 + bcn:deathblow 20s フラグ(次の近接攻撃が確定クリティカル+消費). AIM 対象+HELPFUL では発火しないため自己対象型へ修正済み、実機検証済み. 短剣装備必須は BCN フックで実装
 - [x] 麻痺針 - Paralytic Needle: ⬇️対象を麻痺(行動不能) / ↔️4秒 / 🔄25秒 / 🍖12 / 💎麻痺針1 — 実装: `spell_engine:stun` 4s+DMG+Poison、CD25s、💎麻痺針は `minecraft:fermented_spider_eye` で近似(同名アイテムなし)
 - [x] 残像 - Afterimage: ⬆️敵の命中率低下 / ↔️6秒 / 🔄20秒 / 🍖12 — 実装: bcn:afterimage 6s フラグ (CUSTOM impact、術者対象). 保有中の被弾を 30% で完全回避 (敵命中率低下の近似として回避率方式 a を採用、被弾側で完結し Blindness 散布より体感が近い). Speed+JumpBoost 占位を撤去
 - [x] 闇遁 - Vanish: ⬆️即時透明化+移動 / ↔️3秒 / 🔄60秒 / 🍖17 — 実装: Invisibility 3s+VELOCITY、CD60s

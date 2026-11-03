@@ -1,55 +1,55 @@
 {
-    "school": "spell_power:healing",
-    "range": 16.0,
-    "tier": 3,
-    "group": "cfb_paladin",
-    "learn": {},
-    "active": {
-        "cast": {
-            "duration": 0.5,
-            "animation": {
-                "id": "spell_engine:one_handed_area_charge"
-            }
-        }
-    },
-    "release": {
-        "animation": {
-            "id": "spell_engine:one_handed_area_release"
-        }
-    },
-    "target": {
-        "type": "AREA",
-        "area": {
-            "range": 6.0,
-            "include_caster": true
-        }
-    },
-    "impacts": [
-        {
-            "action": {
-                "type": "HEAL",
-                "heal": {
-                    "spell_power_coefficient": 2.0
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "minecraft:regeneration",
-                    "duration": 8.0,
-                    "amplifier": 0
-                }
-            }
-        }
-    ],
-    "cost": {
-        "exhaust": 6.0,
-        "cooldown": {
-            "group": "weapon",
-            "duration": 40,
-            "proportional": true
-        }
+  "school": "spell_power:healing",
+  "range": 16.0,
+  "tier": 3,
+  "group": "cfb_paladin",
+  "learn": {},
+  "active": {
+    "cast": {
+      "duration": 0.5,
+      "animation": {
+        "id": "spell_engine:one_handed_area_charge"
+      }
     }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_area_release"
+    }
+  },
+  "target": {
+    "type": "AREA",
+    "area": {
+      "range": 6.0,
+      "include_caster": true
+    }
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "HEAL",
+        "heal": {
+          "spell_power_coefficient": 2.0
+        }
+      }
+    },
+    {
+      "action": {
+        "type": "STATUS_EFFECT",
+        "status_effect": {
+          "effect_id": "minecraft:regeneration",
+          "duration": 8.0,
+          "amplifier": 0
+        }
+      }
+    }
+  ],
+  "cost": {
+    "exhaust": 6.0,
+    "cooldown": {
+      "group": "cfb_paladin_circle",
+      "duration": 40,
+      "proportional": true
+    }
+  }
 }

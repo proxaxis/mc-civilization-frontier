@@ -26,7 +26,8 @@ public final class EnduranceWallRenderer
 		extends EntityRenderer<EnduranceWallEntity, EnduranceWallRenderer.State> {
 	public static final ModelLayerLocation LAYER =
 			new ModelLayerLocation(Bcn.id("endurance_wall"), "main");
-	private static final Identifier TEXTURE = Bcn.id("textures/entity/endurance_wall.png");
+	private static final Identifier TEXTURE =
+			Identifier.fromNamespaceAndPath("minecraft", "textures/block/stone_bricks.png");
 
 	private final WallModel model;
 
@@ -38,10 +39,10 @@ public final class EnduranceWallRenderer
 
 	public static LayerDefinition createLayer() {
 		MeshDefinition mesh = new MeshDefinition();
-		// 48x32x2 (3x2x0.125 block) の薄板. y はエンティティ足元原点で上向きが負.
+		// 80x48x16 (5x3x1 block) の長方形平板. 足元から上へ描く.
 		mesh.getRoot().addOrReplaceChild("wall",
 				CubeListBuilder.create().texOffs(0, 0)
-						.addBox(-24.0f, -32.0f, -1.0f, 48.0f, 32.0f, 2.0f),
+						.addBox(-40.0f, 0.0f, -8.0f, 80.0f, 48.0f, 16.0f),
 				PartPose.ZERO);
 		return LayerDefinition.create(mesh, 128, 64);
 	}
@@ -66,7 +67,7 @@ public final class EnduranceWallRenderer
 		poseStack.mulPose(new org.joml.Matrix4f()
 				.rotationY((float) Math.toRadians(180.0f - state.yRot)));
 		collector.submitModel(this.model, state, poseStack,
-				RenderTypes.entityTranslucent(TEXTURE),
+				RenderTypes.entitySolid(TEXTURE),
 				state.lightCoords, net.minecraft.client.renderer.texture.OverlayTexture.NO_OVERLAY,
 				state.outlineColor);
 		poseStack.popPose();

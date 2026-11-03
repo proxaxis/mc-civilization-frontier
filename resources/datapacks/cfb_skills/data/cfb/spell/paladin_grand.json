@@ -1,69 +1,69 @@
 {
-    "school": "spell_power:healing",
-    "range": 16.0,
-    "tier": 5,
-    "group": "cfb_paladin",
-    "learn": {},
-    "active": {
-        "cast": {
-            "duration": 2.0,
-            "animation": {
-                "id": "spell_engine:one_handed_area_charge"
-            }
-        }
-    },
-    "release": {
-        "animation": {
-            "id": "spell_engine:one_handed_area_release"
-        }
-    },
-    "target": {
-        "type": "AREA",
-        "area": {
-            "range": 6.0,
-            "include_caster": true
-        }
-    },
-    "impacts": [
-        {
-            "action": {
-                "type": "HEAL",
-                "heal": {
-                    "spell_power_coefficient": 3.0
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "minecraft:regeneration",
-                    "duration": 20.0,
-                    "amplifier": 1
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "minecraft:resistance",
-                    "duration": 20.0,
-                    "amplifier": 0
-                }
-            }
-        }
-    ],
-    "cost": {
-        "exhaust": 11.52,
-        "cooldown": {
-            "group": "weapon",
-            "duration": 120,
-            "proportional": true
-        },
-        "item": {
-            "id": "#cfb:high_tier_scroll",
-            "amount": 3
-        }
+  "school": "spell_power:healing",
+  "range": 16.0,
+  "tier": 5,
+  "group": "cfb_paladin",
+  "learn": {},
+  "active": {
+    "cast": {
+      "duration": 2.0,
+      "animation": {
+        "id": "spell_engine:one_handed_area_charge"
+      }
     }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_area_release"
+    }
+  },
+  "target": {
+    "type": "AREA",
+    "area": {
+      "range": 6.0,
+      "include_caster": true
+    }
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "HEAL",
+        "heal": {
+          "spell_power_coefficient": 3.0
+        }
+      }
+    },
+    {
+      "action": {
+        "type": "STATUS_EFFECT",
+        "status_effect": {
+          "effect_id": "minecraft:regeneration",
+          "duration": 20.0,
+          "amplifier": 1
+        }
+      }
+    },
+    {
+      "action": {
+        "type": "STATUS_EFFECT",
+        "status_effect": {
+          "effect_id": "minecraft:resistance",
+          "duration": 20.0,
+          "amplifier": 0
+        }
+      }
+    }
+  ],
+  "cost": {
+    "exhaust": 11.52,
+    "cooldown": {
+      "group": "cfb_paladin_grand",
+      "duration": 120,
+      "proportional": true
+    },
+    "item": {
+      "id": "#cfb:high_tier_scroll",
+      "amount": 3
+    }
+  }
 }

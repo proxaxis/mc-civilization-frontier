@@ -1,58 +1,58 @@
 {
-    "school": "spell_power:frost",
-    "range": 16.0,
-    "tier": 1,
-    "group": "cfb_mage",
-    "learn": {},
-    "active": {
-        "cast": {
-            "duration": 0.0,
-            "animation": {
-                "id": "spell_engine:one_handed_projectile_charge"
-            }
-        }
-    },
-    "release": {
-        "animation": {
-            "id": "spell_engine:one_handed_projectile_release"
-        }
-    },
-    "target": {
-        "type": "AIM",
-        "aim": {
-            "sticky": true
-        }
-    },
-    "impacts": [
-        {
-            "action": {
-                "type": "DAMAGE",
-                "damage": {
-                    "spell_power_coefficient": 1.0,
-                    "knockback": 0.3
-                }
-            }
-        },
-        {
-            "action": {
-                "type": "STATUS_EFFECT",
-                "status_effect": {
-                    "effect_id": "minecraft:slowness",
-                    "duration": 4.0,
-                    "amplifier": 0
-                }
-            }
-        }
-    ],
-    "cost": {
-        "exhaust": 2.13,
-        "cooldown": {
-            "group": "weapon",
-            "duration": 10,
-            "proportional": true
-        },
-        "item": {
-            "id": "runes:frost_stone"
-        }
+  "school": "spell_power:frost",
+  "range": 16.0,
+  "tier": 1,
+  "group": "cfb_mage",
+  "learn": {},
+  "active": {
+    "cast": {
+      "duration": 0.0,
+      "animation": {
+        "id": "spell_engine:one_handed_projectile_charge"
+      }
     }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_projectile_release"
+    }
+  },
+  "target": {
+    "type": "AIM",
+    "aim": {
+      "sticky": true
+    }
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "DAMAGE",
+        "damage": {
+          "spell_power_coefficient": 1.0,
+          "knockback": 0.3
+        }
+      }
+    },
+    {
+      "action": {
+        "type": "STATUS_EFFECT",
+        "status_effect": {
+          "effect_id": "minecraft:slowness",
+          "duration": 4.0,
+          "amplifier": 0
+        }
+      }
+    }
+  ],
+  "cost": {
+    "exhaust": 2.13,
+    "cooldown": {
+      "group": "cfb_mage_frostbolt",
+      "duration": 10,
+      "proportional": true
+    },
+    "item": {
+      "id": "runes:frost_stone"
+    }
+  }
 }
