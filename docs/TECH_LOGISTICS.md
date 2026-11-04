@@ -43,7 +43,7 @@
 ### Iron AND Gate / Iron OR Gate / 鉄ゲート（AND/OR） / BC
 
 * 実装状態: [ ]
-* 名称: Iron AND Gate / Iron OR Gate / 日本語: 鉄ゲート（AND/OR） / Origin: `-` / New: `bcn:iron_and_gate`
+* 名称: Iron AND Gate / Iron OR Gate / 日本語: 鉄ゲート（AND/OR） / Origin: `-` / New: `bcn:gate_iron_and`
 * レシピ: `Iron Gate` x1 + `Red Pipe Wire` x1 + `Blue Pipe Wire` x1 -> `Iron AND Gate` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -55,7 +55,7 @@
 ### Gold AND Gate / Gold OR Gate / 金ゲート（AND/OR） / BC
 
 * 実装状態: [ ]
-* 名称: Gold AND Gate / Gold OR Gate / 日本語: 金ゲート（AND/OR） / Origin: `-` / New: `bcn:gold_and_gate`
+* 名称: Gold AND Gate / Gold OR Gate / 日本語: 金ゲート（AND/OR） / Origin: `-` / New: `bcn:gate_gold_and`
 * レシピ: `Golden Gate` x1 + `Red Pipe Wire` x1 + `Blue Pipe Wire` x1 + `Green Pipe Wire` x1 -> `Gold AND Gate` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -67,7 +67,7 @@
 ### Diamond AND Gate / Diamond OR Gate / ダイヤゲート（AND/OR） / BC
 
 * 実装状態: [ ]
-* 名称: Diamond AND Gate / Diamond OR Gate / 日本語: ダイヤゲート（AND/OR） / Origin: `-` / New: `bcn:diamond_and_gate`
+* 名称: Diamond AND Gate / Diamond OR Gate / 日本語: ダイヤゲート（AND/OR） / Origin: `-` / New: `bcn:gate_diamond_and`
 * レシピ: `Diamond Gate` x1 + `Pipe Wires (all colors)` x1 -> `Diamond AND Gate` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -79,7 +79,7 @@
 ### Emerald AND Gate / Emerald OR Gate / エメラルドゲート（AND/OR） / BC
 
 * 実装状態: [ ]
-* 名称: Emerald AND Gate / Emerald OR Gate / 日本語: エメラルドゲート（AND/OR） / Origin: `-` / New: `bcn:emerald_and_gate`
+* 名称: Emerald AND Gate / Emerald OR Gate / 日本語: エメラルドゲート（AND/OR） / Origin: `-` / New: `bcn:gate_emerald_and`
 * レシピ: `Emerald Gate` x1 + `Pipe Wires (all colors)` x1 -> `Emerald AND Gate` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -91,7 +91,7 @@
 ### Quartz AND Gate / Quartz OR Gate / 水晶ゲート（AND/OR） / BC
 
 * 実装状態: [ ]
-* 名称: Quartz AND Gate / Quartz OR Gate / 日本語: 水晶ゲート（AND/OR） / Origin: `-` / New: `bcn:quartz_and_gate`
+* 名称: Quartz AND Gate / Quartz OR Gate / 日本語: 水晶ゲート（AND/OR） / Origin: `-` / New: `bcn:gate_quartz_and`
 * レシピ: `Quartz Gate` x1 + `Red Pipe Wire` x1 + `Blue Pipe Wire` x1 + `Green Pipe Wire` x1 -> `Quartz AND Gate` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -103,7 +103,7 @@
 ### Clock Timer / クロックタイマー / BC
 
 * 実装状態: [ ]
-* 名称: Clock Timer / 日本語: クロックタイマー / Origin: `-` / New: `bcn:clock_timer`
+* 名称: Clock Timer / 日本語: クロックタイマー / Origin: `-` / New: `bcn:gate_mod_clock_timer`
 * レシピ: `Clock Timer` x1 + `Quartz Chipset` x1 -> `Clock Timer` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ゲートの条件設定の追加項目としてタイマーを使うことのできるゲート.
@@ -115,7 +115,7 @@
 ### Redstone Fader / レッドストーンフェーダー / BC
 
 * 実装状態: [ ]
-* 名称: Redstone Fader / 日本語: レッドストーンフェーダー / Origin: `-` / New: `bcn:redstone_fader`
+* 名称: Redstone Fader / 日本語: レッドストーンフェーダー / Origin: `-` / New: `bcn:gate_mod_redstone_fader`
 * レシピ: `Redstone Fader` x1 + `Redstone Comparator` x1 -> `Redstone Fader` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ゲートの条件設定の追加項目としてレッドストーンの強度を自由に検知、出力が可能になるゲート.
@@ -127,7 +127,7 @@
 ### Autarchic Pulsar / オートチックパルサー / BC
 
 * 実装状態: [ ]
-* 名称: Autarchic Pulsar / 日本語: オートチックパルサー / Origin: `-` / New: `bcn:autarchic_pulsar`
+* 名称: Autarchic Pulsar / 日本語: オートチックパルサー / Origin: `-` / New: `bcn:gate_mod_autarchic_pulsar`
 * レシピ: `Autarchic Pulsar` x1 + `Pulsating Chipset` x1 -> `Autarchic Pulsar` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ゲートの条件設定の追加項目として木エンジンと同様のパルスを出力できるゲート.
@@ -139,7 +139,7 @@
 ### Light Sensor / ライトセンサー / BC
 
 * 実装状態: [ ]
-* 名称: Light Sensor / 日本語: ライトセンサー / Origin: `-` / New: `bcn:light_sensor`
+* 名称: Light Sensor / 日本語: ライトセンサー / Origin: `-` / New: `bcn:gate_mod_light_sensor`
 * レシピ: `Light Sensor` x1 + `Daylight Sensor` x1 -> `Light Sensor` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ゲートの条件設定の追加項目として日照センサーが使用できるゲート.
@@ -151,7 +151,7 @@
 ### OR Gate / ORゲート / PR
 
 * 実装状態: [ ]
-* 名称: OR Gate / 日本語: ORゲート / Origin: `projectred_integration:or_gate` / New: `bcn:or_gate`
+* 名称: OR Gate / 日本語: ORゲート / Origin: `projectred_integration:or_gate` / New: `bcn:gate_or`
 * レシピ: `Plate` x4 + `Cathode` x2 + `Conductive Plate` x3 -> `OR Gate` x1
 * レシピ配置図: `ABA` / `CBC` / `ACA`
 * 概要: 1ブロックでOR回路として機能する集積回路. 3つのinput面と1つのoutput面から構成される. input面のどれか1つに入力があるなら、output面から出力し続ける. 事前にドライバを持ちながらshift+右クリックする事で、特定サイドのinput面を閉じることができる.
@@ -163,7 +163,7 @@
 ### NOR Gate / NORゲート / PR
 
 * 実装状態: [ ]
-* 名称: NOR Gate / 日本語: NORゲート / Origin: `projectred_integration:nor_gate` / New: `bcn:nor_gate`
+* 名称: NOR Gate / 日本語: NORゲート / Origin: `projectred_integration:nor_gate` / New: `bcn:gate_nor`
 * レシピ: `Plate` x4 + `Anode` x1 + `Conductive Plate` x3 + `Cathode` x1 -> `NOR Gate` x1
 * レシピ配置図: `ABA` / `CDC` / `ACA`
 * 概要: 1ブロックでNOR回路として機能する集積回路. 3つのinput面と1つのoutput面から構成される. input面全てに入力が無い間のみ、output面からの出力がONになる. （それ以外の場合は常にOFF） 事前にドライバを持ちながらshift+右クリックする事で、特定サイドのinput面を閉じることができる.
@@ -175,7 +175,7 @@
 ### NOT Gate / NOTゲート / PR
 
 * 実装状態: [ ]
-* 名称: NOT Gate / 日本語: NOTゲート / Origin: `projectred_integration:not_gate` / New: `bcn:not_gate`
+* 名称: NOT Gate / 日本語: NOTゲート / Origin: `projectred_integration:not_gate` / New: `bcn:gate_not`
 * レシピ: `Plate` x4 + `Cathode` x3 + `Anode` x1 + `Conductive Plate` x1 -> `NOT Gate` x1
 * レシピ配置図: `ABA` / `BCB` / `ADA`
 * 概要: 1ブロックでNOT回路として機能する集積回路. 1つのinput面と3つのoutput面から構成される. 上記とは逆に、input面に入力を受けていない間、output面全てから出力し続ける.
@@ -187,7 +187,7 @@
 ### AND Gate / ANDゲート / PR
 
 * 実装状態: [ ]
-* 名称: AND Gate / 日本語: ANDゲート / Origin: `projectred_integration:and_gate` / New: `bcn:and_gate`
+* 名称: AND Gate / 日本語: ANDゲート / Origin: `projectred_integration:and_gate` / New: `bcn:gate_and`
 * レシピ: `Anode` x2 + `Cathode` x4 + `Plate` x2 + `Conductive Plate` x1 -> `AND Gate` x1
 * レシピ配置図: `ABA` / `BBB` / `CDC`
 * 概要: 1ブロックでAND回路として機能する集積回路. 3つのinput面と1つのoutput面から構成される. input面全部にレッドストーン入力がある間、output面から出力し続ける. 事前にドライバを持ちながらshift+右クリックする事で、特定サイドのinput面を閉じることができる.
@@ -199,7 +199,7 @@
 ### NAND Gate / NANDゲート / PR
 
 * 実装状態: [ ]
-* 名称: NAND Gate / 日本語: NANDゲート / Origin: `projectred_integration:nand_gate` / New: `bcn:nand_gate`
+* 名称: NAND Gate / 日本語: NANDゲート / Origin: `projectred_integration:nand_gate` / New: `bcn:gate_nand`
 * レシピ: `Anode` x3 + `Cathode` x3 + `Plate` x2 + `Conductive Plate` x1 -> `NAND Gate` x1
 * レシピ配置図: `AAA` / `BBB` / `CDC`
 * 概要: 1ブロックでNAND回路として機能する集積回路. 3つのinput面と1つのoutput面から構成される. input面全てに入力がある間のみ、output面からの出力がOFFになる. （それ以外の場合は常にON） 事前にドライバを持ちながらshift+右クリックする事で、特定サイドのinput面を閉じることができる.
@@ -211,7 +211,7 @@
 ### XOR Gate / XORゲート / PR
 
 * 実装状態: [ ]
-* 名称: XOR Gate / 日本語: XORゲート / Origin: `projectred_integration:xor_gate` / New: `bcn:xor_gate`
+* 名称: XOR Gate / 日本語: XORゲート / Origin: `projectred_integration:xor_gate` / New: `bcn:gate_xor`
 * レシピ: `Anode` x3 + `Conductive Plate` x3 + `Cathode` x3 -> `XOR Gate` x1
 * レシピ配置図: `ABA` / `CAC` / `BCB`
 * 概要: 1ブロックでXOR回路として機能する集積回路. 2つのinput面と1つのoutput面から構成される. 2つのinput面の状態が異なる場合のみ、output面からレッドストーン出力する. （ON+OFF、またはOFF+ON）
@@ -223,7 +223,7 @@
 ### XNOR Gate / XNORゲート / PR
 
 * 実装状態: [ ]
-* 名称: XNOR Gate / 日本語: XNORゲート / Origin: `projectred_integration:xnor_gate` / New: `bcn:xnor_gate`
+* 名称: XNOR Gate / 日本語: XNORゲート / Origin: `projectred_integration:xnor_gate` / New: `bcn:gate_xnor`
 * レシピ: `Anode` x3 + `Cathode` x4 + `Conductive Plate` x2 -> `XNOR Gate` x1
 * レシピ配置図: `ABA` / `BAB` / `CBC`
 * 概要: 1ブロックでXNOR回路として機能する集積回路. 2つのinput面と1つのoutput面から構成される. 2つのinput面の状態が同じ場合のみ、output面からレッドストーン出力する. （両方ON、または両方OFF）
@@ -235,7 +235,7 @@
 ### Buffer Gate / Bufferゲート / PR
 
 * 実装状態: [ ]
-* 名称: Buffer Gate / 日本語: Bufferゲート / Origin: `projectred_integration:buffer_gate` / New: `bcn:buffer_gate`
+* 名称: Buffer Gate / 日本語: Bufferゲート / Origin: `projectred_integration:buffer_gate` / New: `bcn:gate_buffer`
 * レシピ: `Anode` x2 + `Cathode` x2 + `Conductive Plate` x3 + `Plate` x2 -> `Buffer Gate` x1
 * レシピ配置図: `ABA` / `CBC` / `DCD`
 * 概要: 1ブロックでBuffer回路として機能する集積回路. 1つのinput面と3つのoutput面から構成される. input面に入力を受けている間、output面全てからレッドストーン出力する.
@@ -307,7 +307,7 @@
 ### Blank module / ブランクモジュール / LP
 
 * 実装状態: [ ]
-* 名称: Blank module / 日本語: ブランクモジュール / Origin: `logisticspipes:module_blank` / New: `bcn:blank_module`
+* 名称: Blank module / 日本語: ブランクモジュール / Origin: `logisticspipes:module_blank` / New: `bcn:module_blank`
 * レシピ: `Redstone` x1 + `Paper` x1 + `Nugget Gold` x1 -> `Blank module` x1
 * レシピ配置図: `A` / `B` / `C`
 * 概要: 各種モジュールの作成における中間素材となる部品. これ自体には何の効果も無い.
@@ -343,7 +343,7 @@
 ### Logistics Fluid Supplier / 液体補給パイプ / LP
 
 * 実装状態: [ ]
-* 名称: Logistics Fluid Supplier / 日本語: 液体補給パイプ / Origin: `-` / New: `bcn:logistics_fluid_supplier`
+* 名称: Logistics Fluid Supplier / 日本語: 液体補給パイプ / Origin: `-` / New: `bcn:pipe_liquid_supplier`
 * レシピ: `Logistics Liquid Basic Pipe` x1 + `Gold Ingot` x2 + `Lapis Lazuli` x2 -> `Logistics Fluid Supplier` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 補給パイプの液体版. 用途も、隣接する機械、タンクへ指定液体を指定量常に供給と通常の補給パイプ同様である. 複数の機械、タンクに隣接していると正常動作しないのも通常の補給パイプ同様.
@@ -355,7 +355,7 @@
 ### ItemSink module / 回収モジュール / LP
 
 * 実装状態: [ ]
-* 名称: ItemSink module / 日本語: 回収モジュール / Origin: `-` / New: `bcn:itemsink_module`
+* 名称: ItemSink module / 日本語: 回収モジュール / Origin: `-` / New: `bcn:module_item_sink`
 * レシピ: `Blank module` x1 + `Redstone` x3 + `Green Dye` x2 + `Iron Chipset` x1 / `Blank module` x1 + `Green Dye` x2 + `Iron Chipset` x1 + `Redstone` x2 -> `ItemSink module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 基本パイプと同じ作用を持つモジュール. 内部GUIの仕様も同じ. インベントリ満載時の対処能力という点で基本パイプの上な一方、 複数のインベントリと同時に隣接していても 回収物は橙ラベル側にあるインベントリにしか搬入しない.
@@ -367,7 +367,7 @@
 ### Polymorphic ItemSink module / 読取回収モジュール / LP
 
 * 実装状態: [ ]
-* 名称: Polymorphic ItemSink module / 日本語: 読取回収モジュール / Origin: `-` / New: `bcn:polymorphic_itemsink_module`
+* 名称: Polymorphic ItemSink module / 日本語: 読取回収モジュール / Origin: `-` / New: `bcn:module_polymorphic`
 * レシピ: `Blank module` x1 + `Redstone` x3 + `Orange Dye` x2 + `Iron Chipset` x1 / `Blank module` x1 + `Orange Dye` x2 + `Iron Chipset` x1 + `Redstone` x2 -> `Polymorphic ItemSink module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 回収モジュールとほぼ同じだが、こちらはGUIを持たず、 代わりに隣接ブロック内のインベントリに置かれたアイテムを読み取り、 それらが配管内で目的を見失った場合回収する. 隣接インベントリ内の全アイテムが搬出されると機能を失う性質のため、 供給モジュールの［Leave 1 item per stack］との併用が必須.
@@ -379,7 +379,7 @@
 ### Terminus ItemSink module / 終端回収モジュール / LP
 
 * 実装状態: [ ]
-* 名称: Terminus ItemSink module / 日本語: 終端回収モジュール / Origin: `-` / New: `bcn:terminus_itemsink_module`
+* 名称: Terminus ItemSink module / 日本語: 終端回収モジュール / Origin: `-` / New: `bcn:module_terminus`
 * レシピ: `Blank module` x1 + `Redstone` x3 + `Ink Sac` x1 + `Purple Dye` x1 + `Iron Chipset` x1 / `Blank module` x1 + `Ink Sac` x1 + `Purple Dye` x1 + `Iron Chipset` x1 + `Redstone` x2 -> `Terminus ItemSink module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 回収モジュールと同じ仕様＆効果だが、 回収地点としての優先順位が1ランク低い（Default Route設定よりは上） なのでそのアイテムの回収ポイントを複数用意する場合、 距離に関係なくこのモジュールの隣接インベントリを一番最後にできる.
@@ -391,7 +391,7 @@
 ### Passive Supplier module / 消極補給モジュール / LP
 
 * 実装状態: [ ]
-* 名称: Passive Supplier module / 日本語: 消極補給モジュール / Origin: `-` / New: `bcn:passive_supplier_module`
+* 名称: Passive Supplier module / 日本語: 消極補給モジュール / Origin: `-` / New: `bcn:module_passive_supplier`
 * レシピ: `Blank module` x1 + `Redstone` x3 + `Red Dye` x4 + `Iron Chipset` x1 / `Blank module` x1 + `Red Dye` x2 + `Iron Chipset` x1 + `Redstone` x2 -> `Passive Supplier module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 補給の名こそ冠しているが、性質は回収モジュールに近い. 指定アイテムに関し、発送側に宛先指定されなかったものを回収. （基本パイプや回収モジュールより優先順位が高い） そして回収するのは隣接インベントリ内の指定アイテム総数が 指定個数未満の間だけであり、指定個数以上になると回収しなくなる.
@@ -463,7 +463,7 @@
 ### Provider module / 供給モジュール / LP
 
 * 実装状態: [ ]
-* 名称: Provider module / 日本語: 供給モジュール / Origin: `-` / New: `bcn:provider_module`
+* 名称: Provider module / 日本語: 供給モジュール / Origin: `-` / New: `bcn:module_provider`
 * レシピ: `Blank module` x1 + `Redstone` x3 + `Lapis Lazuli` x2 + `Golden Chipset` x1 / `Blank module` x1 + `Lapis Lazuli` x2 + `Golden Chipset` x1 + `Redstone` x2 -> `Provider module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 供給パイプのモジュール版で、供給パイプの6倍の発送速度. （1tickに1回、1個ずつ発送、秒間20個） が、隣接するインベントリの内容物を全て認識できる供給パイプと違い、 橙ラベル側にあるインベントリ1個の内容物しか認識できない為、 大規模施設においては配管時の建築コストが膨れ上がりがち.
@@ -487,7 +487,7 @@
 ### Extractor module / 抽出モジュール / LP
 
 * 実装状態: [ ]
-* 名称: Extractor module / 日本語: 抽出モジュール / Origin: `-` / New: `bcn:extractor_module`
+* 名称: Extractor module / 日本語: 抽出モジュール / Origin: `-` / New: `bcn:module_extractor`
 * レシピ: `Blank module` x1 + `Redstone` x3 + `Lapis Lazuli` x2 + `Iron Chipset` x1 / `Blank module` x1 + `Lapis Lazuli` x2 + `Iron Chipset` x1 + `Redstone` x2 -> `Extractor module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 橙ラベル側にある隣接インベントリから一定間隔でアイテムを吸い出す. ただし要求パイプや補給パイプと違って宛先指定機能が無く、 事前に基本パイプや回収モジュールetc.を使って 回収ポイントを用意しておかないと、アイテムが全く出てこない. 搬出面偽装機能も持つ（←かまど等で便利な機能）
@@ -559,7 +559,7 @@
 ### QuickSort module / 高速分別モジュール / LP
 
 * 実装状態: [ ]
-* 名称: QuickSort module / 日本語: 高速分別モジュール / Origin: `-` / New: `bcn:quicksort_module`
+* 名称: QuickSort module / 日本語: 高速分別モジュール / Origin: `-` / New: `bcn:module_quick_sort`
 * レシピ: `Blank module` x1 + `Redstone` x3 + `Lapis Lazuli` x2 + `Diamond Chipset` x1 / `Blank module` x1 + `Lapis Lazuli` x2 + `Diamond Chipset` x1 + `Redstone` x2 -> `QuickSort module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ネットワーク内に存在する回収系の全パイプ＆モジュールを検索、 回収アイテムが指定されているものを把握した後、 隣接インベントリの内容物をそれに合わせて高速仕分け発送する. （ただしDefault Route指定のは無視する） 64個スタック単位で発送するので迅速な仕分け分別が可能だが、 抽出Mk3程ではないが、あまりにも発送処理が高速＆大量すぎて、 アイテムあふれやラインアウトの原因になりやすい.
@@ -571,7 +571,7 @@
 ### Active Supplier module / 積極補給モジュール / LP
 
 * 実装状態: [ ]
-* 名称: Active Supplier module / 日本語: 積極補給モジュール / Origin: `-` / New: `bcn:active_supplier_module`
+* 名称: Active Supplier module / 日本語: 積極補給モジュール / Origin: `-` / New: `bcn:module_active_supplier`
 * レシピ: `Passive Supplier module` x1 + `Golden Chipset` x1 + `Redstone` x2 -> `Active Supplier module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -583,7 +583,7 @@
 ### Crafting module / 加工モジュール / LP
 
 * 実装状態: [ ]
-* 名称: Crafting module / 日本語: 加工モジュール / Origin: `-` / New: `bcn:crafting_module`
+* 名称: Crafting module / 日本語: 加工モジュール / Origin: `-` / New: `bcn:module_crafting`
 * レシピ: `Blank module` x1 + `Red Dye` x1 + `Lapis Lazuli` x1 + `Iron Chipset` x1 + `Iron Gear` x1 -> `Crafting module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -739,7 +739,7 @@
 ### Logistics Item Card / 周波数カード / LP
 
 * 実装状態: [ ]
-* 名称: Logistics Item Card / 日本語: 周波数カード / Origin: `-` / New: `bcn:logistics_item_card`
+* 名称: Logistics Item Card / 日本語: 周波数カード / Origin: `-` / New: `bcn:item_card`
 * レシピ: `Blank module` x1 + `Ender Pearl` x4 + `Iron Ingot` x1 / `Blank module` x2 + `Ender Pearl` x1 + `Iron Chipset` x2 + `Iron Ingot` x1 -> `Logistics Item Card` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: コネクタパイプ各種を動作させるのに必要なカード. 加工時に2個スタックされて作成されたもの同士がペアになっており、 リンクさせたいコネクタパイプ2個にそれらをセットする必要がある. 既出の周波数のカードの再作成はできないため、 片方でも無くした場合、ペアごと新しく作り直さなければならなくなる.
@@ -751,7 +751,7 @@
 ### Logistics HUD Bow / 眼鏡のツル / LP
 
 * 実装状態: [ ]
-* 名称: Logistics HUD Bow / 日本語: 眼鏡のツル / Origin: `-` / New: `bcn:logistics_hud_bow`
+* 名称: Logistics HUD Bow / 日本語: 眼鏡のツル / Origin: `-` / New: `bcn:hud_bow`
 * レシピ: `Diamond` x3 + `Diamond Chipset` x1 + `Iron Ingot` x1 -> `Logistics HUD Bow` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -763,7 +763,7 @@
 ### Logistics HUD Glass / 眼鏡のレンズ / LP
 
 * 実装状態: [ ]
-* 名称: Logistics HUD Glass / 日本語: 眼鏡のレンズ / Origin: `-` / New: `bcn:logistics_hud_glass`
+* 名称: Logistics HUD Glass / 日本語: 眼鏡のレンズ / Origin: `-` / New: `bcn:hud_glass`
 * レシピ: `Glass` x1 + `Diamond Chipset` x1 + `Glowstone Dust` x7 + `Iron Ingot` x1 -> `Logistics HUD Glass` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -775,7 +775,7 @@
 ### Logistics HUD Nose / 眼鏡のブリッジ / LP
 
 * 実装状態: [ ]
-* 名称: Logistics HUD Nose / 日本語: 眼鏡のブリッジ / Origin: `-` / New: `bcn:logistics_hud_nose`
+* 名称: Logistics HUD Nose / 日本語: 眼鏡のブリッジ / Origin: `-` / New: `bcn:hud_nose`
 * レシピ: `Diamond` x2 + `Diamond Chipset` x1 + `Iron Ingot` x1 -> `Logistics HUD Nose` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -787,7 +787,7 @@
 ### Logistics HUD Glasses / ロジスティクス眼鏡 / LP
 
 * 実装状態: [ ]
-* 名称: Logistics HUD Glasses / 日本語: ロジスティクス眼鏡 / Origin: `-` / New: `bcn:logistics_hud_glasses`
+* 名称: Logistics HUD Glasses / 日本語: ロジスティクス眼鏡 / Origin: `-` / New: `bcn:hud_glasses`
 * レシピ: `Bridge Tube` x1 + `Lens` x2 + `Vines` x2 + `Iron Ingot` x1 -> `Logistics HUD Glasses` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -987,3 +987,13 @@
 * 実装方法: 
 
 ![](assets/tech_items/lp_FuzzyUpgrade.png)
+
+### Logistics HUD Glasses / 物流HUDメガネ / LP
+
+* 実装状態: [~]
+* 名称: Logistics HUD Glasses / 日本語: 物流HUDメガネ / Origin: `logisticspipes:hud_glasses` / New: `bcn:hud_glasses`
+* レシピ: なし
+* レシピ配置図: なし
+* 概要: 装着するとロジスティクスネットワークの情報 (パイプ内のアイテム・要求状況等) を HUD にオーバーレイ表示するメガネ. 組立用に HUD パーツ (`bcn:hud_bow`、`bcn:hud_glass`、`bcn:hud_nose`) がある.
+* 専用GUI: 無 (装備中に HUD 表示)
+* 実装方法: `bcn:hud_glasses` (stack 1) として登録済み

@@ -33,7 +33,7 @@
 
 ### [ ] #002 Wooden Gear / 木の歯車 / BC
 
-* 名称: Wooden Gear / 日本語: 木の歯車 / Origin: `buildcraftcore:gear_wood` / New: `bcn:wooden_gear`
+* 名称: Wooden Gear / 日本語: 木の歯車 / Origin: `buildcraftcore:gear_wood` / New: `bcn:gear_wood`
 * レシピ: `Stick` x4 -> `Wooden Gear` x1
 * レシピ配置図: `0A0` / `A0A` / `0A0`
 * 概要: 機械作成用の部品. これ自体には何の効果もない. 石の歯車、木エンジンの作成に使用する.
@@ -44,7 +44,7 @@
 
 ### [ ] #003 Stone Gear / 石の歯車 / BC
 
-* 名称: Stone Gear / 日本語: 石の歯車 / Origin: `buildcraftcore:gear_stone` / New: `bcn:stone_gear`
+* 名称: Stone Gear / 日本語: 石の歯車 / Origin: `buildcraftcore:gear_stone` / New: `bcn:gear_stone`
 * レシピ: `Cobblestone` x4 + `Wooden Gear` x1 -> `Stone Gear` x1
 * レシピ配置図: `0A0` / `ABA` / `0A0`
 * 概要: 機械作成用の部品. これ自体には何の効果もない. 石エンジン、レンチ、全自動作業台の作成に使用する.
@@ -55,7 +55,7 @@
 
 ### [ ] #004 Iron Gear / 鉄の歯車 / BC
 
-* 名称: Iron Gear / 日本語: 鉄の歯車 / Origin: `buildcraftcore:gear_iron` / New: `bcn:iron_gear`
+* 名称: Iron Gear / 日本語: 鉄の歯車 / Origin: `buildcraftcore:gear_iron` / New: `bcn:gear_iron`
 * レシピ: `Iron Ingot` x4 + `Stone Gear` x1 -> `Iron Gear` x1
 * レシピ配置図: `0A0` / `ABA` / `0A0`
 * 概要: 機械作成用の部品. これ自体には何の効果もない. ボーリングマシン、クァーリー、鉄エンジンの作成に使用する.
@@ -66,7 +66,7 @@
 
 ### [ ] #005 Gold Gear / 金の歯車 / BC
 
-* 名称: Gold Gear / 日本語: 金の歯車 / Origin: `buildcraftcore:gear_gold` / New: `bcn:gold_gear`
+* 名称: Gold Gear / 日本語: 金の歯車 / Origin: `buildcraftcore:gear_gold` / New: `bcn:gear_gold`
 * レシピ: `Gold Ingot` x4 + `Iron Gear` x1 -> `Gold Gear` x1
 * レシピ配置図: `0A0` / `ABA` / `0A0`
 * 概要: 機械作成用の部品. これ自体には何の効果もない. クァーリー、フィラーの作成に使用する.
@@ -77,7 +77,7 @@
 
 ### [ ] #006 Diamond Gear / ダイヤの歯車 / BC
 
-* 名称: Diamond Gear / 日本語: ダイヤの歯車 / Origin: `buildcraftcore:gear_diamond` / New: `bcn:diamond_gear`
+* 名称: Diamond Gear / 日本語: ダイヤの歯車 / Origin: `buildcraftcore:gear_diamond` / New: `bcn:gear_diamond`
 * レシピ: `Diamond` x4 + `Gold Gear` x1 -> `Diamond Gear` x1
 * レシピ配置図: `0A0` / `ABA` / `0A0`
 * 概要: 機械作成用の部品. これ自体には何の効果もない. クァーリー、ビルダー、リファイナリー、製図机、精密作業台の作成に使用する.
@@ -110,10 +110,11 @@
 
 ### [ ] #009 Redstone Engine / 木エンジン / BC
 
-* 名称: Redstone Engine / 日本語: 木エンジン / Origin: `buildcraftcore:engine#0` / New: `bcn:redstone_engine`
+* 名称: Redstone Engine / 日本語: 木エンジン / Origin: `buildcraftcore:engine#0` / New: `bcn:engine_redstone`
 * レシピ: `Wooden Planks` x3 + `Glass` x1 + `Wooden Gear` x2 + `Piston` x1 -> `Redstone Engine` x1
 * レシピ配置図: `AAA` / `0B0` / `CDC`
 * 概要: 初心者向けエンジン(パイプ用) 扱いやすい. 燃料が不要、レッドストーン入力だけで動くが、出力が極めて弱いエンジン. 出力不足からほとんどのマシンが動かせず、 このため木パイプや黒曜石パイプなど、パイプへの入力役として使われる. 燃料コスト0なので、パイプへの半永久的な入力役としては非常に優秀. 撤去時はつるはしが必須.
+* EFP: 加算 (稼働中)
 * 専用GUI: 無 — レバーで起動するのみ
 * 実装方法:
 
@@ -121,10 +122,11 @@
 
 ### [ ] #010 Stirling Engine / 石エンジン / BC
 
-* 名称: Stirling Engine / 日本語: 石エンジン / Origin: `buildcraftcore:engine#1` / New: `bcn:stirling_engine`
+* 名称: Stirling Engine / 日本語: 石エンジン / Origin: `buildcraftcore:engine#1` / New: `bcn:engine_stone`
 * レシピ: `Cobblestone` x3 + `Glass` x1 + `Stone Gear` x2 + `Piston` x1 -> `Stirling Engine` x1
 * レシピ配置図: `AAA` / `0B0` / `CDC`
 * 概要: 初心者向けエンジン(マシン用) 扱いやすい. レッドストーン入力に加えて、精錬用の燃料を消費するが、 中程度の出力を持ち、単機でマシンを動かせるエンジン. 木炭を燃料に使える関係で、持ち運び、設置、撤去が非常に楽なのが嬉しい. ただ、クァーリー等の高燃費マシンを1機で動かすのは色々とキツい. 撤去時はつるはしが必須.
+* EFP: 加算 (稼働中)
 * 専用GUI: 有 — 燃料投入と燃焼進行の表示
 * 実装方法:
 
@@ -132,10 +134,11 @@
 
 ### [ ] #011 Combustion Engine / 鉄エンジン / BC
 
-* 名称: Combustion Engine / 日本語: 鉄エンジン / Origin: `buildcraftcore:engine#2` / New: `bcn:combustion_engine`
+* 名称: Combustion Engine / 日本語: 鉄エンジン / Origin: `buildcraftcore:engine#2` / New: `bcn:engine_combustion`
 * レシピ: `Iron Ingot` x3 + `Glass` x1 + `Iron Gear` x2 + `Piston` x1 -> `Combustion Engine` x1
 * レシピ配置図: `AAA` / `0B0` / `CDC`
 * 概要: 上級者向けのエンジン. 高性能だが扱いにくい. レッドストーン入力に加えて、"黒オイル"か"金オイル"が必要. 液体しか燃料に使えない関係で、気軽な設置や撤去ができない. また、更に追加で冷却用の"水"も注入し続けてやらないと、 長時間に渡って連続稼動させ続けた場合、必ず爆発するようになっている. 撤去時はつるはしが必須.
+* EFP: 加算 (稼働中)
 * 専用GUI: 有 — 燃料と冷却材の投入、稼働状態の表示
 * 実装方法:
 
@@ -143,7 +146,7 @@
 
 ### [ ] #012 Creative Engine / クリエイティブエンジン / BC
 
-* 名称: Creative Engine / 日本語: クリエイティブエンジン / Origin: `-` / New: `bcn:creative_engine`
+* 名称: Creative Engine / 日本語: クリエイティブエンジン / Origin: `-` / New: `bcn:engine_creative`
 * レシピ: なし
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -187,7 +190,7 @@
 
 ### [ ] #016 Wooden Transport Pipe / 木の輸送パイプ / BC
 
-* 名称: Wooden Transport Pipe / 日本語: 木の輸送パイプ / Origin: `-` / New: `bcn:wooden_transport_pipe`
+* 名称: Wooden Transport Pipe / 日本語: 木の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Wooden Planks` x2 -> `Wooden Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 搬出パイプ. 使用時には木エンジン必須. 入力がある度に、隣接した"内部にアイテム置き場を有するブロック"から アイテムを1個吸い出して、パイプラインに乗せる作用を持つ. レンチで右クリックすると、搬出口の切り替えが可能.
@@ -198,7 +201,7 @@
 
 ### [ ] #017 Cobblestone Transport Pipe / 丸石の輸送パイプ / BC
 
-* 名称: Cobblestone Transport Pipe / 日本語: 丸石の輸送パイプ / Origin: `-` / New: `bcn:cobblestone_transport_pipe`
+* 名称: Cobblestone Transport Pipe / 日本語: 丸石の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Cobblestone` x2 -> `Cobblestone Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ノーマルパイプその1. これといって特別な効果を持たない. 焼石パイプとは互いに連結せず、使い分けると複雑な配管が可能.
@@ -209,7 +212,7 @@
 
 ### [ ] #018 Stone Transport Pipe / 焼石の輸送パイプ / BC
 
-* 名称: Stone Transport Pipe / 日本語: 焼石の輸送パイプ / Origin: `-` / New: `bcn:stone_transport_pipe`
+* 名称: Stone Transport Pipe / 日本語: 焼石の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Stone` x2 -> `Stone Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ノーマルパイプその2. 少しだけ速度保持効果が上. 金パイプで加速されたアイテムの速度を、丸石パイプの2倍の距離保つ. が、それでも金パイプから16ブロック進んだ所で減速が開始、 徐々に速度が落ちていき、60ブロック進んだ所で完全に元の速度に戻る.
@@ -220,7 +223,7 @@
 
 ### [ ] #019 Sandstone Transport Pipe / 砂岩の輸送パイプ / BC
 
-* 名称: Sandstone Transport Pipe / 日本語: 砂岩の輸送パイプ / Origin: `-` / New: `bcn:sandstone_transport_pipe`
+* 名称: Sandstone Transport Pipe / 日本語: 砂岩の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Sandstone` x2 -> `Sandstone Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ノーマルパイプその3. 加速保持性能は丸石パイプと同等. アイテムパイプとだけ連結し、それ以外とは一切連結しないパイプ. 隣のチェストやかまどにパイプを繋げたくない時に使用するが、 アイテムパイプ全種と結合してしまうため、複雑な配管には向かない.
@@ -231,7 +234,7 @@
 
 ### [ ] #020 Iron Transport Pipe / 鉄の輸送パイプ / BC
 
-* 名称: Iron Transport Pipe / 日本語: 鉄の輸送パイプ / Origin: `-` / New: `bcn:iron_transport_pipe`
+* 名称: Iron Transport Pipe / 日本語: 鉄の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Iron Ingot` x2 -> `Iron Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 一方通行パイプ. 搬送ラインの分岐点ないし合流点で、多方向から入ってきたアイテムを 一つの方向にだけ送り出す作用を持つ. 設置時に覆いが無いのが出口側で、覆いの掛かった残り全てが入口側. レンチで右クリックする毎に、覆いの掛かっていない側の向きを変わる. また、レッドストーン入力すると搬出方向が切り替わる. これによって複雑なパイプラインが構築できる.
@@ -242,7 +245,7 @@
 
 ### [ ] #021 Golden Transport Pipe / 金の輸送パイプ / BC
 
-* 名称: Golden Transport Pipe / 日本語: 金の輸送パイプ / Origin: `-` / New: `bcn:golden_transport_pipe`
+* 名称: Golden Transport Pipe / 日本語: 金の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Gold Ingot` x2 -> `Golden Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 加速パイプ. 通過アイテムの搬送速度を加速する. ただしある程度進むと徐々に減速、やがて元に戻ってしまうので、 高速を維持させたい場合は一定間隔で金パイプを設置する必要がある. v3.2.0以降はレッドストーン入力不要、通過アイテムを常に加速させる. また最遅から最速まで加速させるには3個並べたのを通す必要がある.
@@ -253,7 +256,7 @@
 
 ### [ ] #022 Obsidian Transport Pipe / 黒曜石の輸送パイプ / BC
 
-* 名称: Obsidian Transport Pipe / 日本語: 黒曜石の輸送パイプ / Origin: `-` / New: `bcn:obsidian_transport_pipe`
+* 名称: Obsidian Transport Pipe / 日本語: 黒曜石の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Obsidian` x2 -> `Obsidian Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 吸引パイプ. 地面に落ちているアイテムを吸引し、搬送ラインに乗せる作用を持つ. 通常状態でも、設置マスに落ちてきたドロップアイテムは吸引する. 木エンジンの入力を受ける毎、僅かに吸引効果がアップ(範囲+1) 石＆鉄エンジンから入力を受けると、大幅に吸引効果アップ(範囲+4)
@@ -264,7 +267,7 @@
 
 ### [ ] #023 Emerald Transport Pipe / エメラルドの輸送パイプ / BC
 
-* 名称: Emerald Transport Pipe / 日本語: エメラルドの輸送パイプ / Origin: `-` / New: `bcn:emerald_transport_pipe`
+* 名称: Emerald Transport Pipe / 日本語: エメラルドの輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Emerald` x2 -> `Emerald Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 通常の木パイプにダイヤパイプのフィルター機能を足したようなパイプ. 右クリックで専用のGUIを開く事ができ、Filter欄に置いたアイテムのみを、 通常木パイプ同様、対象チェストの左上から順に搬出していく. Filter欄には9種類までアイテムを置く事が可能.
@@ -275,7 +278,7 @@
 
 ### [ ] #024 Diamond Transport Pipe / ダイヤモンドの輸送パイプ / BC
 
-* 名称: Diamond Transport Pipe / 日本語: ダイヤモンドの輸送パイプ / Origin: `-` / New: `bcn:diamond_transport_pipe`
+* 名称: Diamond Transport Pipe / 日本語: ダイヤモンドの輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Diamond` x2 -> `Diamond Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 仕分けパイプ. 他のパイプに接して置くと、接合部位の色が全六色のどれかに変わる. 設置後のパイプを右クリックすると、色分けされた特殊なGUIが開く. あらかじめここで仕分けしたいブロックを指定して置くと、 通過アイテムが対応する色側出口へとそれぞれ自動で仕分けされる. アイテム未指定の色側出口には、指定外の全アイテムが流される.
@@ -286,7 +289,7 @@
 
 ### [ ] #025 Void Transport Pipe / 虚空の輸送パイプ / BC
 
-* 名称: Void Transport Pipe / 日本語: 虚空の輸送パイプ / Origin: `-` / New: `bcn:void_transport_pipe`
+* 名称: Void Transport Pipe / 日本語: 虚空の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Ink Sac` x1 + `Redstone` x1 -> `Void Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ゴミ箱パイプ. このパイプの中央に入ったアイテムは全てデリートされる. 捌き切れない余剰アイテムの処分用に使う.
@@ -297,7 +300,7 @@
 
 ### [ ] #026 Stripes Transport Pipe / ストライプの輸送パイプ / BC
 
-* 名称: Stripes Transport Pipe / 日本語: ストライプの輸送パイプ / Origin: `-` / New: `bcn:stripes_transport_pipe`
+* 名称: Stripes Transport Pipe / 日本語: ストライプの輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Ink Sac` x1 + `Yellow Dye` x1 / `Glass` x1 + `Gold Gear` x2 -> `Stripes Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 設置 or 撤去回収パイプ. ブロックやアイテムが流れてくると、目の前の空間に設置や使用を試みる. 使用後のアイテムや、設置できないブロックはラインアウト. また、エンジン入力があると、自身の正面1マスにあるブロックを破壊し、 ドロップしたアイテムを搬送ラインに乗せる作用も持つ.
@@ -308,7 +311,7 @@
 
 ### [ ] #027 Quartz Transport Pipe / 水晶の輸送パイプ / BC
 
-* 名称: Quartz Transport Pipe / 日本語: 水晶の輸送パイプ / Origin: `-` / New: `bcn:quartz_transport_pipe`
+* 名称: Quartz Transport Pipe / 日本語: 水晶の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Nether Quartz Block` -> `Quartz Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ノーマルパイプその4. 石パイプより速度保持が上. 丸石、石パイプと接続できない.
@@ -319,7 +322,7 @@
 
 ### [ ] #028 Lazuli Transport Pipe / ラピスラズリの輸送パイプ / BC
 
-* 名称: Lazuli Transport Pipe / 日本語: ラピスラズリの輸送パイプ / Origin: `-` / New: `bcn:lazuli_transport_pipe`
+* 名称: Lazuli Transport Pipe / 日本語: ラピスラズリの輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Lapis Lazuli Block` x2 -> `Lazuli Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: このパイプを通過したアイテムに色を付ける. レンチ右クリック（Shift+右クリック）で付けられる色が変わる. 全16色
@@ -330,7 +333,7 @@
 
 ### [ ] #029 Daizuli Transport Pipe / ダイズリの輸送パイプ / BC
 
-* 名称: Daizuli Transport Pipe / 日本語: ダイズリの輸送パイプ / Origin: `-` / New: `bcn:daizuli_transport_pipe`
+* 名称: Daizuli Transport Pipe / 日本語: ダイズリの輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Lapis Lazuli Block` x1 + `Diamond` x1 -> `Daizuli Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 設定した色のアイテムを通す. レンチ右クリックでパイプの向き変更、Shift+右クリックで色変更
@@ -341,7 +344,7 @@
 
 ### [ ] #030 Emzuli Transport Pipe / エメズリの輸送パイプ / BC
 
-* 名称: Emzuli Transport Pipe / 日本語: エメズリの輸送パイプ / Origin: `-` / New: `bcn:emzuli_transport_pipe`
+* 名称: Emzuli Transport Pipe / 日本語: エメズリの輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Lapis Lazuli Block` x1 + `Emerald` x1 -> `Emzuli Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: アイテムに色を付けつつインベントリから搬出する. インベントリへ設置後のパイプを右クリックするとGUIが開き、4種類の設定が可能. 設定後、パイプに設定した色と同じ色をゲート出力しながらエンジン出力を受けると、対応するアイテムに色を付けつつ搬出する. エンジンでの搬出はできない.
@@ -352,7 +355,7 @@
 
 ### [ ] #031 Clay Transport Pipe / 粘土の輸送パイプ / BC
 
-* 名称: Clay Transport Pipe / 日本語: 粘土の輸送パイプ / Origin: `-` / New: `bcn:clay_transport_pipe`
+* 名称: Clay Transport Pipe / 日本語: 粘土の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Clay Block` x2 -> `Clay Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 隣接した空きのあるインベントリを持ったブロックに優先的に挿入するパイプ. インベントリが埋まっている場合は通過する.
@@ -374,7 +377,7 @@
 
 ### [ ] #033 Wooden Fluid Pipe / 木の防水パイプ / BC
 
-* 名称: Wooden Fluid Pipe / 日本語: 木の防水パイプ / Origin: `-` / New: `bcn:wooden_fluid_pipe`
+* 名称: Wooden Fluid Pipe / 日本語: 木の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Wooden Transport Pipe` x1 -> `Wooden Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 基本的な使い方はアイテム用と同じで、木エンジン必須. もっぱら内部に液体貯蔵領域を持つブロックに対して使用する. （例：液体タンク、リファイナリー、鉄エンジン） ただしポンプには液体が自動搬出される関係で必要ない. 輸送速度:10mB/t
@@ -385,7 +388,7 @@
 
 ### [ ] #034 Cobblestone Fluid Pipe / 丸石の防水パイプ / BC
 
-* 名称: Cobblestone Fluid Pipe / 日本語: 丸石の防水パイプ / Origin: `-` / New: `bcn:cobblestone_fluid_pipe`
+* 名称: Cobblestone Fluid Pipe / 日本語: 丸石の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Cobblestone Transport Pipe` x1 -> `Cobblestone Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 液体用のノーマルパイプその1. 輸送速度:10mB/t
@@ -396,7 +399,7 @@
 
 ### [ ] #035 Stone Fluid Pipe / 焼石の防水パイプ / BC
 
-* 名称: Stone Fluid Pipe / 日本語: 焼石の防水パイプ / Origin: `-` / New: `bcn:stone_fluid_pipe`
+* 名称: Stone Fluid Pipe / 日本語: 焼石の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Stone Transport Pipe` x1 -> `Stone Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 液体用のノーマルパイプその2. 丸石パイプの倍輸送が可能. 輸送速度:20mB/t
@@ -407,7 +410,7 @@
 
 ### [ ] #036 Sandstone Fluid Pipe / 砂岩の防水パイプ / BC
 
-* 名称: Sandstone Fluid Pipe / 日本語: 砂岩の防水パイプ / Origin: `-` / New: `bcn:sandstone_fluid_pipe`
+* 名称: Sandstone Fluid Pipe / 日本語: 砂岩の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Sandstone Transport Pipe` x1 -> `Sandstone Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: アイテム用の砂岩パイプと全く同じ特性＆使い方. 輸送速度:20mB/t
@@ -418,7 +421,7 @@
 
 ### [ ] #037 Iron Fluid Pipe / 鉄の防水パイプ / BC
 
-* 名称: Iron Fluid Pipe / 日本語: 鉄の防水パイプ / Origin: `-` / New: `bcn:iron_fluid_pipe`
+* 名称: Iron Fluid Pipe / 日本語: 鉄の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Iron Transport Pipe` x1 -> `Iron Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: アイテム用の鉄パイプと全く同じ特性＆使い方. 輸送性能も丸石パイプと何ら変わらない. 輸送速度:40mB/t
@@ -429,7 +432,7 @@
 
 ### [ ] #038 Golden Fluid Pipe / 金の防水パイプ / BC
 
-* 名称: Golden Fluid Pipe / 日本語: 金の防水パイプ / Origin: `-` / New: `bcn:golden_fluid_pipe`
+* 名称: Golden Fluid Pipe / 日本語: 金の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Golden Transport Pipe` x1 -> `Golden Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 輸送速度が速いパイプ. 使う場合は全区間金パイプにする必要があり、 途中に一箇所でも木パイプや鉄パイプや砂岩パイプを使うと、 そこで液体が渋滞するので、結局液体を加速させた意味がなくなる. 輸送速度:80mB/t
@@ -440,7 +443,7 @@
 
 ### [ ] #039 Emerald Fluid Pipe / エメラルドの防水パイプ / BC
 
-* 名称: Emerald Fluid Pipe / 日本語: エメラルドの防水パイプ / Origin: `-` / New: `bcn:emerald_fluid_pipe`
+* 名称: Emerald Fluid Pipe / 日本語: エメラルドの防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Emerald Transport Pipe` x1 -> `Emerald Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 使い方は木パイプと同じだが、液体の輸送速度が速い. 輸送速度:40mB/t
@@ -451,7 +454,7 @@
 
 ### [ ] #040 Void Fluid Pipe / 虚空の防水パイプ / BC
 
-* 名称: Void Fluid Pipe / 日本語: 虚空の防水パイプ / Origin: `-` / New: `bcn:void_fluid_pipe`
+* 名称: Void Fluid Pipe / 日本語: 虚空の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Void Transport Pipe` x1 -> `Void Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: アイテム用の虚空パイプと全く同じ特性＆使い方. この中に運び込まれた液体は全て除去される. 輸送速度:10mB/t
@@ -462,7 +465,7 @@
 
 ### [ ] #041 Quartz Fluid Pipe / 水晶の防水パイプ / BC
 
-* 名称: Quartz Fluid Pipe / 日本語: 水晶の防水パイプ / Origin: `-` / New: `bcn:quartz_fluid_pipe`
+* 名称: Quartz Fluid Pipe / 日本語: 水晶の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Quartz Transport Pipe` x1 -> `Quartz Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 基本液体パイプの最上位互換. 輸送速度:40mB/t
@@ -473,7 +476,7 @@
 
 ### [ ] #042 Diamond Fluid Pipe / ダイヤモンドの防水パイプ / BC
 
-* 名称: Diamond Fluid Pipe / 日本語: ダイヤモンドの防水パイプ / Origin: `-` / New: `bcn:diamond_fluid_pipe`
+* 名称: Diamond Fluid Pipe / 日本語: ダイヤモンドの防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Diamond Transport Pipe` x1 -> `Diamond Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: アイテム用ダイヤパイプの液体版. 何気に輸送速度が金の液体パイプと同じである. 輸送速度:80mB/t
@@ -484,7 +487,7 @@
 
 ### [ ] #043 Clay Fluid Pipe / 粘土の防水パイプ / BC
 
-* 名称: Clay Fluid Pipe / 日本語: 粘土の防水パイプ / Origin: `-` / New: `bcn:clay_fluid_pipe`
+* 名称: Clay Fluid Pipe / 日本語: 粘土の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Clay Transport Pipe` x1 -> `Clay Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: アイテム用粘土パイプの液体版. 輸送速度:40mB/t
@@ -495,7 +498,7 @@
 
 ### [ ] #044 Wooden Conductive Pipe / 木の伝導パイプ / BC
 
-* 名称: Wooden Conductive Pipe / 日本語: 木の伝導パイプ / Origin: `-` / New: `bcn:wooden_conductive_pipe`
+* 名称: Wooden Conductive Pipe / 日本語: 木の伝導パイプ / Origin: `-` / New: `-` (廃止、MJ ケーブル網に統合)
 * レシピ: `Redstone` x1 + `Wooden Transport Pipe` x1 -> `Wooden Conductive Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 石、鉄エンジンからエネルギーを受け取ると、 エネルギーをムラなく均分化し、安定した配給をする効果を持つパイプ. ただしこれ単体はエンジンからの受取口、入口としてのみ作用し、 エネルギーラインの始端にしか使えず、道中 or 末端部には使用不可. 320RF/tまで対応
@@ -506,7 +509,7 @@
 
 ### [ ] #045 Cobblestone Kinesis Pipe / 丸石の伝導パイプ / BC
 
-* 名称: Cobblestone Kinesis Pipe / 日本語: 丸石の伝導パイプ / Origin: `-` / New: `bcn:cobblestone_kinesis_pipe`
+* 名称: Cobblestone Kinesis Pipe / 日本語: 丸石の伝導パイプ / Origin: `-` / New: `-` (廃止、MJ ケーブル網に統合)
 * レシピ: `Redstone` x1 + `Cobblestone Transport Pipe` x1 -> `Cobblestone Kinesis Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 木パイプからのエネルギーを各マシンに送り届ける役目のパイプ. エネルギーパイプラインの道中 or 末端部分に使用する. 80RF/tまで対応
@@ -517,7 +520,7 @@
 
 ### [ ] #046 Stone Kinesis Pipe / 焼石の伝導パイプ / BC
 
-* 名称: Stone Kinesis Pipe / 日本語: 焼石の伝導パイプ / Origin: `-` / New: `bcn:stone_kinesis_pipe`
+* 名称: Stone Kinesis Pipe / 日本語: 焼石の伝導パイプ / Origin: `-` / New: `-` (廃止、MJ ケーブル網に統合)
 * レシピ: `Redstone` x1 + `Stone Transport Pipe` x1 -> `Stone Kinesis Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 木パイプからのエネルギーを各マシンに送り届ける役目のパイプ. エネルギーパイプラインの道中 or 末端部分に使用する. 160RF/tまで対応
@@ -528,7 +531,7 @@
 
 ### [ ] #047 Quartz Kinesis Pipe / 水晶の伝導パイプ / BC
 
-* 名称: Quartz Kinesis Pipe / 日本語: 水晶の伝導パイプ / Origin: `-` / New: `bcn:quartz_kinesis_pipe`
+* 名称: Quartz Kinesis Pipe / 日本語: 水晶の伝導パイプ / Origin: `-` / New: `-` (廃止、MJ ケーブル網に統合)
 * レシピ: `Redstone` x1 + `Quartz Transport Pipe` x1 -> `Quartz Kinesis Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: エネルギーパイプラインの道中 or 末端部分に使用する. 640RF/tまで対応
@@ -539,7 +542,7 @@
 
 ### [ ] #048 Iron Kinesis Pipe / 鉄の伝導パイプ / BC
 
-* 名称: Iron Kinesis Pipe / 日本語: 鉄の伝導パイプ / Origin: `-` / New: `bcn:iron_kinesis_pipe`
+* 名称: Iron Kinesis Pipe / 日本語: 鉄の伝導パイプ / Origin: `-` / New: `-` (廃止、MJ ケーブル網に統合)
 * レシピ: `Redstone` x1 + `Iron Transport Pipe` -> `Iron Kinesis Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: エネルギーパイプラインの分岐 or末端に使用. 流す最大MJ/tを設定出来る. レンチ右クリックで変更 20RF/t～1280RF/tまで対応.
@@ -550,7 +553,7 @@
 
 ### [ ] #049 Golden Kinesis Pipe / 金の伝導パイプ / BC
 
-* 名称: Golden Kinesis Pipe / 日本語: 金の伝導パイプ / Origin: `-` / New: `bcn:golden_kinesis_pipe`
+* 名称: Golden Kinesis Pipe / 日本語: 金の伝導パイプ / Origin: `-` / New: `-` (廃止、MJ ケーブル網に統合)
 * レシピ: `Redstone` x1 + `Golden Transport Pipe` x1 -> `Golden Kinesis Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 木パイプからのエネルギーを各マシンに送り届ける役目のパイプ. エネルギーパイプラインの道中 or 末端部分に使用する. 2560RF/tまで対応
@@ -561,7 +564,7 @@
 
 ### [ ] #050 Diamond Kinesis Pipe / ダイヤモンドの伝導パイプ / BC
 
-* 名称: Diamond Kinesis Pipe / 日本語: ダイヤモンドの伝導パイプ / Origin: `-` / New: `bcn:diamond_kinesis_pipe`
+* 名称: Diamond Kinesis Pipe / 日本語: ダイヤモンドの伝導パイプ / Origin: `-` / New: `-` (廃止、MJ ケーブル網に統合)
 * レシピ: `Redstone` x1 + `Diamond Transport Pipe` x1 -> `Diamond Kinesis Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 木パイプからのエネルギーを各マシンに送り届ける役目のパイプ. エネルギーパイプラインの道中 or 末端部分に使用する. 10240RF/tまで対応
@@ -653,6 +656,7 @@
 * レシピ: `Iron Gear` x3 + `Redstone` x1 + `Gold Gear` x2 + `Diamond Gear` x2 + `Diamond Pickaxe` x1 -> `Quarry` x1
 * レシピ配置図: `ABA` / `CAC` / `DED`
 * 概要: 稼動にはエンジン動力が必要. 採掘マシンその2. 露天掘り機. ボーリングマシンの強化版で、1列だけでなく広い範囲を採掘できる. ただし作成コストが高い、範囲指定などの要素がある、 低出力エンジンでは動かし辛いなど、初心者にはハードルが高い面もある. またBC7よりデザインが変化. 作業状況に応じたランプが点灯するようになっている.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 採掘範囲と回収物の確認
 * 実装方法:
 
@@ -686,6 +690,7 @@
 * レシピ: `Complex Circuit` x1 + `Nether Bricks` x2 + `Alloy Smelter` x1 + `Machine Tank` x2 + `Advanced Machine Block` x1 -> `Refinery` x1
 * レシピ配置図: `0A0` / `BCB` / `DED`
 * 概要: 稼動にはエンジン動力が必要. "黒オイル"を濾過蒸留して"金オイル"に変換する、オイル精製マシン. v3.2.0から稼動方式が変わってエネルギー減衰が無くなり、 エンジン直付けでも問題なく動かせるようになった.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 精製フィルタとタンク管理
 * 実装方法:
 
@@ -715,7 +720,7 @@
 
 ### [ ] #064 Land Mark / 青マーカー / BC
 
-* 名称: Land Mark / 日本語: 青マーカー / Origin: `-` / New: `bcn:land_mark`
+* 名称: Land Mark / 日本語: 青マーカー / Origin: `-` / New: `bcn:landmark`
 * レシピ: `Lapis Lazuli` x1 + `Redstone Torch` x1 -> `Land Mark` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: "クァーリー"、"フィラー"、"製図机"の3マシンを設置するに当たり、 その前段階として作業範囲を指定するのに使うマーカーロッド. 2本使って直線範囲、3本使って面範囲、4本使って空間範囲を……と、 こればかりは百聞は一見に如かず、図を見た方が早いので、 詳細解説（青マーカーでの範囲指定）の項目を参照の事. 地味に光度8(レッドストーントーチより1高い)の光を発している.
@@ -968,7 +973,7 @@
 
 ### [ ] #087 Redstone Chipset / 赤石チップ / BC
 
-* 名称: Redstone Chipset / 日本語: 赤石チップ / Origin: `buildcraftsilicon:redstone_chipset#0` / New: `bcn:redstone_chipset`
+* 名称: Redstone Chipset / 日本語: 赤石チップ / Origin: `buildcraftsilicon:redstone_chipset#0` / New: `bcn:chipset_redstone`
 * レシピ: `Redstone Chipset` x1 -> `Redstone Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -979,7 +984,7 @@
 
 ### [ ] #088 Iron Chipset / 鉄チップ / BC
 
-* 名称: Iron Chipset / 日本語: 鉄チップ / Origin: `buildcraftsilicon:redstone_chipset#1` / New: `bcn:iron_chipset`
+* 名称: Iron Chipset / 日本語: 鉄チップ / Origin: `buildcraftsilicon:redstone_chipset#1` / New: `bcn:chipset_iron`
 * レシピ: `Iron Chipset` x1 + `Iron Ingot` x1 -> `Iron Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -990,7 +995,7 @@
 
 ### [ ] #089 Golden Chipset / 金チップ / BC
 
-* 名称: Golden Chipset / 日本語: 金チップ / Origin: `buildcraftsilicon:redstone_chipset#2` / New: `bcn:golden_chipset`
+* 名称: Golden Chipset / 日本語: 金チップ / Origin: `buildcraftsilicon:redstone_chipset#2` / New: `bcn:chipset_gold`
 * レシピ: `Golden Chipset` x1 + `Gold Ingot` x1 -> `Golden Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -1001,7 +1006,7 @@
 
 ### [ ] #090 Diamond Chipset / ダイヤチップ / BC
 
-* 名称: Diamond Chipset / 日本語: ダイヤチップ / Origin: `buildcraftsilicon:redstone_chipset#4` / New: `bcn:diamond_chipset`
+* 名称: Diamond Chipset / 日本語: ダイヤチップ / Origin: `buildcraftsilicon:redstone_chipset#4` / New: `bcn:chipset_diamond`
 * レシピ: `Diamond Chipset` x1 + `Diamond` x1 -> `Diamond Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -1012,7 +1017,7 @@
 
 ### [ ] #091 Pulsating Chipset / パルサー / BC
 
-* 名称: Pulsating Chipset / 日本語: パルサー / Origin: `-` / New: `bcn:pulsating_chipset`
+* 名称: Pulsating Chipset / 日本語: パルサー / Origin: `-` / New: `bcn:chipset_pulsating`
 * レシピ: `Pulsating Chipset` x2 + `Ender Pearl` x1 -> `Pulsating Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -1023,7 +1028,7 @@
 
 ### [ ] #092 Quartz Chipset / 水晶チップ / BC
 
-* 名称: Quartz Chipset / 日本語: 水晶チップ / Origin: `buildcraftsilicon:redstone_chipset#3` / New: `bcn:quartz_chipset`
+* 名称: Quartz Chipset / 日本語: 水晶チップ / Origin: `buildcraftsilicon:redstone_chipset#3` / New: `bcn:chipset_quartz`
 * レシピ: `Quartz Chipset` x1 + `Nether Quartz` x1 -> `Quartz Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -1034,7 +1039,7 @@
 
 ### [ ] #093 Redstone Comp Chipset / コンパレータチップ / BC
 
-* 名称: Redstone Comp Chipset / 日本語: コンパレータチップ / Origin: `-` / New: `bcn:redstone_comp_chipset`
+* 名称: Redstone Comp Chipset / 日本語: コンパレータチップ / Origin: `-` / New: `bcn:chipset_comp`
 * レシピ: `Redstone Comp Chipset` x1 + `Diamond` x1 -> `Redstone Comp Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -1045,7 +1050,7 @@
 
 ### [ ] #094 Emerald Chipset / エメラルドチップ / BC
 
-* 名称: Emerald Chipset / 日本語: エメラルドチップ / Origin: `-` / New: `bcn:emerald_chipset`
+* 名称: Emerald Chipset / 日本語: エメラルドチップ / Origin: `-` / New: `bcn:chipset_emerald`
 * レシピ: `Emerald Chipset` x1 + `Emerald` x1 -> `Emerald Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -1067,7 +1072,7 @@
 
 ### [ ] #096 Iron AND Gate / Iron OR Gate / 鉄ゲート（AND/OR） / BC
 
-* 名称: Iron AND Gate / Iron OR Gate / 日本語: 鉄ゲート（AND/OR） / Origin: `-` / New: `bcn:iron_and_gate`
+* 名称: Iron AND Gate / Iron OR Gate / 日本語: 鉄ゲート（AND/OR） / Origin: `-` / New: `bcn:gate_iron_and`
 * レシピ: `Iron Gate` x1 + `Red Pipe Wire` x1 + `Blue Pipe Wire` x1 -> `Iron AND Gate` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -1078,7 +1083,7 @@
 
 ### [ ] #097 Gold AND Gate / Gold OR Gate / 金ゲート（AND/OR） / BC
 
-* 名称: Gold AND Gate / Gold OR Gate / 日本語: 金ゲート（AND/OR） / Origin: `-` / New: `bcn:gold_and_gate`
+* 名称: Gold AND Gate / Gold OR Gate / 日本語: 金ゲート（AND/OR） / Origin: `-` / New: `bcn:gate_gold_and`
 * レシピ: `Golden Gate` x1 + `Red Pipe Wire` x1 + `Blue Pipe Wire` x1 + `Green Pipe Wire` x1 -> `Gold AND Gate` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -1089,7 +1094,7 @@
 
 ### [ ] #098 Diamond AND Gate / Diamond OR Gate / ダイヤゲート（AND/OR） / BC
 
-* 名称: Diamond AND Gate / Diamond OR Gate / 日本語: ダイヤゲート（AND/OR） / Origin: `-` / New: `bcn:diamond_and_gate`
+* 名称: Diamond AND Gate / Diamond OR Gate / 日本語: ダイヤゲート（AND/OR） / Origin: `-` / New: `bcn:gate_diamond_and`
 * レシピ: `Diamond Gate` x1 + `Pipe Wires (all colors)` x1 -> `Diamond AND Gate` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -1100,7 +1105,7 @@
 
 ### [ ] #099 Emerald AND Gate / Emerald OR Gate / エメラルドゲート（AND/OR） / BC
 
-* 名称: Emerald AND Gate / Emerald OR Gate / 日本語: エメラルドゲート（AND/OR） / Origin: `-` / New: `bcn:emerald_and_gate`
+* 名称: Emerald AND Gate / Emerald OR Gate / 日本語: エメラルドゲート（AND/OR） / Origin: `-` / New: `bcn:gate_emerald_and`
 * レシピ: `Emerald Gate` x1 + `Pipe Wires (all colors)` x1 -> `Emerald AND Gate` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -1111,7 +1116,7 @@
 
 ### [ ] #100 Quartz AND Gate / Quartz OR Gate / 水晶ゲート（AND/OR） / BC
 
-* 名称: Quartz AND Gate / Quartz OR Gate / 日本語: 水晶ゲート（AND/OR） / Origin: `-` / New: `bcn:quartz_and_gate`
+* 名称: Quartz AND Gate / Quartz OR Gate / 日本語: 水晶ゲート（AND/OR） / Origin: `-` / New: `bcn:gate_quartz_and`
 * レシピ: `Quartz Gate` x1 + `Red Pipe Wire` x1 + `Blue Pipe Wire` x1 + `Green Pipe Wire` x1 -> `Quartz AND Gate` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -1122,7 +1127,7 @@
 
 ### [ ] #101 Clock Timer / クロックタイマー / BC
 
-* 名称: Clock Timer / 日本語: クロックタイマー / Origin: `-` / New: `bcn:clock_timer`
+* 名称: Clock Timer / 日本語: クロックタイマー / Origin: `-` / New: `bcn:gate_mod_clock_timer`
 * レシピ: `Clock Timer` x1 + `Quartz Chipset` x1 -> `Clock Timer` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ゲートの条件設定の追加項目としてタイマーを使うことのできるゲート.
@@ -1133,7 +1138,7 @@
 
 ### [ ] #102 Redstone Fader / レッドストーンフェーダー / BC
 
-* 名称: Redstone Fader / 日本語: レッドストーンフェーダー / Origin: `-` / New: `bcn:redstone_fader`
+* 名称: Redstone Fader / 日本語: レッドストーンフェーダー / Origin: `-` / New: `bcn:gate_mod_redstone_fader`
 * レシピ: `Redstone Fader` x1 + `Redstone Comparator` x1 -> `Redstone Fader` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ゲートの条件設定の追加項目としてレッドストーンの強度を自由に検知、出力が可能になるゲート.
@@ -1144,7 +1149,7 @@
 
 ### [ ] #103 Autarchic Pulsar / オートチックパルサー / BC
 
-* 名称: Autarchic Pulsar / 日本語: オートチックパルサー / Origin: `-` / New: `bcn:autarchic_pulsar`
+* 名称: Autarchic Pulsar / 日本語: オートチックパルサー / Origin: `-` / New: `bcn:gate_mod_autarchic_pulsar`
 * レシピ: `Autarchic Pulsar` x1 + `Pulsating Chipset` x1 -> `Autarchic Pulsar` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ゲートの条件設定の追加項目として木エンジンと同様のパルスを出力できるゲート.
@@ -1155,7 +1160,7 @@
 
 ### [ ] #104 Light Sensor / ライトセンサー / BC
 
-* 名称: Light Sensor / 日本語: ライトセンサー / Origin: `-` / New: `bcn:light_sensor`
+* 名称: Light Sensor / 日本語: ライトセンサー / Origin: `-` / New: `bcn:gate_mod_light_sensor`
 * レシピ: `Light Sensor` x1 + `Daylight Sensor` x1 -> `Light Sensor` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ゲートの条件設定の追加項目として日照センサーが使用できるゲート.
@@ -1236,10 +1241,11 @@
 
 ### [ ] #111 Generator / 火力発電機 / IC2
 
-* 名称: Generator / 日本語: 火力発電機 / Origin: `ic2:generator` / New: `bcn:generator`
+* 名称: Generator / 日本語: 火力発電機 / Origin: `ic2:generator` / New: `bcn:mj_generator`
 * レシピ: `RE Battery` x1 + `Machine Block` x1 + `Furnace` x1 -> `Generator` x1
 * レシピ配置図: `0A0` / `0B0` / `0C0`
 * 概要: 最もポピュラーな発電機. 他の発電機の作成にも必要. 使用できる燃料が最も多く、発電量は燃料によって異なる. 石かまどで使える燃料は、溶岩バケツを除いてこちらでも燃料として使える.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 燃料投入と発電状態の表示
 * 実装方法:
 
@@ -1247,10 +1253,11 @@
 
 ### [ ] #112 Geothermal Generator / 地熱発電機 / IC2
 
-* 名称: Geothermal Generator / 日本語: 地熱発電機 / Origin: `ic2:geothermal_generator` / New: `bcn:geothermal_generator`
+* 名称: Geothermal Generator / 日本語: 地熱発電機 / Origin: `ic2:geothermal_generator` / New: `bcn:generator_geothermal`
 * レシピ: `Glass` x4 + `Empty Cell` x2 + `Refined Iron Ingot` x2 + `Generator` x1 -> `Geothermal Generator` x1
 * レシピ配置図: `ABA` / `ABA` / `CDC`
 * 概要: 溶岩の熱で発電する発電機. 発電速度が火力よりも早い. 溶岩バケツ又は溶岩セルを燃料として発電ができる. 溶岩セルはスタックが可能で序盤の発電機としてはなかなか優秀. ポンプを隣接させることで溶岩を汲み上げ自動で燃料の補給も可能 (ポンプに空セルを入れておくことでセルを消費せずに発電機へ溶岩を送り込める) また、Buildcraftを導入していれば液体用パイプから溶岩を注入することができる. Jenkinsビルドの1.6.2対応版では、Buildcraftのパイプが繋がらない. 他MODを活用すれば自動バケツリレーができないこともない.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 燃料投入と発電状態の表示
 * 実装方法:
 
@@ -1258,7 +1265,7 @@
 
 ### [ ] #113 Water Mill / 水力発電機 / IC2
 
-* 名称: Water Mill / 日本語: 水力発電機 / Origin: `ic2:water_mill` / New: `bcn:water_mill`
+* 名称: Water Mill / 日本語: 水力発電機 / Origin: `ic2:water_mill` / New: `bcn:generator_water`
 * レシピ: `Stick` x4 + `Wooden Planks` x4 + `Generator` x1 -> `Water Mill` x2
 * レシピ配置図: `ABA` / `BCB` / `ABA`
 * 概要: 水入りバケツを燃料として使用できるほか、水と隣接することでも発電ができる発電機. 製作コストが最も安いが発電量も抑え目となっている. 水流発電の場合、発電機を中心とした3*3*3の空間の水ブロックの数に比例して発電力が増加. 水1ブロックにつき0.01、本体とケーブルを除いて最大25ブロックなので0.25EU/tとなる. また、Buildcraftを導入していても液体用パイプから水を注入することは出来ない.
@@ -1269,7 +1276,7 @@
 
 ### [ ] #114 Wind Mill / 風力発電機 / IC2
 
-* 名称: Wind Mill / 日本語: 風力発電機 / Origin: `ic2:windmill` / New: `bcn:wind_mill`
+* 名称: Wind Mill / 日本語: 風力発電機 / Origin: `ic2:windmill` / New: `bcn:generator_wind`
 * レシピ: `Complex Circuit` x1 + `HV Transformer` x1 + `Wind Turbine` x1 + `Iron Fence` x1 + `Advanced Machine Block` x1 -> `Wind Mill` x1
 * レシピ配置図: `0A0` / `BCD` / `0E0`
 * 概要: リソース不要な発電機の中では高出力を誇り生産コストも非常に安い. 発電するにはある程度のスペースが必要かつ高さに応じて発電量がかなり変わる. 発電力が非常に不安定でまったく発電しないこともある. 設置高度が高すぎると発電量が5EU/tを超えてしまい風力発電機が壊れる可能性がある. (Y=147がギリギリで壊れない高さ. この高さで発電量最大値が4.98EU/t. ただしこれはケーブル設置を考慮していない理論値なので、実運用ではY=149が壊れないギリギリの高さとなる) かといって、5EU/tさえ超えなければ高い方がいいというものでもないようで、 計算上の発電量が3EU/tを超えると逆に実際の発電力が減少しはじめ、4EU/tを超えると0になってしまう模様. （簡略的な実験結果は各機械についてを参照） （4EU/tで発電が停止するとして）雷雨でも確実に発電を行いたい場合、Y=130(ケーブルを考慮するとY=132)が3.96EU/tでギリギリの高さとなる. 余談だが、発電量に関係してくるのは高度と周囲のスペースのみなので、 （スペースさえ確保できれば）屋内風力発電所などというわけのわからないものが作れたりもするというか作れる.
@@ -1291,10 +1298,11 @@
 
 ### [ ] #116 Nuclear Reactor / 原子炉 / IC2
 
-* 名称: Nuclear Reactor / 日本語: 原子炉 / Origin: `ic2:nuclear_reactor` / New: `bcn:nuclear_reactor`
+* 名称: Nuclear Reactor / 日本語: 原子炉 / Origin: `ic2:nuclear_reactor` / New: `bcn:reactor`
 * レシピ: `Advanced Circuit` x1 + `Reactor Chamber` x3 + `Generator` x1 -> `Nuclear Reactor` x1
 * レシピ配置図: `0A0` / `BBB` / `0C0`
 * 概要: ウランを使うことで莫大な発電量を得ることが出来る原子炉. ウランセル1個当たり1,000,000EU(10EU/t)発電する. 熱量を管理することで安全な運用が可能. レッドストーン入力で発電を停止することができる.
+* EFP: メルトダウン時に一括加算
 * 専用GUI: 有 — 燃料セル/冷却部品の配置と稼働管理
 * 実装方法:
 
@@ -1302,7 +1310,7 @@
 
 ### [ ] #117 Uninsulated Cable / 被覆なし銅ケーブル / IC2
 
-* 名称: Uninsulated Cable / 日本語: 被覆なし銅ケーブル / Origin: `-` / New: `bcn:uninsulated_cable`
+* 名称: Uninsulated Cable / 日本語: 被覆なし銅ケーブル / Origin: `-` / New: `bcn:cable_copper`
 * レシピ: `Copper Ingot` x3 / `Gold Ingot` x3 / `Refined Iron` x3 -> `Uninsulated Cable` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ラバーによる被覆がないケーブル. 周囲が絶縁されていないので稼動中に触ると感電する. 被覆付きのケーブルよりEU損失量が多い. ラバーの節約がしたい場合に使うといい.
@@ -1313,7 +1321,7 @@
 
 ### [ ] #118 Copper Cable / 銅のケーブル / IC2
 
-* 名称: Copper Cable / 日本語: 銅のケーブル / Origin: `ic2:copper_cable_item` / New: `bcn:copper_cable`
+* 名称: Copper Cable / 日本語: 銅のケーブル / Origin: `ic2:copper_cable_item` / New: `bcn:cable_copper`
 * レシピ: `Copper Ingot` x3 -> `Copper Cable` x6
 * レシピ配置図: `AAA`
 * 概要: 低圧(32EU/t)まで耐えられる最もポピュラーな電線. レシピ素材、配線の両方で使う. 被覆されているので感電を防げる.
@@ -1324,7 +1332,7 @@
 
 ### [ ] #119 Gold Cable / 金のケーブル / IC2
 
-* 名称: Gold Cable / 日本語: 金のケーブル / Origin: `ic2:gold_cable_item` / New: `bcn:gold_cable`
+* 名称: Gold Cable / 日本語: 金のケーブル / Origin: `ic2:gold_cable_item` / New: `bcn:cable_gold`
 * レシピ: `Gold` x3 -> `Gold Cable` x12
 * レシピ配置図: `AAA`
 * 概要: 中圧(128EU/t)まで耐えられる. 損失量が銅のケーブルより大きい. このままでは感電するので注意.
@@ -1346,7 +1354,7 @@
 
 ### [ ] #121 HV Cable / 高圧用のケーブル / IC2
 
-* 名称: HV Cable / 日本語: 高圧用のケーブル / Origin: `-` / New: `bcn:hv_cable`
+* 名称: HV Cable / 日本語: 高圧用のケーブル / Origin: `-` / New: `bcn:cable_hv`
 * レシピ: `Refined Iron` x1 + `Rubber` x4 / `Refined Iron` x1 + `Rubber` x1 -> `HV Cable` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 精錬鉄製のケーブル. 高電圧(512EU/t)や超高電圧(2048EU/t)を扱う際に使う. このままでは感電するので注意
@@ -1379,7 +1387,7 @@
 
 ### [ ] #124 Glass Fibre / グラスファイバー / IC2
 
-* 名称: Glass Fibre / 日本語: グラスファイバー / Origin: `-` / New: `bcn:glass_fibre`
+* 名称: Glass Fibre / 日本語: グラスファイバー / Origin: `-` / New: `bcn:cable_glass_fiber`
 * レシピ: `Glass` x6 + `Redstone` x2 + `Diamond` x1 -> `Glass Fibre` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 高圧(512EU/t)まで耐えられる. 生産コストが高く、その分損失量は0.025EU/Bと極小. このままでも感電はしない RP2又はTEを導入しているならばレッドストーンの代わりに銀インゴットを使ってもできる. その場合、生産量は6つとなる.
@@ -1390,7 +1398,7 @@
 
 ### [ ] #125 Ultra-low-Current Cable / 超低圧用のケーブル / IC2
 
-* 名称: Ultra-low-Current Cable / 日本語: 超低圧用のケーブル / Origin: `-` / New: `bcn:ultra_low_current_cable`
+* 名称: Ultra-low-Current Cable / 日本語: 超低圧用のケーブル / Origin: `-` / New: `bcn:cable_tin`
 * レシピ: `Tin Ingot` x3 -> `Ultra-low-Current Cable` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: v1.15で新たに追加されたスズ製のケーブル. 耐圧は超低圧(5EU/t)、損失量は0.025EU/Bと極端に低い. ペイントは不可能. 感電はしない. 風力発電などの発電力が弱い発電機はこちらを使わないと、短い距離でEU損失してしまうため、 蓄電器までに発電したEUがなくなってしまうことがある.
@@ -1401,7 +1409,7 @@
 
 ### [ ] #126 Detector Cable / 検出ケーブル / IC2
 
-* 名称: Detector Cable / 日本語: 検出ケーブル / Origin: `ic2:detector_cable_item` / New: `bcn:detector_cable`
+* 名称: Detector Cable / 日本語: 検出ケーブル / Origin: `ic2:detector_cable_item` / New: `bcn:cable_detector`
 * レシピ: `Circuit` x1 + `Redstone` x3 + `Iron Triple Insulated Cable Item` x1 -> `Detector Cable` x1
 * レシピ配置図: `0A0` / `BCB` / `0B0`
 * 概要: 検出ケーブルはEUが流れているときにレッドストーンの動力を出力する. また、蓄電器などのオーバーフローも検出できる？
@@ -1412,7 +1420,7 @@
 
 ### [ ] #127 Splitter Cable / 分割ケーブル / IC2
 
-* 名称: Splitter Cable / 日本語: 分割ケーブル / Origin: `ic2:splitter_cable_item` / New: `bcn:splitter_cable`
+* 名称: Splitter Cable / 日本語: 分割ケーブル / Origin: `ic2:splitter_cable_item` / New: `bcn:cable_splitter`
 * レシピ: `Redstone` x2 + `Iron Triple Insulated Cable Item` x2 + `Lever` x1 -> `Splitter Cable` x1
 * レシピ配置図: `0A0` / `BCB` / `0A0`
 * 概要: 分割ケーブルはレッドストーンの動力が入るとEUの送電をせき止める.
@@ -1423,7 +1431,7 @@
 
 ### [ ] #128 LV Transformer / 低圧変換装置 / IC2
 
-* 名称: LV Transformer / 日本語: 低圧変換装置 / Origin: `ic2:transformer_lv` / New: `bcn:lv_transformer`
+* 名称: LV Transformer / 日本語: 低圧変換装置 / Origin: `ic2:transformer_lv` / New: `bcn:transformer_lv`
 * レシピ: `Wooden Planks` x4 + `Copper Insulated Cable Item` x2 + `Copper Ingot` x3 -> `LV Transformer` x1
 * レシピ配置図: `ABA` / `CCC` / `ABA`
 * 概要: 中圧以下を低圧に、低圧以下を中圧に変換出来る変圧装置.
@@ -1434,7 +1442,7 @@
 
 ### [ ] #129 MV Transformer / 中圧変換装置 / IC2
 
-* 名称: MV Transformer / 日本語: 中圧変換装置 / Origin: `ic2:transformer_mv` / New: `bcn:mv_transformer`
+* 名称: MV Transformer / 日本語: 中圧変換装置 / Origin: `ic2:transformer_mv` / New: `bcn:transformer_mv`
 * レシピ: `Bronze Double Insulated Cable Item` x2 + `Machine Block` x1 -> `MV Transformer` x1
 * レシピ配置図: `0A0` / `0B0` / `0A0`
 * 概要: ver1.97より銅ケーブルから金の2倍絶縁ケーブルに変更 高圧以下を中圧に、中圧以下を高圧に変換出来る変圧装置.
@@ -1445,7 +1453,7 @@
 
 ### [ ] #130 HV Transformer / 高圧変換装置 / IC2
 
-* 名称: HV Transformer / 日本語: 高圧変換装置 / Origin: `ic2:transformer_hv` / New: `bcn:hv_transformer`
+* 名称: HV Transformer / 日本語: 高圧変換装置 / Origin: `ic2:transformer_hv` / New: `bcn:transformer_hv`
 * レシピ: `Iron Triple Insulated Cable Item` x2 + `Circuit` x1 + `MV Transformer` x1 + `Energy Crystal` x1 -> `HV Transformer` x1
 * レシピ配置図: `0A0` / `BCD` / `0A0`
 * 概要: ver1.97より銅ケーブルから高圧用の4倍絶縁ケーブルに変更 超高圧以下を高圧に、高圧以下を超高圧に変換出来る変圧装置. ここでミソなのが超高圧以上を扱える点である. 2048EU/t以上の電圧を原発で発電した場合、ケーブルは蒸発するので使えないがこれを直付けすれば電気を高圧にして取り出すことができる. 追加アドオン等の超高圧以上の発電機にも言えることである.
@@ -1467,7 +1475,7 @@
 
 ### [ ] #132 MFE Unit / MFEユニット / IC2
 
-* 名称: MFE Unit / 日本語: MFEユニット / Origin: `-` / New: `bcn:mfe_unit`
+* 名称: MFE Unit / 日本語: MFEユニット / Origin: `-` / New: `bcn:mfe`
 * レシピ: `Machine` x1 + `Energy Crystal` x4 + `Gold Cable Insulated 2x` x4 -> `MFE Unit` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ver1.97より銅ケーブルから金の2倍絶縁ケーブルに変更 蓄電量と出力が大幅に強化された上級蓄電器. 中圧までの入力に対応している. 出力は中圧なので、うっかり機械装置を直接繋がないよう注意.
@@ -1478,7 +1486,7 @@
 
 ### [ ] #133 MFS Unit / MFSユニット / IC2
 
-* 名称: MFS Unit / 日本語: MFSユニット / Origin: `-` / New: `bcn:mfs_unit`
+* 名称: MFS Unit / 日本語: MFSユニット / Origin: `-` / New: `bcn:mfsu`
 * レシピ: `MFE Unit` x1 + `Lapotron Crystal` x6 + `Advanced Circuit` x1 + `Advanced Machine` x1 -> `MFS Unit` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 現状で最高の性能を誇る最上級蓄電器. 高圧までの入力に対応している. 出力は高圧なので、変圧機を挟む際は向きに気をつけて設置すること. 爆発した場合、周囲の機械などに甚大な被害を与えかねない.
@@ -1614,6 +1622,7 @@
 * レシピ: `Flint` x3 + `Cobblestone` x2 + `Machine Block` x1 + `Circuit` x1 -> `Macerator` x1
 * レシピ配置図: `AAA` / `BCB` / `0D0`
 * 概要: 序盤に作っておきたい機械の一つ. 鉱物1個を粉末2つに変換する. 粉末は精錬することでインゴットになるので、実質的に鉱物の取得量を二倍に出来る装置. また、インゴットを1つの粉末にすることや、丸石を粉砕機にかけることで砂にすることもできる.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 粉砕処理
 * 実装方法:
 
@@ -1643,7 +1652,7 @@
 
 ### [ ] #148 Pump / ポンプ装置 / IC2
 
-* 名称: Pump / 日本語: ポンプ装置 / Origin: `ic2:pump` / New: `bcn:pump`
+* 名称: Pump / 日本語: ポンプ装置 / Origin: `ic2:pump` / New: `bcn:ic2_pump`
 * レシピ: `Empty Cell` x4 + `Circuit` x1 + `Machine Block` x1 + `Mining Pipe Shaft` x2 + `Treetap` x1 -> `Pump` x1
 * レシピ配置図: `ABA` / `ACA` / `DED`
 * 概要: 水や溶岩を汲み取れる装置. セルを入れておくと下にある液体を汲み取る. 隣にチェストがあると、そちらに水の入ったセルを入れる. また、チェスト内に空のバケツがあればそれに汲み取ってくれる. 掘削機と地熱発電機を隣接させると溶岩を汲み上げ自動で燃料の補給も可能 (ポンプに空セルを入れておくことでセルを消費せずに発電機へ溶岩を送り込める) 溶岩源でなく溶岩流でも汲み上げられるので、実質的に永久機関となる. また、チェストと発電機が隣接していた場合は発電機が優先される.
@@ -1676,7 +1685,7 @@
 
 ### [ ] #151 Canning Machine / 缶詰製造機 / IC2
 
-* 名称: Canning Machine / 日本語: 缶詰製造機 / Origin: `ic2:canner` / New: `bcn:canning_machine`
+* 名称: Canning Machine / 日本語: 缶詰製造機 / Origin: `ic2:canner` / New: `bcn:canner`
 * レシピ: `Tin Ingot` x7 + `Circuit` x1 + `Stone Canner` x1 -> `Canning Machine` x1
 * レシピ配置図: `ABA` / `ACA` / `AAA`
 * 概要: 食べ物を缶詰にしたり燃料缶やジェットパックに燃料を注入したり出来る装置. 缶詰を作るにはその食べ物の空腹回復量と同数だけ缶が必要になる. マイナス効果を持つ食べ物を缶詰にした場合、マイナス効果を引き継ぐので注意.
@@ -1918,7 +1927,7 @@
 
 ### [ ] #176 Refined Iron / 精錬鉄 / IC2
 
-* 名称: Refined Iron / 日本語: 精錬鉄 / Origin: `-` / New: `bcn:refined_iron`
+* 名称: Refined Iron / 日本語: 精錬鉄 / Origin: `-` / New: `bcn:steel_ingot`
 * レシピ: なし
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 鉄インゴットを更に精錬するとことで精製出来る上質な鉄. IC2ではこれを主体として機械や道具を作ることになる. 粉砕すると普通の鉄の粉になるので、普通の鉄に戻すことが可能.
@@ -2470,7 +2479,7 @@
 
 ### [ ] #227 Wrench / レンチ / IC2
 
-* 名称: Wrench / 日本語: レンチ / Origin: `ic2:wrench` / New: `bcn:wrench`
+* 名称: Wrench / 日本語: レンチ / Origin: `ic2:wrench` / New: `bcn:wrench` (BC レンチと統合)
 * レシピ: `Bronze Ingot` x6 -> `Wrench` x1
 * レシピ配置図: `A0A` / `AAA` / `0A0`
 * 概要: 設置した機械類を右クリックすることで撤去が可能. 一定確率で撤去した機械が壊れてマシンブロック(上位設備ならアドバンスドマシン、発電機なら火力発電機)になる. 充電器の撤去は、出力面を右クリックか、Shift+右ダブルクリック. うまくいかない場合はAltキーを2回押す. 変圧器なら3ドット面. 充電器、変圧器共に、Shift+右シングルクリックをすると、機械の向きを通常と逆に変更できる.
@@ -3075,7 +3084,7 @@
 
 ### [ ] #282 Refined Iron / 精錬鉄 / IC2
 
-* 名称: Refined Iron / 日本語: 精錬鉄 / Origin: `-` / New: `bcn:refined_iron`
+* 名称: Refined Iron / 日本語: 精錬鉄 / Origin: `-` / New: `bcn:steel_ingot`
 * レシピ: なし
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 鉄インゴットを更に精錬するとことで精製出来る上質な鉄. IC2ではこれを主体として機械や道具を作ることになる. 粉砕すると普通の鉄の粉になるので、普通の鉄に戻すことが可能.
@@ -3625,7 +3634,7 @@
 
 ### [ ] #332 Wrench / レンチ / IC2
 
-* 名称: Wrench / 日本語: レンチ / Origin: `ic2:wrench` / New: `bcn:wrench`
+* 名称: Wrench / 日本語: レンチ / Origin: `ic2:wrench` / New: `bcn:wrench` (BC レンチと統合)
 * レシピ: `Bronze Ingot` x6 -> `Wrench` x1
 * レシピ配置図: `A0A` / `AAA` / `0A0`
 * 概要: 設置した機械類を右クリックすることで撤去が可能. 一定確率で撤去した機械が壊れてマシンブロック(上位設備ならアドバンスドマシン、発電機なら火力発電機)になる. 充電器の撤去は、出力面を右クリックか、Shift+右ダブルクリック. うまくいかない場合はAltキーを2回押す. 変圧器なら3ドット面. 充電器、変圧器共に、Shift+右シングルクリックをすると、機械の向きを通常と逆に変更できる.
@@ -4219,10 +4228,11 @@
 
 ### [ ] #386 Nuclear Reactor / 原子炉 / IC2
 
-* 名称: Nuclear Reactor / 日本語: 原子炉 / Origin: `ic2:nuclear_reactor` / New: `bcn:nuclear_reactor`
+* 名称: Nuclear Reactor / 日本語: 原子炉 / Origin: `ic2:nuclear_reactor` / New: `bcn:reactor`
 * レシピ: `Advanced Circuit` x1 + `Reactor Chamber` x3 + `Generator` x1 -> `Nuclear Reactor` x1
 * レシピ配置図: `0A0` / `BBB` / `0C0`
 * 概要: ウランを使うことで莫大な発電量を得ることが出来る原子炉. ウランセル1個当たり1,000,000EU(10EU/t)発電する. 熱量を管理することで安全な運用が可能. レッドストーン入力で発電を停止することができる.
+* EFP: メルトダウン時に一括加算
 * 専用GUI: 有 — 燃料セル/冷却部品の配置と稼働管理
 * 実装方法:
 
@@ -4461,7 +4471,7 @@
 
 ### [ ] #408 Cropnalyzer / 作物分析機 / IC2
 
-* 名称: Cropnalyzer / 日本語: 作物分析機 / Origin: `-` / New: `bcn:cropnalyzer`
+* 名称: Cropnalyzer / 日本語: 作物分析機 / Origin: `-` / New: `bcn:crop_analyzer`
 * レシピ: `Glass` x1 + `Electronic Circuit` x1 + `Redstone` x4 + `Copper Cable` x2 -> `Cropnalyzer` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -4494,7 +4504,7 @@
 
 ### [ ] #411 Cropnalyzer / 作物分析機 / IC2
 
-* 名称: Cropnalyzer / 日本語: 作物分析機 / Origin: `-` / New: `bcn:cropnalyzer`
+* 名称: Cropnalyzer / 日本語: 作物分析機 / Origin: `-` / New: `bcn:crop_analyzer`
 * レシピ: `Glass` x1 + `Electronic Circuit` x1 + `Redstone` x4 + `Copper Cable` x2 -> `Cropnalyzer` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -4839,7 +4849,7 @@
 
 ### [ ] #442 Stone Anode / 陽極基板 / PR
 
-* 名称: Stone Anode / 日本語: 陽極基板 / Origin: `-` / New: `bcn:stone_anode`
+* 名称: Stone Anode / 日本語: 陽極基板 / Origin: `-` / New: `bcn:anode`
 * レシピ: `Redstone` x4 + `Stone Wafer` x3 -> `Stone Anode` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各種レッドストーン集積回路を作成する為の部品. 中間素材. 集積回路内では単にレシーバー(受信機)としても使用される.
@@ -4850,7 +4860,7 @@
 
 ### [ ] #443 Stone Cathode / 陰極基板 / PR
 
-* 名称: Stone Cathode / 日本語: 陰極基板 / Origin: `-` / New: `bcn:stone_cathode`
+* 名称: Stone Cathode / 日本語: 陰極基板 / Origin: `-` / New: `bcn:cathode`
 * レシピ: `Redstone Torch` + `Stone Wafer` -> `Stone Cathode` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各種レッドストーン集積回路を作成する為の部品. 中間素材. 集積回路内では単にインバーター(反転送信器)としても使用される.
@@ -4905,7 +4915,7 @@
 
 ### [ ] #448 Red Alloy Ingot / 赤合金インゴット / PR
 
-* 名称: Red Alloy Ingot / 日本語: 赤合金インゴット / Origin: `projectred_core:red_ingot` / New: `bcn:red_alloy_ingot`
+* 名称: Red Alloy Ingot / 日本語: 赤合金インゴット / Origin: `projectred_core:red_ingot` / New: `bcn:red_ingot`
 * レシピ: 赤鉄化合物を精錬
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: レッドストーンを添加し合金化した金属. これを材料にして作られる各種ワイヤーは、 レッドストーンパウダーの実に16倍(256マス)という脅威の伝達距離を誇る. 銅インゴットからも作成可能.
@@ -4916,7 +4926,7 @@
 
 ### [ ] #449 Silicon Boule / 高純度シリコン / PR
 
-* 名称: Silicon Boule / 日本語: 高純度シリコン / Origin: `projectred_core:boule` / New: `bcn:silicon_boule`
+* 名称: Silicon Boule / 日本語: 高純度シリコン / Origin: `projectred_core:boule` / New: `bcn:boule`
 * レシピ: 砂石炭化合物を精錬
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ◆合金かまど(Alloy Furnace)で精錬 石炭でも木炭でも作成可能 ICチップの素材としてお馴染みのシリコン. 半導体として高い適性を持つ. ちなみに"Boule"とは、棒状に成長させた巨大な単結晶のこと.
@@ -5059,7 +5069,7 @@
 
 ### [ ] #462 Red Iron Compound / 赤合金化合物 / PR
 
-* 名称: Red Iron Compound / 日本語: 赤合金化合物 / Origin: `projectred_core:red_iron_comp` / New: `bcn:red_iron_compound`
+* 名称: Red Iron Compound / 日本語: 赤合金化合物 / Origin: `projectred_core:red_iron_comp` / New: `bcn:red_iron_comp`
 * レシピ: `Redstone` x8 + `Iron Ingot` x1 -> `Red Iron Compound` x1
 * レシピ配置図: `AAA` / `ABA` / `AAA`
 * 概要: 鉄にレッドストーンを化合したもの. これを精錬することで赤合金インゴットを作成できる.
@@ -5070,7 +5080,7 @@
 
 ### [ ] #463 Sandy Coal Compound / 砂石炭化合物 / PR
 
-* 名称: Sandy Coal Compound / 日本語: 砂石炭化合物 / Origin: `-` / New: `bcn:sandy_coal_compound`
+* 名称: Sandy Coal Compound / 日本語: 砂石炭化合物 / Origin: `-` / New: `bcn:sand_coal_comp`
 * レシピ: `Coal Block` x1 + `Sand` / `Red Sand` x8 -> `Sandy Coal Compound` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 砂に石炭を化合したもの. これを精錬することで高純度シリコンを作成できる.
@@ -5081,7 +5091,7 @@
 
 ### [ ] #464 Red Silicon Compound / レッドシリコン化合物 / PR
 
-* 名称: Red Silicon Compound / 日本語: レッドシリコン化合物 / Origin: `projectred_core:red_silicon_comp` / New: `bcn:red_silicon_compound`
+* 名称: Red Silicon Compound / 日本語: レッドシリコン化合物 / Origin: `projectred_core:red_silicon_comp` / New: `bcn:red_silicon_comp`
 * レシピ: `Redstone` x8 + `Silicon` x1 -> `Red Silicon Compound` x1
 * レシピ配置図: `AAA` / `ABA` / `AAA`
 * 概要: シリコンにレッドストーンを化合したもの. これを精錬することでレッドウェハーを作成できる.
@@ -5092,7 +5102,7 @@
 
 ### [ ] #465 Glowing Silicon Compound / 不純物シリコン化合物 / PR
 
-* 名称: Glowing Silicon Compound / 日本語: 不純物シリコン化合物 / Origin: `projectred_core:glow_silicon_comp` / New: `bcn:glowing_silicon_compound`
+* 名称: Glowing Silicon Compound / 日本語: 不純物シリコン化合物 / Origin: `projectred_core:glow_silicon_comp` / New: `bcn:glow_silicon_comp`
 * レシピ: `Glowstone Dust` x8 + `Silicon` x1 -> `Glowing Silicon Compound` x1
 * レシピ配置図: `AAA` / `ABA` / `AAA`
 * 概要: シリコンにグロウストーンを化合したもの. これを精錬することで不純物入りシリコンウェハーを作成できる.
@@ -5103,7 +5113,7 @@
 
 ### [ ] #466 Electrotine Alloy Ingot / 青合金インゴット / PR
 
-* 名称: Electrotine Alloy Ingot / 日本語: 青合金インゴット / Origin: `projectred_core:electrotine_ingot` / New: `bcn:electrotine_alloy_ingot`
+* 名称: Electrotine Alloy Ingot / 日本語: 青合金インゴット / Origin: `projectred_core:electrotine_ingot` / New: `bcn:electrotine_ingot`
 * レシピ: 青合金化合物を製錬
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ニコライトと鉄の化合物. こちらも様々な用途に使用される.
@@ -5114,7 +5124,7 @@
 
 ### [ ] #467 Electotine Iron Compound / 青合金化合物 / PR
 
-* 名称: Electotine Iron Compound / 日本語: 青合金化合物 / Origin: `-` / New: `bcn:electotine_iron_compound`
+* 名称: Electotine Iron Compound / 日本語: 青合金化合物 / Origin: `-` / New: `bcn:electrotine_iron_comp`
 * レシピ: `Nikolite` x8 + `Iron Ingot` x1 -> `Electotine Iron Compound` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 鉄にニコライトを化合したもの. こちらも様々な用途に使用される.
@@ -5125,7 +5135,7 @@
 
 ### [ ] #468 Electrotine Silicon Compound / ブルーシリコン化合物 / PR
 
-* 名称: Electrotine Silicon Compound / 日本語: ブルーシリコン化合物 / Origin: `projectred_core:electrotine_silicon_comp` / New: `bcn:electrotine_silicon_compound`
+* 名称: Electrotine Silicon Compound / 日本語: ブルーシリコン化合物 / Origin: `projectred_core:electrotine_silicon_comp` / New: `bcn:electrotine_silicon_comp`
 * レシピ: `Electrotine` x8 + `Silicon` x1 -> `Electrotine Silicon Compound` x1
 * レシピ配置図: `AAA` / `ABA` / `AAA`
 * 概要: シリコンにニコライトを化合したもの. これを精錬することでブルーウェハーを作成できる.
@@ -5147,7 +5157,7 @@
 
 ### [ ] #470 Screw Driver / ドライバー / PR
 
-* 名称: Screw Driver / 日本語: ドライバー / Origin: `projectred_core:screwdriver` / New: `bcn:screw_driver`
+* 名称: Screw Driver / 日本語: ドライバー / Origin: `projectred_core:screwdriver` / New: `bcn:screwdriver`
 * レシピ: `Iron Ingot` x3 + `Blue Dye` x2 -> `Screw Driver` x1
 * レシピ配置図: `A00` / `0AB` / `0BA`
 * 概要: おなじみの工具. 既に設置済みな集積回路の向きを変えたり、 各集積回路のInput面を閉じるために使用. （pr6時点ではShift＋右クリック） 地味に石の剣と同程度の攻撃力を持ち、緊急時には武器としても使える.
@@ -5202,7 +5212,7 @@
 
 ### [ ] #475 Iron Saw / 鉄ノコ / PR
 
-* 名称: Iron Saw / 日本語: 鉄ノコ / Origin: `-` / New: `bcn:iron_saw`
+* 名称: Iron Saw / 日本語: 鉄ノコ / Origin: `-` / New: `bcn:handsaw`
 * レシピ: `Stick` x2 + `Stone Rod` x3 + `Iron Ingot` x1 -> `Iron Saw` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ブロックのカットに使用する鉄製の手ノコ. 耐久値1025. クラフトワークの材料に使っても無くならないが、使う毎に耐久値が1減少する. 鉄製ツールで破壊可能なブロックがカットできる.
@@ -5213,7 +5223,7 @@
 
 ### [ ] #476 Diamond Saw / ダイヤノコ / PR
 
-* 名称: Diamond Saw / 日本語: ダイヤノコ / Origin: `-` / New: `bcn:diamond_saw`
+* 名称: Diamond Saw / 日本語: ダイヤノコ / Origin: `-` / New: `bcn:diamond_handsaw`
 * レシピ: `Stick` x2 + `Stone Rod` x3 + `Diamond` x1 -> `Diamond Saw` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ブロックのカットに使用するダイヤ製の手ノコ. 耐久値2049. クラフトワークの材料に使っても無くならないが、使う毎に耐久値が1減少する. 黒曜石も含め、ほとんどのブロックをカットできる.
@@ -5345,7 +5355,7 @@
 
 ### [ ] #488 OR Gate / ORゲート / PR
 
-* 名称: OR Gate / 日本語: ORゲート / Origin: `projectred_integration:or_gate` / New: `bcn:or_gate`
+* 名称: OR Gate / 日本語: ORゲート / Origin: `projectred_integration:or_gate` / New: `bcn:gate_or`
 * レシピ: `Plate` x4 + `Cathode` x2 + `Conductive Plate` x3 -> `OR Gate` x1
 * レシピ配置図: `ABA` / `CBC` / `ACA`
 * 概要: 1ブロックでOR回路として機能する集積回路. 3つのinput面と1つのoutput面から構成される. input面のどれか1つに入力があるなら、output面から出力し続ける. 事前にドライバを持ちながらshift+右クリックする事で、特定サイドのinput面を閉じることができる.
@@ -5356,7 +5366,7 @@
 
 ### [ ] #489 NOR Gate / NORゲート / PR
 
-* 名称: NOR Gate / 日本語: NORゲート / Origin: `projectred_integration:nor_gate` / New: `bcn:nor_gate`
+* 名称: NOR Gate / 日本語: NORゲート / Origin: `projectred_integration:nor_gate` / New: `bcn:gate_nor`
 * レシピ: `Plate` x4 + `Anode` x1 + `Conductive Plate` x3 + `Cathode` x1 -> `NOR Gate` x1
 * レシピ配置図: `ABA` / `CDC` / `ACA`
 * 概要: 1ブロックでNOR回路として機能する集積回路. 3つのinput面と1つのoutput面から構成される. input面全てに入力が無い間のみ、output面からの出力がONになる. （それ以外の場合は常にOFF） 事前にドライバを持ちながらshift+右クリックする事で、特定サイドのinput面を閉じることができる.
@@ -5367,7 +5377,7 @@
 
 ### [ ] #490 NOT Gate / NOTゲート / PR
 
-* 名称: NOT Gate / 日本語: NOTゲート / Origin: `projectred_integration:not_gate` / New: `bcn:not_gate`
+* 名称: NOT Gate / 日本語: NOTゲート / Origin: `projectred_integration:not_gate` / New: `bcn:gate_not`
 * レシピ: `Plate` x4 + `Cathode` x3 + `Anode` x1 + `Conductive Plate` x1 -> `NOT Gate` x1
 * レシピ配置図: `ABA` / `BCB` / `ADA`
 * 概要: 1ブロックでNOT回路として機能する集積回路. 1つのinput面と3つのoutput面から構成される. 上記とは逆に、input面に入力を受けていない間、output面全てから出力し続ける.
@@ -5378,7 +5388,7 @@
 
 ### [ ] #491 AND Gate / ANDゲート / PR
 
-* 名称: AND Gate / 日本語: ANDゲート / Origin: `projectred_integration:and_gate` / New: `bcn:and_gate`
+* 名称: AND Gate / 日本語: ANDゲート / Origin: `projectred_integration:and_gate` / New: `bcn:gate_and`
 * レシピ: `Anode` x2 + `Cathode` x4 + `Plate` x2 + `Conductive Plate` x1 -> `AND Gate` x1
 * レシピ配置図: `ABA` / `BBB` / `CDC`
 * 概要: 1ブロックでAND回路として機能する集積回路. 3つのinput面と1つのoutput面から構成される. input面全部にレッドストーン入力がある間、output面から出力し続ける. 事前にドライバを持ちながらshift+右クリックする事で、特定サイドのinput面を閉じることができる.
@@ -5389,7 +5399,7 @@
 
 ### [ ] #492 NAND Gate / NANDゲート / PR
 
-* 名称: NAND Gate / 日本語: NANDゲート / Origin: `projectred_integration:nand_gate` / New: `bcn:nand_gate`
+* 名称: NAND Gate / 日本語: NANDゲート / Origin: `projectred_integration:nand_gate` / New: `bcn:gate_nand`
 * レシピ: `Anode` x3 + `Cathode` x3 + `Plate` x2 + `Conductive Plate` x1 -> `NAND Gate` x1
 * レシピ配置図: `AAA` / `BBB` / `CDC`
 * 概要: 1ブロックでNAND回路として機能する集積回路. 3つのinput面と1つのoutput面から構成される. input面全てに入力がある間のみ、output面からの出力がOFFになる. （それ以外の場合は常にON） 事前にドライバを持ちながらshift+右クリックする事で、特定サイドのinput面を閉じることができる.
@@ -5400,7 +5410,7 @@
 
 ### [ ] #493 XOR Gate / XORゲート / PR
 
-* 名称: XOR Gate / 日本語: XORゲート / Origin: `projectred_integration:xor_gate` / New: `bcn:xor_gate`
+* 名称: XOR Gate / 日本語: XORゲート / Origin: `projectred_integration:xor_gate` / New: `bcn:gate_xor`
 * レシピ: `Anode` x3 + `Conductive Plate` x3 + `Cathode` x3 -> `XOR Gate` x1
 * レシピ配置図: `ABA` / `CAC` / `BCB`
 * 概要: 1ブロックでXOR回路として機能する集積回路. 2つのinput面と1つのoutput面から構成される. 2つのinput面の状態が異なる場合のみ、output面からレッドストーン出力する. （ON+OFF、またはOFF+ON）
@@ -5411,7 +5421,7 @@
 
 ### [ ] #494 XNOR Gate / XNORゲート / PR
 
-* 名称: XNOR Gate / 日本語: XNORゲート / Origin: `projectred_integration:xnor_gate` / New: `bcn:xnor_gate`
+* 名称: XNOR Gate / 日本語: XNORゲート / Origin: `projectred_integration:xnor_gate` / New: `bcn:gate_xnor`
 * レシピ: `Anode` x3 + `Cathode` x4 + `Conductive Plate` x2 -> `XNOR Gate` x1
 * レシピ配置図: `ABA` / `BAB` / `CBC`
 * 概要: 1ブロックでXNOR回路として機能する集積回路. 2つのinput面と1つのoutput面から構成される. 2つのinput面の状態が同じ場合のみ、output面からレッドストーン出力する. （両方ON、または両方OFF）
@@ -5422,7 +5432,7 @@
 
 ### [ ] #495 Buffer Gate / Bufferゲート / PR
 
-* 名称: Buffer Gate / 日本語: Bufferゲート / Origin: `projectred_integration:buffer_gate` / New: `bcn:buffer_gate`
+* 名称: Buffer Gate / 日本語: Bufferゲート / Origin: `projectred_integration:buffer_gate` / New: `bcn:gate_buffer`
 * レシピ: `Anode` x2 + `Cathode` x2 + `Conductive Plate` x3 + `Plate` x2 -> `Buffer Gate` x1
 * レシピ配置図: `ABA` / `CBC` / `DCD`
 * 概要: 1ブロックでBuffer回路として機能する集積回路. 1つのinput面と3つのoutput面から構成される. input面に入力を受けている間、output面全てからレッドストーン出力する.
@@ -5477,7 +5487,7 @@
 
 ### [ ] #500 RS Latch / RS NOR Latch回路 / PR
 
-* 名称: RS Latch / 日本語: RS NOR Latch回路 / Origin: `projectred_integration:sr_latch_gate` / New: `bcn:rs_latch`
+* 名称: RS Latch / 日本語: RS NOR Latch回路 / Origin: `projectred_integration:sr_latch_gate` / New: `bcn:gate_rs_latch`
 * レシピ: `Anode` x2 + `Cathode` x2 + `Conductive Plate` x4 + `Plate` x1 -> `RS Latch` x1
 * レシピ配置図: `ABC` / `CDC` / `CBA`
 * 概要: 1ブロックでラッチ回路(RS NOR)として機能する集積回路. input面x2(向かって左右)とoutput面x2(向かって前後)で構成される. それぞれのinputは時計回り90度側のoutputに対応. 双方のinput面ともに一瞬でもON入力を受け取ると、以後それを保持し続ける. (動力供給を停止したりスイッチを戻しても、出力しっ放し) ドライバのshift+右クリックで左右反転、さらに右クリックでinput側からの出力を遮断できる. ただし両方のinput面に同時にON入力が供給された瞬間が一瞬でもあると、 状態保持は一度リセットされ、改めて入力の有無が判定される.
@@ -5488,7 +5498,7 @@
 
 ### [ ] #501 Toggle Latch / Toggle Latch回路 / PR
 
-* 名称: Toggle Latch / 日本語: Toggle Latch回路 / Origin: `projectred_integration:toggle_latch_gate` / New: `bcn:toggle_latch`
+* 名称: Toggle Latch / 日本語: Toggle Latch回路 / Origin: `projectred_integration:toggle_latch_gate` / New: `bcn:gate_t_latch`
 * レシピ: `Cathode` x2 + `Plate` x4 + `Conductive Plate` x2 + `Lever` x1 -> `Toggle Latch` x1
 * レシピ配置図: `ABB` / `CDC` / `ABB`
 * 概要: 1ブロックでラッチ回路(Toggle)として機能する集積回路. input面x2(向かって左右)とoutput面x2(向かって前後)で構成される. output面のどちらか片方から常にレッドストーン動力を出力している状態. input面からON入力を受け取った際に、これがもう片方に切り替わる. (プレイヤーが直接右クリックする事でも切り替え可能) output面x2からの出力を両方同時にOFF、または両方同時にONにはできない.
@@ -5697,7 +5707,7 @@
 
 ### [ ] #520 Diamond Drawplate / 絞り板 / PR
 
-* 名称: Diamond Drawplate / 日本語: 絞り板 / Origin: `-` / New: `bcn:diamond_drawplate`
+* 名称: Diamond Drawplate / 日本語: 絞り板 / Origin: `-` / New: `bcn:draw_plate`
 * レシピ: `1` / `Diamond Block` x4 + `1` / `*` x1 / `Iron Block` x4 -> `Diamond Drawplate` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 中間素材. 銅を引き絞って導線に加工するもの. 【Digital】の手ノコと同じように、1回クラフティングに使用するごとに耐久値が1減る. 耐久値は1281. 1つ作るのにもダイヤが9個要るので地味にコストが高い. Pre5からは分割ダイヤブロックを元のダイヤに変換できるようになった.
@@ -5763,7 +5773,7 @@
 
 ### [ ] #526 Wooden Sail / 帆 / PR
 
-* 名称: Wooden Sail / 日本語: 帆 / Origin: `-` / New: `bcn:wooden_sail`
+* 名称: Wooden Sail / 日本語: 帆 / Origin: `-` / New: `bcn:sail`
 * レシピ: `Woven Cloth` x6 + `Stick` x2 + `Wood Block` -> `Wooden Sail` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 風力発電の羽根の中間素材.
@@ -6005,7 +6015,7 @@
 
 ### [ ] #548 Blulectric Alloy Furnace / 青電力合金かまど / PR
 
-* 名称: Blulectric Alloy Furnace / 日本語: 青電力合金かまど / Origin: `-` / New: `bcn:blulectric_alloy_furnace`
+* 名称: Blulectric Alloy Furnace / 日本語: 青電力合金かまど / Origin: `-` / New: `bcn:alloy_smelter`
 * レシピ: `Bricks` x5 + `Iron Ingot` x2 + `Electrotine Alloy Ingot` -> `Blulectric Alloy Furnace` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ◆青電力消費 青電力で動く合金かまど. かまどが合金かまどになっただけで、仕様は青電力かまどと同じ.
@@ -6038,7 +6048,7 @@
 
 ### [ ] #551 BatteryBox / 蓄電器、バッテリーボックス / PR
 
-* 名称: BatteryBox / 日本語: 蓄電器、バッテリーボックス / Origin: `projectred_expansion:battery_box` / New: `bcn:batterybox`
+* 名称: BatteryBox / 日本語: 蓄電器、バッテリーボックス / Origin: `projectred_expansion:battery_box` / New: `bcn:bt_battery_box`
 * レシピ: `Battery` x4 + `Wooden Planks` x1 + `Iron Ingot` x3 + `Electrotine Alloy Ingot` x1 -> `BatteryBox` x1
 * レシピ配置図: `ABA` / `ACA` / `CDC`
 * 概要: ◆青電力貯蓄 発電した青電力を貯めておく蓄電器. BTバッテリーと相互に充電できる. 破壊しアイテム化しても中の蓄電量は保持される. ただし電圧は保持されないので多少のロスが生じる.
@@ -6049,7 +6059,7 @@
 
 ### [ ] #552 Voltmeter / 検流計、ボルトメーター / PR
 
-* 名称: Voltmeter / 日本語: 検流計、ボルトメーター / Origin: `-` / New: `bcn:voltmeter`
+* 名称: Voltmeter / 日本語: 検流計、ボルトメーター / Origin: `-` / New: `bcn:multimeter`
 * レシピ: `Nikolite` + `Wooden Planks` x5 + `Copper Ingot` x3 -> `Voltmeter` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: GUIを持たない青電力の導体ブロックに対して右クリックで使うと電圧、電流値を調べられる.
@@ -6097,6 +6107,7 @@
 * レシピ: `Iron Ingot` x6 + `Brass Ingot` + `Blulectric Motor` + `Electrotine Alloy Ingot` -> `Kinetic Generator` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ◆青電力生産 風力発電機. これだけには役に立たず風力タービンか風車をセットする必要がある. セットする羽根の種類によって設置すべき向きが変わるので注意が必要. 発電効率はそこそこ高めで、雨の日は発電量が増える.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 無
 * 実装方法:
 
@@ -6236,7 +6247,7 @@
 
 ### [ ] #569 Nikolite / ニコライトパウダー / PR
 
-* 名称: Nikolite / 日本語: ニコライトパウダー / Origin: `-` / New: `bcn:nikolite`
+* 名称: Nikolite / 日本語: ニコライトパウダー / Origin: `-` / New: `bcn:electrotine_dust`
 * レシピ: なし
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ニコライトの鉱石ブロックを破壊した際、3～5個ドロップする. ダイヤやレッドストーン同様、鉱石ブロックを直接回収する事はできない. レッドストーンと似た見た目だが、地面に撒く事はできず、青電力関連のアイテムの材料として必要になる素材.
@@ -6313,7 +6324,7 @@
 
 ### [ ] #576 Blue Alloy Ingot / 青合金インゴット / PR
 
-* 名称: Blue Alloy Ingot / 日本語: 青合金インゴット / Origin: `-` / New: `bcn:blue_alloy_ingot`
+* 名称: Blue Alloy Ingot / 日本語: 青合金インゴット / Origin: `-` / New: `bcn:electrotine_ingot`
 * レシピ: `Silver Ingot` + `Nikolite` x4 -> `Blue Alloy Ingot` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ◆合金かまど(Alloy Furnace)で精錬 青電力伝達のための専用導体. レシピに使用するのは銀インゴット
@@ -6324,7 +6335,7 @@
 
 ### [ ] #577 Silicon Boule / 高純度シリコン / PR
 
-* 名称: Silicon Boule / 日本語: 高純度シリコン / Origin: `projectred_core:boule` / New: `bcn:silicon_boule`
+* 名称: Silicon Boule / 日本語: 高純度シリコン / Origin: `projectred_core:boule` / New: `bcn:boule`
 * レシピ: `Sand` x8 + `Coal` x8 / `Charcoal` x8 -> `Silicon Boule` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ◆合金かまど(Alloy Furnace)で精錬 石炭でも木炭でも作成可能 ICチップの素材としてお馴染みのシリコン. 半導体として高い適性を持つ. ちなみに"Boule"とは、棒状に成長させた巨大な単結晶のこと.
@@ -6636,7 +6647,7 @@
 
 ### [ ] #605 Basic Logistics Pipe / 基本パイプ / LP
 
-* 名称: Basic Logistics Pipe / 日本語: 基本パイプ / Origin: `logisticspipes:pipe_basic` / New: `bcn:basic_logistics_pipe`
+* 名称: Basic Logistics Pipe / 日本語: 基本パイプ / Origin: `logisticspipes:pipe_basic` / New: `bcn:pipe_basic_logistics`
 * レシピ: `Chip Fpga` x1 + `Pipe Transport Basic` x1 -> `Basic Logistics Pipe` x1
 * レシピ配置図: `A` / `B`
 * 概要: 最も基本的なロジパイプ. 他のロジパイプの素材にもなる. GUIでアイテム指定しておく事でそのアイテムの回収ポイントになり、 隣接して回収物搬入用のインベントリ内包ブロックを設置しておくと、 抽出モジュールの発送物や、加工パイプの余剰物など、 発送側に宛先指定されなかったアイテムの受け皿として機能する.
@@ -6647,7 +6658,7 @@
 
 ### [ ] #606 Blank module / ブランクモジュール / LP
 
-* 名称: Blank module / 日本語: ブランクモジュール / Origin: `logisticspipes:module_blank` / New: `bcn:blank_module`
+* 名称: Blank module / 日本語: ブランクモジュール / Origin: `logisticspipes:module_blank` / New: `bcn:module_blank`
 * レシピ: `Redstone` x1 + `Paper` x1 + `Nugget Gold` x1 -> `Blank module` x1
 * レシピ配置図: `A` / `B` / `C`
 * 概要: 各種モジュールの作成における中間素材となる部品. これ自体には何の効果も無い.
@@ -6669,7 +6680,7 @@
 
 ### [ ] #608 Provider Logistics Pipe / 供給パイプ / LP
 
-* 名称: Provider Logistics Pipe / 日本語: 供給パイプ / Origin: `-` / New: `bcn:provider_logistics_pipe`
+* 名称: Provider Logistics Pipe / 日本語: 供給パイプ / Origin: `-` / New: `bcn:pipe_provider`
 * レシピ: `Basic Logistics Pipe` x1 + `Glowstone Dust` x1 / `Basic Logistics Pipe` x1 + `Gold Gear` x1 + `Redstone` x1 / `Basic Logistics Pipe` x1 + `Golden Chipset` x1 + `Redstone Torch` x1 -> `Provider Logistics Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: このパイプに隣接するインベントリ内包ブロックが、加工、加工補佐、 要求、補給パイプからアイテム取寄先として認識される. 逆に言えば、チェストetc.のインベントリ内包ブロックは、 このパイプに隣接していないと内容物がネットワークに登録されない. 内部にアイテム置き場を有する全ブロックが認識対象になる. Dev571にてコストが増加、大量生産には手間がかかるように.
@@ -6691,7 +6702,7 @@
 
 ### [ ] #610 Request Logistics Pipe / 要求パイプ / LP
 
-* 名称: Request Logistics Pipe / 日本語: 要求パイプ / Origin: `-` / New: `bcn:request_logistics_pipe`
+* 名称: Request Logistics Pipe / 日本語: 要求パイプ / Origin: `-` / New: `bcn:pipe_request`
 * レシピ: `Basic Logistics Pipe` x1 + `Golden Chipset` x2 / `Basic Logistics Pipe` x1 + `Golden Chipset` x1 + `Iron Gear` x1 -> `Request Logistics Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ネットワーク全体から、アイテムを任意で取り寄せるのに使う. （ただし事前に供給、加工パイプetc.を使っての取寄先の登録が必要） 任意のアイテムを任意の個数、プレイヤーの思い通りに引き出せる一方、 要求の毎にいちいちレンチで右クリックしてGUIを開き、 要求アイテムの種類＆個数を指定しなければならない煩雑さがある.
@@ -6724,7 +6735,7 @@
 
 ### [ ] #613 Remote Orderer Logistics Pipe / 遠隔要求パイプ / LP
 
-* 名称: Remote Orderer Logistics Pipe / 日本語: 遠隔要求パイプ / Origin: `-` / New: `bcn:remote_orderer_logistics_pipe`
+* 名称: Remote Orderer Logistics Pipe / 日本語: 遠隔要求パイプ / Origin: `-` / New: `bcn:remote_orderer`
 * レシピ: `Basic Logistics Pipe` x1 + `Ender Pearl` x1 / `Basic Logistics Pipe` x1 + `Ender Pearl` x1 + `Redstone` x1 -> `Remote Orderer Logistics Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: リモートオーダーで右クリックすると、その遠隔要求パイプを記憶する. 記憶済みリモートオーダーで何も無い空間を右クリックすると、 どこからでもその遠隔要求パイプに対して取り寄せ実行命令を出せる. 普通にプレイする範囲ではこれを作る必要も使う出番もない. が、遠隔共有チェスト系のMODと組み合わせると反則的な便利さとなる.
@@ -6735,7 +6746,7 @@
 
 ### [ ] #614 Supplier Logistics Pipe / 補給パイプ / LP
 
-* 名称: Supplier Logistics Pipe / 日本語: 補給パイプ / Origin: `-` / New: `bcn:supplier_logistics_pipe`
+* 名称: Supplier Logistics Pipe / 日本語: 補給パイプ / Origin: `-` / New: `bcn:pipe_supplier`
 * レシピ: `Basic Logistics Pipe` x1 + `Lapis Lazuli` x2 -> `Supplier Logistics Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: GUI内でアイテムとその個数を設定すると、 隣接するインベントリ内包ブロックに対し、指定アイテムが指定個数分、 常にストックされるようなアイテムの自動補給が行われる. が、2つ以上のインベントリに同時に隣接していると正常動作しないので、 必ず"1インベントリに1補給パイプ"の比率で配管する必要がある. 上記の補給パイプの液体版. BCの鉄エンジン、IC2の地熱発電機、FFMのバイオマス発酵槽など、 容器を使った液体投入スロットを持つ装置の隣に設置、 バケツ、ガラス瓶、セル、カン、カプセルを使っての液体自動補給を行う. 補給は、液体が常にバケツ(指定個数)杯以上になるように行われる. BCのビルダー専用の補給パイプ. ロジパイプの中では珍しく、レンチで右クリックした時に開くGUIを持たない. ブループリントを読み込ませたビルダーに隣接させると、 ビルダーが要求するアイテムをネットワーク内から自動で取り寄せる. （要するに加工は行わない） Dev632の時点ではビルダー凍結に伴い?消滅しており、その後ビルダー復帰後も復活していない.
@@ -6746,7 +6757,7 @@
 
 ### [ ] #615 Crafting Logistics Pipe / 加工パイプ / LP
 
-* 名称: Crafting Logistics Pipe / 日本語: 加工パイプ / Origin: `-` / New: `bcn:crafting_logistics_pipe`
+* 名称: Crafting Logistics Pipe / 日本語: 加工パイプ / Origin: `-` / New: `bcn:pipe_crafting`
 * レシピ: `Basic Logistics Pipe` x1 + `Glowstone Dust` x2 / `Basic Logistics Pipe` x1 + `Redstone` x1 + `Stone Gear` -> `Crafting Logistics Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: バニラのかまど、BCの全自動作業台、IC2の粉砕機などに隣接設置. 原材料のみから加工を経つつ、加工後のアイテムを直接取り寄せられる. かまどのように燃料を同時搬入する必要のある装置や、水バケツetc.のスタック不可アイテムを原材料に使った加工を行うには、後述の"加工補佐パイプ"との併用が必須になる. BCの全自動作業台の仕様変更とロジスティクス作業台の登場により、 スタック付加アイテムを原材料に使う場合でも大量発注しない限り 加工補佐パイプは必要なくなった. それでもかまどでの作業などでは加工補佐パイプとの併用を行った方が良いことが多々ある.
@@ -6867,7 +6878,7 @@
 
 ### [ ] #626 Logistics Fluid Supplier / 液体補給パイプ / LP
 
-* 名称: Logistics Fluid Supplier / 日本語: 液体補給パイプ / Origin: `-` / New: `bcn:logistics_fluid_supplier`
+* 名称: Logistics Fluid Supplier / 日本語: 液体補給パイプ / Origin: `-` / New: `bcn:pipe_liquid_supplier`
 * レシピ: `Logistics Liquid Basic Pipe` x1 + `Gold Ingot` x2 + `Lapis Lazuli` x2 -> `Logistics Fluid Supplier` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 補給パイプの液体版. 用途も、隣接する機械、タンクへ指定液体を指定量常に供給と通常の補給パイプ同様である. 複数の機械、タンクに隣接していると正常動作しないのも通常の補給パイプ同様.
@@ -6878,7 +6889,7 @@
 
 ### [ ] #627 Logistics Chassis Pipe Mk1 / 物流制御パイプ Mk1 / LP
 
-* 名称: Logistics Chassis Pipe Mk1 / 日本語: 物流制御パイプ Mk1 / Origin: `-` / New: `bcn:logistics_chassis_pipe_mk1`
+* 名称: Logistics Chassis Pipe Mk1 / 日本語: 物流制御パイプ Mk1 / Origin: `-` / New: `bcn:pipe_chassis_mk1`
 * レシピ: `Basic Logistics Pipe` x1 + `Redstone` x8 / `Redstone Chipset` x3 / `Basic Logistics Pipe` x1 + `Iron Ingot` x2 + `Redstone` x3 / `Redstone Chipset` x1 -> `Logistics Chassis Pipe Mk1` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 設置後に下に挙げた様々なモジュール(＝ソフトウェア)をセットする事で、 様々な機能を組み合わせつつ複合的に持たせる事ができるが、 これ自体は単なるモジュールの容れ物(＝ハードウェア)に過ぎない. Mk1からMk5まで存在し、 Mk1～4はそれぞれ1～4個のモジュールを同時にセットできる. Mk5のみ8つ同時セットが可能だが、コスト的に使う機会はほぼ無い. Dev571のレシピ変更にて、全体的にコストが低減され作りやすくなった（特にMk5）
@@ -6889,7 +6900,7 @@
 
 ### [ ] #628 Logistics Chassis Pipe Mk2 / 物流制御パイプ Mk2 / LP
 
-* 名称: Logistics Chassis Pipe Mk2 / 日本語: 物流制御パイプ Mk2 / Origin: `-` / New: `bcn:logistics_chassis_pipe_mk2`
+* 名称: Logistics Chassis Pipe Mk2 / 日本語: 物流制御パイプ Mk2 / Origin: `-` / New: `bcn:pipe_chassis_mk2`
 * レシピ: `Basic Logistics Pipe` x1 + `Iron Ingot` x8 / `Iron Chipset` x3 / `Basic Logistics Pipe` x1 + `Iron Ingot` x2 + `Iron Ingot` x3 / `Iron Chipset` x1 -> `Logistics Chassis Pipe Mk2` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 設置後に下に挙げた様々なモジュール(＝ソフトウェア)をセットする事で、 様々な機能を組み合わせつつ複合的に持たせる事ができるが、 これ自体は単なるモジュールの容れ物(＝ハードウェア)に過ぎない. Mk1からMk5まで存在し、 Mk1～4はそれぞれ1～4個のモジュールを同時にセットできる. Mk5のみ8つ同時セットが可能だが、コスト的に使う機会はほぼ無い. Dev571のレシピ変更にて、全体的にコストが低減され作りやすくなった（特にMk5）
@@ -6900,7 +6911,7 @@
 
 ### [ ] #629 Logistics Chassis Pipe Mk3 / 物流制御パイプ Mk3 / LP
 
-* 名称: Logistics Chassis Pipe Mk3 / 日本語: 物流制御パイプ Mk3 / Origin: `-` / New: `bcn:logistics_chassis_pipe_mk3`
+* 名称: Logistics Chassis Pipe Mk3 / 日本語: 物流制御パイプ Mk3 / Origin: `-` / New: `bcn:pipe_chassis_mk3`
 * レシピ: `Basic Logistics Pipe` x1 + `Gold Ingot` x8 / `Golden Chipset` x3 / `Basic Logistics Pipe` x1 + `Iron Ingot` x2 + `Iron Ingot` x6 / `Iron Chipset` x2 -> `Logistics Chassis Pipe Mk3` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 設置後に下に挙げた様々なモジュール(＝ソフトウェア)をセットする事で、 様々な機能を組み合わせつつ複合的に持たせる事ができるが、 これ自体は単なるモジュールの容れ物(＝ハードウェア)に過ぎない. Mk1からMk5まで存在し、 Mk1～4はそれぞれ1～4個のモジュールを同時にセットできる. Mk5のみ8つ同時セットが可能だが、コスト的に使う機会はほぼ無い. Dev571のレシピ変更にて、全体的にコストが低減され作りやすくなった（特にMk5）
@@ -6911,7 +6922,7 @@
 
 ### [ ] #630 Logistics Chassis Pipe Mk4 / 物流制御パイプ Mk4 / LP
 
-* 名称: Logistics Chassis Pipe Mk4 / 日本語: 物流制御パイプ Mk4 / Origin: `-` / New: `bcn:logistics_chassis_pipe_mk4`
+* 名称: Logistics Chassis Pipe Mk4 / 日本語: 物流制御パイプ Mk4 / Origin: `-` / New: `bcn:pipe_chassis_mk4`
 * レシピ: `Basic Logistics Pipe` x1 + `Diamond` x8 / `Diamond Chipset` x3 / `Basic Logistics Pipe` x1 + `Iron Ingot` x2 + `Gold Ingot` x3 + `Golden Chipset` x1 -> `Logistics Chassis Pipe Mk4` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 設置後に下に挙げた様々なモジュール(＝ソフトウェア)をセットする事で、 様々な機能を組み合わせつつ複合的に持たせる事ができるが、 これ自体は単なるモジュールの容れ物(＝ハードウェア)に過ぎない. Mk1からMk5まで存在し、 Mk1～4はそれぞれ1～4個のモジュールを同時にセットできる. Mk5のみ8つ同時セットが可能だが、コスト的に使う機会はほぼ無い. Dev571のレシピ変更にて、全体的にコストが低減され作りやすくなった（特にMk5）
@@ -6922,7 +6933,7 @@
 
 ### [ ] #631 Logistics Chassis Pipe Mk5 / 物流制御パイプ Mk5 / LP
 
-* 名称: Logistics Chassis Pipe Mk5 / 日本語: 物流制御パイプ Mk5 / Origin: `-` / New: `bcn:logistics_chassis_pipe_mk5`
+* 名称: Logistics Chassis Pipe Mk5 / 日本語: 物流制御パイプ Mk5 / Origin: `-` / New: `bcn:pipe_chassis_mk5`
 * レシピ: `Basic Logistics Pipe` x1 + `Gold Block` x4 + `Diamond Block` x4 / `物流制御パイプMk` x41 + `Diamond Chipset` x1 -> `Logistics Chassis Pipe Mk5` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 設置後に下に挙げた様々なモジュール(＝ソフトウェア)をセットする事で、 様々な機能を組み合わせつつ複合的に持たせる事ができるが、 これ自体は単なるモジュールの容れ物(＝ハードウェア)に過ぎない. Mk1からMk5まで存在し、 Mk1～4はそれぞれ1～4個のモジュールを同時にセットできる. Mk5のみ8つ同時セットが可能だが、コスト的に使う機会はほぼ無い. Dev571のレシピ変更にて、全体的にコストが低減され作りやすくなった（特にMk5）
@@ -6933,7 +6944,7 @@
 
 ### [ ] #632 ItemSink module / 回収モジュール / LP
 
-* 名称: ItemSink module / 日本語: 回収モジュール / Origin: `-` / New: `bcn:itemsink_module`
+* 名称: ItemSink module / 日本語: 回収モジュール / Origin: `-` / New: `bcn:module_item_sink`
 * レシピ: `Blank module` x1 + `Redstone` x3 + `Green Dye` x2 + `Iron Chipset` x1 / `Blank module` x1 + `Green Dye` x2 + `Iron Chipset` x1 + `Redstone` x2 -> `ItemSink module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 基本パイプと同じ作用を持つモジュール. 内部GUIの仕様も同じ. インベントリ満載時の対処能力という点で基本パイプの上な一方、 複数のインベントリと同時に隣接していても 回収物は橙ラベル側にあるインベントリにしか搬入しない.
@@ -6944,7 +6955,7 @@
 
 ### [ ] #633 Polymorphic ItemSink module / 読取回収モジュール / LP
 
-* 名称: Polymorphic ItemSink module / 日本語: 読取回収モジュール / Origin: `-` / New: `bcn:polymorphic_itemsink_module`
+* 名称: Polymorphic ItemSink module / 日本語: 読取回収モジュール / Origin: `-` / New: `bcn:module_polymorphic`
 * レシピ: `Blank module` x1 + `Redstone` x3 + `Orange Dye` x2 + `Iron Chipset` x1 / `Blank module` x1 + `Orange Dye` x2 + `Iron Chipset` x1 + `Redstone` x2 -> `Polymorphic ItemSink module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 回収モジュールとほぼ同じだが、こちらはGUIを持たず、 代わりに隣接ブロック内のインベントリに置かれたアイテムを読み取り、 それらが配管内で目的を見失った場合回収する. 隣接インベントリ内の全アイテムが搬出されると機能を失う性質のため、 供給モジュールの［Leave 1 item per stack］との併用が必須.
@@ -6955,7 +6966,7 @@
 
 ### [ ] #634 Terminus ItemSink module / 終端回収モジュール / LP
 
-* 名称: Terminus ItemSink module / 日本語: 終端回収モジュール / Origin: `-` / New: `bcn:terminus_itemsink_module`
+* 名称: Terminus ItemSink module / 日本語: 終端回収モジュール / Origin: `-` / New: `bcn:module_terminus`
 * レシピ: `Blank module` x1 + `Redstone` x3 + `Ink Sac` x1 + `Purple Dye` x1 + `Iron Chipset` x1 / `Blank module` x1 + `Ink Sac` x1 + `Purple Dye` x1 + `Iron Chipset` x1 + `Redstone` x2 -> `Terminus ItemSink module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 回収モジュールと同じ仕様＆効果だが、 回収地点としての優先順位が1ランク低い（Default Route設定よりは上） なのでそのアイテムの回収ポイントを複数用意する場合、 距離に関係なくこのモジュールの隣接インベントリを一番最後にできる.
@@ -6966,7 +6977,7 @@
 
 ### [ ] #635 Passive Supplier module / 消極補給モジュール / LP
 
-* 名称: Passive Supplier module / 日本語: 消極補給モジュール / Origin: `-` / New: `bcn:passive_supplier_module`
+* 名称: Passive Supplier module / 日本語: 消極補給モジュール / Origin: `-` / New: `bcn:module_passive_supplier`
 * レシピ: `Blank module` x1 + `Redstone` x3 + `Red Dye` x4 + `Iron Chipset` x1 / `Blank module` x1 + `Red Dye` x2 + `Iron Chipset` x1 + `Redstone` x2 -> `Passive Supplier module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 補給の名こそ冠しているが、性質は回収モジュールに近い. 指定アイテムに関し、発送側に宛先指定されなかったものを回収. （基本パイプや回収モジュールより優先順位が高い） そして回収するのは隣接インベントリ内の指定アイテム総数が 指定個数未満の間だけであり、指定個数以上になると回収しなくなる.
@@ -7032,7 +7043,7 @@
 
 ### [ ] #641 Provider module / 供給モジュール / LP
 
-* 名称: Provider module / 日本語: 供給モジュール / Origin: `-` / New: `bcn:provider_module`
+* 名称: Provider module / 日本語: 供給モジュール / Origin: `-` / New: `bcn:module_provider`
 * レシピ: `Blank module` x1 + `Redstone` x3 + `Lapis Lazuli` x2 + `Golden Chipset` x1 / `Blank module` x1 + `Lapis Lazuli` x2 + `Golden Chipset` x1 + `Redstone` x2 -> `Provider module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 供給パイプのモジュール版で、供給パイプの6倍の発送速度. （1tickに1回、1個ずつ発送、秒間20個） が、隣接するインベントリの内容物を全て認識できる供給パイプと違い、 橙ラベル側にあるインベントリ1個の内容物しか認識できない為、 大規模施設においては配管時の建築コストが膨れ上がりがち.
@@ -7054,7 +7065,7 @@
 
 ### [ ] #643 Extractor module / 抽出モジュール / LP
 
-* 名称: Extractor module / 日本語: 抽出モジュール / Origin: `-` / New: `bcn:extractor_module`
+* 名称: Extractor module / 日本語: 抽出モジュール / Origin: `-` / New: `bcn:module_extractor`
 * レシピ: `Blank module` x1 + `Redstone` x3 + `Lapis Lazuli` x2 + `Iron Chipset` x1 / `Blank module` x1 + `Lapis Lazuli` x2 + `Iron Chipset` x1 + `Redstone` x2 -> `Extractor module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 橙ラベル側にある隣接インベントリから一定間隔でアイテムを吸い出す. ただし要求パイプや補給パイプと違って宛先指定機能が無く、 事前に基本パイプや回収モジュールetc.を使って 回収ポイントを用意しておかないと、アイテムが全く出てこない. 搬出面偽装機能も持つ（←かまど等で便利な機能）
@@ -7120,7 +7131,7 @@
 
 ### [ ] #649 QuickSort module / 高速分別モジュール / LP
 
-* 名称: QuickSort module / 日本語: 高速分別モジュール / Origin: `-` / New: `bcn:quicksort_module`
+* 名称: QuickSort module / 日本語: 高速分別モジュール / Origin: `-` / New: `bcn:module_quick_sort`
 * レシピ: `Blank module` x1 + `Redstone` x3 + `Lapis Lazuli` x2 + `Diamond Chipset` x1 / `Blank module` x1 + `Lapis Lazuli` x2 + `Diamond Chipset` x1 + `Redstone` x2 -> `QuickSort module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ネットワーク内に存在する回収系の全パイプ＆モジュールを検索、 回収アイテムが指定されているものを把握した後、 隣接インベントリの内容物をそれに合わせて高速仕分け発送する. （ただしDefault Route指定のは無視する） 64個スタック単位で発送するので迅速な仕分け分別が可能だが、 抽出Mk3程ではないが、あまりにも発送処理が高速＆大量すぎて、 アイテムあふれやラインアウトの原因になりやすい.
@@ -7131,7 +7142,7 @@
 
 ### [ ] #650 Active Supplier module / 積極補給モジュール / LP
 
-* 名称: Active Supplier module / 日本語: 積極補給モジュール / Origin: `-` / New: `bcn:active_supplier_module`
+* 名称: Active Supplier module / 日本語: 積極補給モジュール / Origin: `-` / New: `bcn:module_active_supplier`
 * レシピ: `Passive Supplier module` x1 + `Golden Chipset` x1 + `Redstone` x2 -> `Active Supplier module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -7142,7 +7153,7 @@
 
 ### [ ] #651 Crafting module / 加工モジュール / LP
 
-* 名称: Crafting module / 日本語: 加工モジュール / Origin: `-` / New: `bcn:crafting_module`
+* 名称: Crafting module / 日本語: 加工モジュール / Origin: `-` / New: `bcn:module_crafting`
 * レシピ: `Blank module` x1 + `Red Dye` x1 + `Lapis Lazuli` x1 + `Iron Chipset` x1 + `Iron Gear` x1 -> `Crafting module` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -7351,7 +7362,7 @@
 
 ### [ ] #670 Logistics Item Card / 周波数カード / LP
 
-* 名称: Logistics Item Card / 日本語: 周波数カード / Origin: `-` / New: `bcn:logistics_item_card`
+* 名称: Logistics Item Card / 日本語: 周波数カード / Origin: `-` / New: `bcn:item_card`
 * レシピ: `Blank module` x1 + `Ender Pearl` x4 + `Iron Ingot` x1 / `Blank module` x2 + `Ender Pearl` x1 + `Iron Chipset` x2 + `Iron Ingot` x1 -> `Logistics Item Card` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: コネクタパイプ各種を動作させるのに必要なカード. 加工時に2個スタックされて作成されたもの同士がペアになっており、 リンクさせたいコネクタパイプ2個にそれらをセットする必要がある. 既出の周波数のカードの再作成はできないため、 片方でも無くした場合、ペアごと新しく作り直さなければならなくなる.
@@ -7362,7 +7373,7 @@
 
 ### [ ] #671 Logistics HUD Bow / 眼鏡のツル / LP
 
-* 名称: Logistics HUD Bow / 日本語: 眼鏡のツル / Origin: `-` / New: `bcn:logistics_hud_bow`
+* 名称: Logistics HUD Bow / 日本語: 眼鏡のツル / Origin: `-` / New: `bcn:hud_bow`
 * レシピ: `Diamond` x3 + `Diamond Chipset` x1 + `Iron Ingot` x1 -> `Logistics HUD Bow` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -7373,7 +7384,7 @@
 
 ### [ ] #672 Logistics HUD Glass / 眼鏡のレンズ / LP
 
-* 名称: Logistics HUD Glass / 日本語: 眼鏡のレンズ / Origin: `-` / New: `bcn:logistics_hud_glass`
+* 名称: Logistics HUD Glass / 日本語: 眼鏡のレンズ / Origin: `-` / New: `bcn:hud_glass`
 * レシピ: `Glass` x1 + `Diamond Chipset` x1 + `Glowstone Dust` x7 + `Iron Ingot` x1 -> `Logistics HUD Glass` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -7384,7 +7395,7 @@
 
 ### [ ] #673 Logistics HUD Nose / 眼鏡のブリッジ / LP
 
-* 名称: Logistics HUD Nose / 日本語: 眼鏡のブリッジ / Origin: `-` / New: `bcn:logistics_hud_nose`
+* 名称: Logistics HUD Nose / 日本語: 眼鏡のブリッジ / Origin: `-` / New: `bcn:hud_nose`
 * レシピ: `Diamond` x2 + `Diamond Chipset` x1 + `Iron Ingot` x1 -> `Logistics HUD Nose` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -7395,7 +7406,7 @@
 
 ### [ ] #674 Logistics HUD Glasses / ロジスティクス眼鏡 / LP
 
-* 名称: Logistics HUD Glasses / 日本語: ロジスティクス眼鏡 / Origin: `-` / New: `bcn:logistics_hud_glasses`
+* 名称: Logistics HUD Glasses / 日本語: ロジスティクス眼鏡 / Origin: `-` / New: `bcn:hud_glasses`
 * レシピ: `Bridge Tube` x1 + `Lens` x2 + `Vines` x2 + `Iron Ingot` x1 -> `Logistics HUD Glasses` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 

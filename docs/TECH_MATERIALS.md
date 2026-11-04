@@ -19,7 +19,7 @@
 ### Wooden Gear / 木の歯車 / BC
 
 * 実装状態: [ ]
-* 名称: Wooden Gear / 日本語: 木の歯車 / Origin: `buildcraftcore:gear_wood` / New: `bcn:wooden_gear`
+* 名称: Wooden Gear / 日本語: 木の歯車 / Origin: `buildcraftcore:gear_wood` / New: `bcn:gear_wood`
 * レシピ: `Stick` x4 -> `Wooden Gear` x1
 * レシピ配置図: `0A0` / `A0A` / `0A0`
 * 概要: 機械作成用の部品. これ自体には何の効果もない. 石の歯車、木エンジンの作成に使用する.
@@ -31,7 +31,7 @@
 ### Stone Gear / 石の歯車 / BC
 
 * 実装状態: [ ]
-* 名称: Stone Gear / 日本語: 石の歯車 / Origin: `buildcraftcore:gear_stone` / New: `bcn:stone_gear`
+* 名称: Stone Gear / 日本語: 石の歯車 / Origin: `buildcraftcore:gear_stone` / New: `bcn:gear_stone`
 * レシピ: `Cobblestone` x4 + `Wooden Gear` x1 -> `Stone Gear` x1
 * レシピ配置図: `0A0` / `ABA` / `0A0`
 * 概要: 機械作成用の部品. これ自体には何の効果もない. 石エンジン、レンチ、全自動作業台の作成に使用する.
@@ -43,7 +43,7 @@
 ### Iron Gear / 鉄の歯車 / BC
 
 * 実装状態: [ ]
-* 名称: Iron Gear / 日本語: 鉄の歯車 / Origin: `buildcraftcore:gear_iron` / New: `bcn:iron_gear`
+* 名称: Iron Gear / 日本語: 鉄の歯車 / Origin: `buildcraftcore:gear_iron` / New: `bcn:gear_iron`
 * レシピ: `Iron Ingot` x4 + `Stone Gear` x1 -> `Iron Gear` x1
 * レシピ配置図: `0A0` / `ABA` / `0A0`
 * 概要: 機械作成用の部品. これ自体には何の効果もない. ボーリングマシン、クァーリー、鉄エンジンの作成に使用する.
@@ -55,7 +55,7 @@
 ### Gold Gear / 金の歯車 / BC
 
 * 実装状態: [ ]
-* 名称: Gold Gear / 日本語: 金の歯車 / Origin: `buildcraftcore:gear_gold` / New: `bcn:gold_gear`
+* 名称: Gold Gear / 日本語: 金の歯車 / Origin: `buildcraftcore:gear_gold` / New: `bcn:gear_gold`
 * レシピ: `Gold Ingot` x4 + `Iron Gear` x1 -> `Gold Gear` x1
 * レシピ配置図: `0A0` / `ABA` / `0A0`
 * 概要: 機械作成用の部品. これ自体には何の効果もない. クァーリー、フィラーの作成に使用する.
@@ -67,7 +67,7 @@
 ### Diamond Gear / ダイヤの歯車 / BC
 
 * 実装状態: [ ]
-* 名称: Diamond Gear / 日本語: ダイヤの歯車 / Origin: `buildcraftcore:gear_diamond` / New: `bcn:diamond_gear`
+* 名称: Diamond Gear / 日本語: ダイヤの歯車 / Origin: `buildcraftcore:gear_diamond` / New: `bcn:gear_diamond`
 * レシピ: `Diamond` x4 + `Gold Gear` x1 -> `Diamond Gear` x1
 * レシピ配置図: `0A0` / `ABA` / `0A0`
 * 概要: 機械作成用の部品. これ自体には何の効果もない. クァーリー、ビルダー、リファイナリー、製図机、精密作業台の作成に使用する.
@@ -151,7 +151,7 @@
 ### Redstone Chipset / 赤石チップ / BC
 
 * 実装状態: [ ]
-* 名称: Redstone Chipset / 日本語: 赤石チップ / Origin: `buildcraftsilicon:redstone_chipset#0` / New: `bcn:redstone_chipset`
+* 名称: Redstone Chipset / 日本語: 赤石チップ / Origin: `buildcraftsilicon:redstone_chipset#0` / New: `bcn:chipset_redstone`
 * レシピ: `Redstone Chipset` x1 -> `Redstone Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -163,7 +163,7 @@
 ### Iron Chipset / 鉄チップ / BC
 
 * 実装状態: [ ]
-* 名称: Iron Chipset / 日本語: 鉄チップ / Origin: `buildcraftsilicon:redstone_chipset#1` / New: `bcn:iron_chipset`
+* 名称: Iron Chipset / 日本語: 鉄チップ / Origin: `buildcraftsilicon:redstone_chipset#1` / New: `bcn:chipset_iron`
 * レシピ: `Iron Chipset` x1 + `Iron Ingot` x1 -> `Iron Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -175,7 +175,7 @@
 ### Golden Chipset / 金チップ / BC
 
 * 実装状態: [ ]
-* 名称: Golden Chipset / 日本語: 金チップ / Origin: `buildcraftsilicon:redstone_chipset#2` / New: `bcn:golden_chipset`
+* 名称: Golden Chipset / 日本語: 金チップ / Origin: `buildcraftsilicon:redstone_chipset#2` / New: `bcn:chipset_gold`
 * レシピ: `Golden Chipset` x1 + `Gold Ingot` x1 -> `Golden Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -187,7 +187,7 @@
 ### Diamond Chipset / ダイヤチップ / BC
 
 * 実装状態: [ ]
-* 名称: Diamond Chipset / 日本語: ダイヤチップ / Origin: `buildcraftsilicon:redstone_chipset#4` / New: `bcn:diamond_chipset`
+* 名称: Diamond Chipset / 日本語: ダイヤチップ / Origin: `buildcraftsilicon:redstone_chipset#4` / New: `bcn:chipset_diamond`
 * レシピ: `Diamond Chipset` x1 + `Diamond` x1 -> `Diamond Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -199,7 +199,7 @@
 ### Pulsating Chipset / パルサー / BC
 
 * 実装状態: [ ]
-* 名称: Pulsating Chipset / 日本語: パルサー / Origin: `-` / New: `bcn:pulsating_chipset`
+* 名称: Pulsating Chipset / 日本語: パルサー / Origin: `-` / New: `bcn:chipset_pulsating`
 * レシピ: `Pulsating Chipset` x2 + `Ender Pearl` x1 -> `Pulsating Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -211,7 +211,7 @@
 ### Quartz Chipset / 水晶チップ / BC
 
 * 実装状態: [ ]
-* 名称: Quartz Chipset / 日本語: 水晶チップ / Origin: `buildcraftsilicon:redstone_chipset#3` / New: `bcn:quartz_chipset`
+* 名称: Quartz Chipset / 日本語: 水晶チップ / Origin: `buildcraftsilicon:redstone_chipset#3` / New: `bcn:chipset_quartz`
 * レシピ: `Quartz Chipset` x1 + `Nether Quartz` x1 -> `Quartz Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -223,7 +223,7 @@
 ### Redstone Comp Chipset / コンパレータチップ / BC
 
 * 実装状態: [ ]
-* 名称: Redstone Comp Chipset / 日本語: コンパレータチップ / Origin: `-` / New: `bcn:redstone_comp_chipset`
+* 名称: Redstone Comp Chipset / 日本語: コンパレータチップ / Origin: `-` / New: `bcn:chipset_comp`
 * レシピ: `Redstone Comp Chipset` x1 + `Diamond` x1 -> `Redstone Comp Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -235,7 +235,7 @@
 ### Emerald Chipset / エメラルドチップ / BC
 
 * 実装状態: [ ]
-* 名称: Emerald Chipset / 日本語: エメラルドチップ / Origin: `-` / New: `bcn:emerald_chipset`
+* 名称: Emerald Chipset / 日本語: エメラルドチップ / Origin: `-` / New: `bcn:chipset_emerald`
 * レシピ: `Emerald Chipset` x1 + `Emerald` x1 -> `Emerald Chipset` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各ゲートの作成材料となる中間素材. これ単体では何にも使えない.
@@ -259,7 +259,7 @@
 ### MFS Unit / MFSユニット / IC2
 
 * 実装状態: [ ]
-* 名称: MFS Unit / 日本語: MFSユニット / Origin: `-` / New: `bcn:mfs_unit`
+* 名称: MFS Unit / 日本語: MFSユニット / Origin: `-` / New: `bcn:mfsu`
 * レシピ: `MFE Unit` x1 + `Lapotron Crystal` x6 + `Advanced Circuit` x1 + `Advanced Machine` x1 -> `MFS Unit` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 現状で最高の性能を誇る最上級蓄電器. 高圧までの入力に対応している. 出力は高圧なので、変圧機を挟む際は向きに気をつけて設置すること. 爆発した場合、周囲の機械などに甚大な被害を与えかねない.
@@ -691,7 +691,7 @@
 ### Wrench / レンチ / IC2
 
 * 実装状態: [ ]
-* 名称: Wrench / 日本語: レンチ / Origin: `ic2:wrench` / New: `bcn:wrench`
+* 名称: Wrench / 日本語: レンチ / Origin: `ic2:wrench` / New: `bcn:wrench` (BC レンチと統合)
 * レシピ: `Bronze Ingot` x6 -> `Wrench` x1
 * レシピ配置図: `A0A` / `AAA` / `0A0`
 * 概要: 設置した機械類を右クリックすることで撤去が可能. 一定確率で撤去した機械が壊れてマシンブロック(上位設備ならアドバンスドマシン、発電機なら火力発電機)になる. 充電器の撤去は、出力面を右クリックか、Shift+右ダブルクリック. うまくいかない場合はAltキーを2回押す. 変圧器なら3ドット面. 充電器、変圧器共に、Shift+右シングルクリックをすると、機械の向きを通常と逆に変更できる.
@@ -1435,7 +1435,7 @@
 ### Wrench / レンチ / IC2
 
 * 実装状態: [ ]
-* 名称: Wrench / 日本語: レンチ / Origin: `ic2:wrench` / New: `bcn:wrench`
+* 名称: Wrench / 日本語: レンチ / Origin: `ic2:wrench` / New: `bcn:wrench` (BC レンチと統合)
 * レシピ: `Bronze Ingot` x6 -> `Wrench` x1
 * レシピ配置図: `A0A` / `AAA` / `0A0`
 * 概要: 設置した機械類を右クリックすることで撤去が可能. 一定確率で撤去した機械が壊れてマシンブロック(上位設備ならアドバンスドマシン、発電機なら火力発電機)になる. 充電器の撤去は、出力面を右クリックか、Shift+右ダブルクリック. うまくいかない場合はAltキーを2回押す. 変圧器なら3ドット面. 充電器、変圧器共に、Shift+右シングルクリックをすると、機械の向きを通常と逆に変更できる.
@@ -2311,7 +2311,7 @@
 ### Stone Anode / 陽極基板 / PR
 
 * 実装状態: [ ]
-* 名称: Stone Anode / 日本語: 陽極基板 / Origin: `-` / New: `bcn:stone_anode`
+* 名称: Stone Anode / 日本語: 陽極基板 / Origin: `-` / New: `bcn:anode`
 * レシピ: `Redstone` x4 + `Stone Wafer` x3 -> `Stone Anode` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各種レッドストーン集積回路を作成する為の部品. 中間素材. 集積回路内では単にレシーバー(受信機)としても使用される.
@@ -2323,7 +2323,7 @@
 ### Stone Cathode / 陰極基板 / PR
 
 * 実装状態: [ ]
-* 名称: Stone Cathode / 日本語: 陰極基板 / Origin: `-` / New: `bcn:stone_cathode`
+* 名称: Stone Cathode / 日本語: 陰極基板 / Origin: `-` / New: `bcn:cathode`
 * レシピ: `Redstone Torch` + `Stone Wafer` -> `Stone Cathode` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 各種レッドストーン集積回路を作成する為の部品. 中間素材. 集積回路内では単にインバーター(反転送信器)としても使用される.
@@ -2383,7 +2383,7 @@
 ### Red Iron Compound / 赤合金化合物 / PR
 
 * 実装状態: [ ]
-* 名称: Red Iron Compound / 日本語: 赤合金化合物 / Origin: `projectred_core:red_iron_comp` / New: `bcn:red_iron_compound`
+* 名称: Red Iron Compound / 日本語: 赤合金化合物 / Origin: `projectred_core:red_iron_comp` / New: `bcn:red_iron_comp`
 * レシピ: `Redstone` x8 + `Iron Ingot` x1 -> `Red Iron Compound` x1
 * レシピ配置図: `AAA` / `ABA` / `AAA`
 * 概要: 鉄にレッドストーンを化合したもの. これを精錬することで赤合金インゴットを作成できる.
@@ -2395,7 +2395,7 @@
 ### Electotine Iron Compound / 青合金化合物 / PR
 
 * 実装状態: [ ]
-* 名称: Electotine Iron Compound / 日本語: 青合金化合物 / Origin: `-` / New: `bcn:electotine_iron_compound`
+* 名称: Electotine Iron Compound / 日本語: 青合金化合物 / Origin: `-` / New: `bcn:electrotine_iron_comp`
 * レシピ: `Nikolite` x8 + `Iron Ingot` x1 -> `Electotine Iron Compound` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 鉄にニコライトを化合したもの. こちらも様々な用途に使用される.
@@ -2407,7 +2407,7 @@
 ### Screw Driver / ドライバー / PR
 
 * 実装状態: [ ]
-* 名称: Screw Driver / 日本語: ドライバー / Origin: `projectred_core:screwdriver` / New: `bcn:screw_driver`
+* 名称: Screw Driver / 日本語: ドライバー / Origin: `projectred_core:screwdriver` / New: `bcn:screwdriver`
 * レシピ: `Iron Ingot` x3 + `Blue Dye` x2 -> `Screw Driver` x1
 * レシピ配置図: `A00` / `0AB` / `0BA`
 * 概要: おなじみの工具. 既に設置済みな集積回路の向きを変えたり、 各集積回路のInput面を閉じるために使用. （pr6時点ではShift＋右クリック） 地味に石の剣と同程度の攻撃力を持ち、緊急時には武器としても使える.
@@ -2455,7 +2455,7 @@
 ### Iron Saw / 鉄ノコ / PR
 
 * 実装状態: [ ]
-* 名称: Iron Saw / 日本語: 鉄ノコ / Origin: `-` / New: `bcn:iron_saw`
+* 名称: Iron Saw / 日本語: 鉄ノコ / Origin: `-` / New: `bcn:handsaw`
 * レシピ: `Stick` x2 + `Stone Rod` x3 + `Iron Ingot` x1 -> `Iron Saw` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ブロックのカットに使用する鉄製の手ノコ. 耐久値1025. クラフトワークの材料に使っても無くならないが、使う毎に耐久値が1減少する. 鉄製ツールで破壊可能なブロックがカットできる.
@@ -2467,7 +2467,7 @@
 ### Diamond Saw / ダイヤノコ / PR
 
 * 実装状態: [ ]
-* 名称: Diamond Saw / 日本語: ダイヤノコ / Origin: `-` / New: `bcn:diamond_saw`
+* 名称: Diamond Saw / 日本語: ダイヤノコ / Origin: `-` / New: `bcn:diamond_handsaw`
 * レシピ: `Stick` x2 + `Stone Rod` x3 + `Diamond` x1 -> `Diamond Saw` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ブロックのカットに使用するダイヤ製の手ノコ. 耐久値2049. クラフトワークの材料に使っても無くならないが、使う毎に耐久値が1減少する. 黒曜石も含め、ほとんどのブロックをカットできる.
@@ -2563,7 +2563,7 @@
 ### RS Latch / RS NOR Latch回路 / PR
 
 * 実装状態: [ ]
-* 名称: RS Latch / 日本語: RS NOR Latch回路 / Origin: `projectred_integration:sr_latch_gate` / New: `bcn:rs_latch`
+* 名称: RS Latch / 日本語: RS NOR Latch回路 / Origin: `projectred_integration:sr_latch_gate` / New: `bcn:gate_rs_latch`
 * レシピ: `Anode` x2 + `Cathode` x2 + `Conductive Plate` x4 + `Plate` x1 -> `RS Latch` x1
 * レシピ配置図: `ABC` / `CDC` / `CBA`
 * 概要: 1ブロックでラッチ回路(RS NOR)として機能する集積回路. input面x2(向かって左右)とoutput面x2(向かって前後)で構成される. それぞれのinputは時計回り90度側のoutputに対応. 双方のinput面ともに一瞬でもON入力を受け取ると、以後それを保持し続ける. (動力供給を停止したりスイッチを戻しても、出力しっ放し) ドライバのshift+右クリックで左右反転、さらに右クリックでinput側からの出力を遮断できる. ただし両方のinput面に同時にON入力が供給された瞬間が一瞬でもあると、 状態保持は一度リセットされ、改めて入力の有無が判定される.
@@ -2575,7 +2575,7 @@
 ### Toggle Latch / Toggle Latch回路 / PR
 
 * 実装状態: [ ]
-* 名称: Toggle Latch / 日本語: Toggle Latch回路 / Origin: `projectred_integration:toggle_latch_gate` / New: `bcn:toggle_latch`
+* 名称: Toggle Latch / 日本語: Toggle Latch回路 / Origin: `projectred_integration:toggle_latch_gate` / New: `bcn:gate_t_latch`
 * レシピ: `Cathode` x2 + `Plate` x4 + `Conductive Plate` x2 + `Lever` x1 -> `Toggle Latch` x1
 * レシピ配置図: `ABB` / `CDC` / `ABB`
 * 概要: 1ブロックでラッチ回路(Toggle)として機能する集積回路. input面x2(向かって左右)とoutput面x2(向かって前後)で構成される. output面のどちらか片方から常にレッドストーン動力を出力している状態. input面からON入力を受け取った際に、これがもう片方に切り替わる. (プレイヤーが直接右クリックする事でも切り替え可能) output面x2からの出力を両方同時にOFF、または両方同時にONにはできない.
@@ -2791,7 +2791,7 @@
 ### Wooden Sail / 帆 / PR
 
 * 実装状態: [ ]
-* 名称: Wooden Sail / 日本語: 帆 / Origin: `-` / New: `bcn:wooden_sail`
+* 名称: Wooden Sail / 日本語: 帆 / Origin: `-` / New: `bcn:sail`
 * レシピ: `Woven Cloth` x6 + `Stick` x2 + `Wood Block` -> `Wooden Sail` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 風力発電の羽根の中間素材.
@@ -2983,7 +2983,7 @@
 ### Voltmeter / 検流計、ボルトメーター / PR
 
 * 実装状態: [ ]
-* 名称: Voltmeter / 日本語: 検流計、ボルトメーター / Origin: `-` / New: `bcn:voltmeter`
+* 名称: Voltmeter / 日本語: 検流計、ボルトメーター / Origin: `-` / New: `bcn:multimeter`
 * レシピ: `Nikolite` + `Wooden Planks` x5 + `Copper Ingot` x3 -> `Voltmeter` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: GUIを持たない青電力の導体ブロックに対して右クリックで使うと電圧、電流値を調べられる.
@@ -3219,3 +3219,33 @@
 * 実装方法: 
 
 <!-- 画像なし -->
+
+### Microblock / マイクロブロック / PR
+
+* 実装状態: [~]
+* 名称: Microblock / 日本語: マイクロブロック / Origin: `projectred_exploration:microblock` / New: `bcn:microblock`
+* レシピ: ハンドソー系 (`bcn:handsaw` 等) で対象ブロックを切断して得る
+* レシピ配置図: なし
+* 概要: ハンドソーでブロックを 1/2、1/4、1/8 サイズに切断した小型ブロック. 細部建築や、ワイヤー・パイプの目隠しに使う.
+* 専用GUI: 無
+* 実装方法: `BcnMicroblockBlock` + `MicroblockBlockEntity` でサイズと素材を保持
+
+### Engine Frame / エンジン筐体 / BCN
+
+* 実装状態: [~]
+* 名称: Engine Frame / 日本語: エンジン筐体 / Origin: `-` / New: `bcn:engine_frame`
+* レシピ: なし
+* レシピ配置図: なし
+* 概要: エンジン類を組み立てる際の筐体部品. BCN 独自の中間素材.
+* 専用GUI: 無
+* 実装方法: `BcnBlocks.ENGINE_FRAME` として登録済み. レシピは今後割当
+
+### Hops / ホップ / IC2
+
+* 実装状態: [~]
+* 名称: Hops / 日本語: ホップ、Tier 5 / Origin: `-` / New: `bcn:hops`
+* レシピ: なし (作物)
+* レシピ配置図: なし
+* 概要: 作物支柱に植える醸造用作物. 収穫物は酒樽 (`bcn:booze_barrel`) でのビール醸造に使う.
+* 専用GUI: 無
+* 実装方法: `BcnCropType` 系の作物として登録済み

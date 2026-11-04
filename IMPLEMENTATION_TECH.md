@@ -1,0 +1,693 @@
+# 科学技術 実装チェックリスト - Tech Implementation Checklist
+
+docs/TECH_*.md に定義された科学技術アイテム、機械、パイプ類の実装チェックリスト. IMPLEMENTATION.md はスキル系、本書は科学技術系を管理する.
+
+判定基準: `app/.../BcnBlocks.java` / `BcnItems.java` の登録有無、`data/bcn/recipe` (クラフトレシピ), `data/bcn/loot_table` (ドロップ), `data/bcn/processing` (加工レシピ) の有無.
+
+凡例: `[x]` 実装済み (登録+レシピまたはルートあり)、`[~]` 一部実装 (登録のみ、または汎用ブロックへの統合実装)、`[ ]` 未着手、`[!]` 設計判断が必要
+
+## 0. サマリ
+
+* doc 記載アイテム (名称+MOD 基準で重複排除): 559 件 — `[x]` 178 / `[~]` 58 / `[ ]` 316 / `[!]` 7
+* 実装済みだが doc 未記載: 62 件 (セクション 6)
+* 同一 ID への統合実装: 輸送パイプ 16 種 -> `item_pipe`、防水パイプ 11 種 -> `waterproof_pipe`、伝導パイプ 7 種 -> MJ ケーブル網 (廃止)
+
+### 0.1. ID 衝突の解決
+
+| doc 上の New ID | 衝突元 | 解決 |
+|---|---|---|
+| `bcn:wrench` | BC レンチ / IC2 レンチ | `bcn:wrench` に統合 (IC2 側は同等品として扱う) |
+| `bcn:pump` | BC ポンプ / IC2 ポンプ | BC は `bcn:pump`、IC2 側は `bcn:ic2_pump` に改名 (未実装) |
+| `bcn:light_sensor` | BC ゲートモジュール / PR ゲート | BC 側は `bcn:gate_mod_light_sensor`、PR 側は `bcn:light_sensor` のまま |
+| `bcn:solar_panel` | 同一アイテムの重複エントリ | 重複の整理で解消 |
+
+### 0.2. エネルギー単位
+
+MJ に統一 (GUIDE_TECH 準拠). doc 内の旧 EU/RF/LP 表記は以下で読み替える:
+
+* IC2 の EU 表記 -> そのまま MJ と読み替え (1 EU = 1 MJ)
+* BC/TE 由来の RF 表記 -> MJ と読み替え (組立台コスト等)
+* LP (ロジパイ動力) -> 廃止し MJ で直接駆動. `Logistics Power Junction` は MJ 蓄電・供給装置として再定義、RF/EU Power Provider は `battery_box`/`bt_battery_box` に統合
+
+### 0.3. EFP 排出一覧 (実装値)
+
+| 系統 | EFP/tick | 備考 |
+|---|---|---|
+| エンジン全般 (木/石/鉄) | 加算 (稼働中) | EngineKind.addsEfp |
+| 火力系発電機・加工機・クァーリー・リファイナリー | +2.8e-6 | 100 台 3 時間稼働で災害閾値 60 の設計 |
+| 環境発電 (ソーラー/風力/水力/地熱) | -1.0e-6 | クリーン電力は減算 |
+| 原子炉メルトダウン | 一括加算 (MELTDOWN_EFP) | ReactorBlockEntity |
+| 自動栽培機 (planter) | +2.8e-6 | Generator と同率 |
+
+## 1. BuildCraft (109 件)
+
+- [ ] Blue Pipe Wire / 青ワイヤー — doc `bcn:blue_pipe_wire`
+- [ ] Cobblestone Structure Pipe / 丸石の構造パイプ — doc `bcn:cobblestone_structure_pipe`
+- [ ] Construction Mark / 建築マーカー — doc `bcn:construction_mark`
+- [ ] Electronic Library / 製図棚 — doc `bcn:electronic_library`
+- [ ] Facade: xxxx / 外装パネル — doc `bcn:facade_xxxx`
+- [ ] Filter / フィルター — doc `bcn:filter`
+- [ ] Gate / 赤石ゲート — doc `bcn:gate`
+- [ ] Green Pipe Wire / 緑ワイヤー — doc `bcn:green_pipe_wire`
+- [ ] Lens / レンズ — doc `bcn:lens`
+- [ ] Pipe Plug / パイプ栓 — doc `bcn:pipe_plug`
+- [ ] Pipe Sealant / パイプの防水材 — doc `bcn:pipe_sealant`
+- [ ] Red Pipe Wire / 赤ワイヤー — doc `bcn:red_pipe_wire`
+- [ ] Requester / アイテム要求機 — doc `bcn:requester`
+- [ ] Yellow Pipe Wire / 黄ワイヤー — doc `bcn:yellow_pipe_wire`
+- [ ] Zone Planner / 範囲指定機 — doc `bcn:zone_planner`
+- [!] Cobblestone Kinesis Pipe / 丸石の伝導パイプ — doc `bcn:(廃止)` (伝導パイプ廃止 (MJ ケーブル網に統合))
+- [!] Diamond Kinesis Pipe / ダイヤモンドの伝導パイプ — doc `bcn:(廃止)` (伝導パイプ廃止 (MJ ケーブル網に統合))
+- [!] Golden Kinesis Pipe / 金の伝導パイプ — doc `bcn:(廃止)` (伝導パイプ廃止 (MJ ケーブル網に統合))
+- [!] Iron Kinesis Pipe / 鉄の伝導パイプ — doc `bcn:(廃止)` (伝導パイプ廃止 (MJ ケーブル網に統合))
+- [!] Quartz Kinesis Pipe / 水晶の伝導パイプ — doc `bcn:(廃止)` (伝導パイプ廃止 (MJ ケーブル網に統合))
+- [!] Stone Kinesis Pipe / 焼石の伝導パイプ — doc `bcn:(廃止)` (伝導パイプ廃止 (MJ ケーブル網に統合))
+- [!] Wooden Conductive Pipe / 木の伝導パイプ — doc `bcn:(廃止)` (伝導パイプ廃止 (MJ ケーブル網に統合))
+- [x] Advanced Crafting Table / 全自動作業台、改 — doc `bcn:advanced_crafting_table`
+- [x] Architect Table / 製図机 — doc `bcn:architect_table`
+- [x] Assembly Table / 精密作業台 — doc `bcn:assembly_table`
+- [x] Auto Workbench / 全自動作業台 — doc `bcn:auto_workbench`
+- [x] Blueprint / ブループリント — doc `bcn:blueprint`
+- [x] Builder / ビルダー — doc `bcn:builder`
+- [x] Charging Table / スタンピングテーブル — doc `bcn:charging_table`
+- [x] Chute / 漏斗 — doc `bcn:chute`
+- [x] Clay Fluid Pipe / 粘土の防水パイプ — doc `bcn:waterproof_pipe`
+- [x] Clay Transport Pipe / 粘土の輸送パイプ — doc `bcn:item_pipe`
+- [x] Cobblestone Fluid Pipe / 丸石の防水パイプ — doc `bcn:waterproof_pipe`
+- [x] Cobblestone Transport Pipe / 丸石の輸送パイプ — doc `bcn:item_pipe`
+- [x] Combustion Engine / 鉄エンジン — doc `bcn:engine_combustion`
+- [x] Creative Engine / クリエイティブエンジン — doc `bcn:engine_creative`
+- [x] Daizuli Transport Pipe / ダイズリの輸送パイプ — doc `bcn:item_pipe`
+- [x] Diamond Fluid Pipe / ダイヤモンドの防水パイプ — doc `bcn:waterproof_pipe`
+- [x] Diamond Gear / ダイヤの歯車 — doc `bcn:gear_diamond`
+- [x] Diamond Transport Pipe / ダイヤモンドの輸送パイプ — doc `bcn:item_pipe`
+- [x] Docking Station / ドック — doc `bcn:docking_station`
+- [x] Emerald Fluid Pipe / エメラルドの防水パイプ — doc `bcn:waterproof_pipe`
+- [x] Emerald Transport Pipe / エメラルドの輸送パイプ — doc `bcn:item_pipe`
+- [x] Emzuli Transport Pipe / エメズリの輸送パイプ — doc `bcn:item_pipe`
+- [x] Filler / フィラー — doc `bcn:filler`
+- [x] Filtered Buffer / 選別緩衝器 — doc `bcn:filtered_buffer`
+- [x] Flood Gate / 水門 — doc `bcn:flood_gate`
+- [x] Gate Copier / ゲートコピー機 — doc `bcn:gate_copier`
+- [x] Gold Gear / 金の歯車 — doc `bcn:gear_gold`
+- [x] Golden Fluid Pipe / 金の防水パイプ — doc `bcn:waterproof_pipe`
+- [x] Golden Transport Pipe / 金の輸送パイプ — doc `bcn:item_pipe`
+- [x] Integration Table / レーザー合成台 — doc `bcn:integration_table`
+- [x] Iron AND Gate / Iron OR Gate — doc `bcn:gate_iron_and`
+- [x] Iron Fluid Pipe / 鉄の防水パイプ — doc `bcn:waterproof_pipe`
+- [x] Iron Gear / 鉄の歯車 — doc `bcn:gear_iron`
+- [x] Iron Transport Pipe / 鉄の輸送パイプ — doc `bcn:item_pipe`
+- [x] Land Mark / 青マーカー — doc `bcn:landmark`
+- [x] Laser / レーザー — doc `bcn:laser`
+- [x] Lazuli Transport Pipe / ラピスラズリの輸送パイプ — doc `bcn:item_pipe`
+- [x] List / リスト — doc `bcn:list`
+- [x] Map Location / 範囲指定マップ — doc `bcn:map_location`
+- [x] Mining Well / ボーリングマシン — doc `bcn:mining_well`
+- [x] Obsidian Transport Pipe / 黒曜石の輸送パイプ — doc `bcn:item_pipe`
+- [x] Paintbrush / 無色の絵筆 — doc `bcn:paintbrush`
+- [x] Path Mark / 緑マーカー — doc `bcn:path_mark`
+- [x] Pump / ポンプ — doc `bcn:pump`
+- [x] Quarry / クァーリー — doc `bcn:quarry`
+- [x] Quartz Fluid Pipe / 水晶の防水パイプ — doc `bcn:waterproof_pipe`
+- [x] Quartz Transport Pipe / 水晶の輸送パイプ — doc `bcn:item_pipe`
+- [x] Redstone Board / レッドストーンボード — doc `bcn:redstone_board`
+- [x] Redstone Crystal / レッドストーンクリスタル — doc `bcn:redstone_crystal`
+- [x] Redstone Engine / 木エンジン — doc `bcn:engine_redstone`
+- [x] Refinery / リファイナリー — doc `bcn:refinery`
+- [x] Sandstone Fluid Pipe / 砂岩の防水パイプ — doc `bcn:waterproof_pipe`
+- [x] Sandstone Transport Pipe / 砂岩の輸送パイプ — doc `bcn:item_pipe`
+- [x] Stone Fluid Pipe / 焼石の防水パイプ — doc `bcn:waterproof_pipe`
+- [x] Stone Gear / 石の歯車 — doc `bcn:gear_stone`
+- [x] Stone Transport Pipe / 焼石の輸送パイプ — doc `bcn:item_pipe`
+- [x] Stripes Transport Pipe / ストライプの輸送パイプ — doc `bcn:item_pipe`
+- [x] Tank / 液体タンク — doc `bcn:tank`
+- [x] Template / テンプレート — doc `bcn:template`
+- [x] Void Fluid Pipe / 虚空の防水パイプ — doc `bcn:waterproof_pipe`
+- [x] Void Transport Pipe / 虚空の輸送パイプ — doc `bcn:item_pipe`
+- [x] Wooden Fluid Pipe / 木の防水パイプ — doc `bcn:waterproof_pipe`
+- [x] Wooden Gear / 木の歯車 — doc `bcn:gear_wood`
+- [x] Wooden Transport Pipe / 木の輸送パイプ — doc `bcn:item_pipe`
+- [x] Wrench / レンチ — doc `bcn:wrench`
+- [~] Autarchic Pulsar / オートチックパルサー — doc `bcn:gate_mod_autarchic_pulsar` (登録済み・レシピ/ルート未整備)
+- [~] Clock Timer / クロックタイマー — doc `bcn:gate_mod_clock_timer` (登録済み・レシピ/ルート未整備)
+- [~] Diamond AND Gate / Diamond OR Gate — doc `bcn:gate_diamond_and` (登録済み・レシピ/ルート未整備)
+- [~] Diamond Chipset / ダイヤチップ — doc `bcn:chipset_diamond` (登録済み・レシピ/ルート未整備)
+- [~] Emerald AND Gate / Emerald OR Gate — doc `bcn:gate_emerald_and` (登録済み・レシピ/ルート未整備)
+- [~] Emerald Chipset / エメラルドチップ — doc `bcn:chipset_emerald` (登録済み・レシピ/ルート未整備)
+- [~] Fuel Bucket / 金オイルバケツ — doc `bcn:fuel_bucket` (登録済み・レシピ/ルート未整備)
+- [~] Gold AND Gate / Gold OR Gate — doc `bcn:gate_gold_and` (登録済み・レシピ/ルート未整備)
+- [~] Golden Chipset / 金チップ — doc `bcn:chipset_gold` (登録済み・レシピ/ルート未整備)
+- [~] Iron Chipset / 鉄チップ — doc `bcn:chipset_iron` (登録済み・レシピ/ルート未整備)
+- [~] Light Sensor / ライトセンサー — doc `bcn:gate_mod_light_sensor` (登録済み・レシピ/ルート未整備)
+- [~] Oil / 黒オイル — doc `bcn:oil` (登録済み・レシピ/ルート未整備)
+- [~] Oil Bucket / 黒オイルバケツ — doc `bcn:oil_bucket` (登録済み・レシピ/ルート未整備)
+- [~] Pulsating Chipset / パルサー — doc `bcn:chipset_pulsating` (登録済み・レシピ/ルート未整備)
+- [~] Quartz AND Gate / Quartz OR Gate — doc `bcn:gate_quartz_and` (登録済み・レシピ/ルート未整備)
+- [~] Quartz Chipset / 水晶チップ — doc `bcn:chipset_quartz` (登録済み・レシピ/ルート未整備)
+- [~] Redstone Chipset / 赤石チップ — doc `bcn:chipset_redstone` (登録済み・レシピ/ルート未整備)
+- [~] Redstone Comp Chipset / コンパレータチップ — doc `bcn:chipset_comp` (登録済み・レシピ/ルート未整備)
+- [~] Redstone Fader / レッドストーンフェーダー — doc `bcn:gate_mod_redstone_fader` (登録済み・レシピ/ルート未整備)
+- [~] Robot / ロボット — doc `bcn:robot` (登録済み・レシピ/ルート未整備)
+- [~] Stirling Engine / 石エンジン — doc `bcn:engine_stone` (登録済み・レシピ/ルート未整備)
+- [~] `Oil Bucket` / `黒オイルバケツ` — doc `bcn:oil_bucket` (登録済み・レシピ/ルート未整備)
+
+## 2. IndustrialCraft 2 (212 件)
+
+- [ ] Advanced Alloy / 合金板 — doc `bcn:advanced_alloy`
+- [ ] Advanced Circuit / 発展回路 — doc `bcn:advanced_circuit`
+- [ ] Advanced Machine / アドバンスドマシン — doc `bcn:advanced_machine`
+- [ ] Alcfree / ノンアルコール — doc `bcn:alcfree`
+- [ ] Ale / エール — doc `bcn:ale`
+- [ ] Beer / ビール — doc `bcn:beer`
+- [ ] Bio Cell / バイオセル — doc `bcn:bio_cell`
+- [ ] Biofuel Cell / バイオ燃料セル — doc `bcn:biofuel_cell`
+- [ ] Black / ブラック — doc `bcn:black`
+- [ ] Black Stuff / 暗黒物質X — doc `bcn:black_stuff`
+- [ ] Brew / 仕込液 — doc `bcn:brew`
+- [ ] Bronze Armor / ブロンズアーマー — doc `bcn:bronze_armor`
+- [ ] Bronze Dust / ブロンズの粉 — doc `bcn:bronze_dust`
+- [ ] Bronze Dusts / ブロンズの粉 — doc `bcn:bronze_dusts`
+- [ ] Bronze Tools / ブロンズ製工具 — doc `bcn:bronze_tools`
+- [ ] Bucket / バケツ — doc `bcn:bucket`
+- [ ] CF Pellet / CFペレット — doc `bcn:cf_pellet`
+- [ ] CF Sprayer / CFスプレー — doc `bcn:cf_sprayer`
+- [ ] CF-Pack / CFパック — doc `bcn:cf_pack`
+- [ ] Carbon Plate / カーボンプレート — doc `bcn:carbon_plate`
+- [ ] Chain Saw / チェーンソー — doc `bcn:chain_saw`
+- [ ] Chilling / 寒冷化 — doc `bcn:chilling`
+- [ ] Clay Dust / 粘土の粉 — doc `bcn:clay_dust`
+- [ ] Coal Ball / 石炭の玉 — doc `bcn:coal_ball`
+- [ ] Coal Dust / 石炭の粉 — doc `bcn:coal_dust`
+- [ ] Coalfuel Cell / 石炭燃料セル — doc `bcn:coalfuel_cell`
+- [ ] Cocoa / カカオ豆、Tier 3 — doc `bcn:cocoa`
+- [ ] Coffee / ホットコーヒー — doc `bcn:coffee`
+- [ ] Cold Coffee / コールドコーヒー — doc `bcn:cold_coffee`
+- [ ] Composite Vest / コンポジットベスト — doc `bcn:composite_vest`
+- [ ] Compressd Air Cell / 圧縮空気セル — doc `bcn:compressd_air_cell`
+- [ ] Compressed Coal Ball / 圧縮した石炭玉 — doc `bcn:compressed_coal_ball`
+- [ ] Compressed Plants / 圧縮した植物の玉 — doc `bcn:compressed_plants`
+- [ ] Construction Foam / 建築用建材 — doc `bcn:construction_foam`
+- [ ] Cooling Cell / 冷却セル — doc `bcn:cooling_cell`
+- [ ] Crop-Matron / 農薬散布機 — doc `bcn:crop_matron`
+- [ ] Cultivation / 培養 — doc `bcn:cultivation`
+- [ ] Dark / ダーク — doc `bcn:dark`
+- [ ] Dark Coffee / ブラックホットコーヒー — doc `bcn:dark_coffee`
+- [ ] Dense Copper Plate / 銅板 — doc `bcn:dense_copper_plate`
+- [ ] Depleted Isotope Cell / 劣化ウラン同位体セル — doc `bcn:depleted_isotope_cell`
+- [ ] Desertification / 砂漠化 — doc `bcn:desertification`
+- [ ] Diamond / ダイヤモンド — doc `bcn:diamond`
+- [ ] Diamond Drill / ダイヤモンドドリル — doc `bcn:diamond_drill`
+- [ ] Dragonblood / 竜血酒 — doc `bcn:dragonblood`
+- [ ] Dynamite / ダイナマイト — doc `bcn:dynamite`
+- [ ] Dynamite-O-Mote / 遠隔起爆装置 — doc `bcn:dynamite_o_mote`
+- [ ] EU-Reader / EUリーダー — doc `bcn:eu_reader`
+- [ ] Ejecter Upgrade / イジェクター — doc `bcn:ejecter_upgrade`
+- [ ] Electric Furnace / 電気炉 — doc `bcn:electric_furnace`
+- [ ] Electric Hoe / 電動クワ — doc `bcn:electric_hoe`
+- [ ] Electric Jetpack / 電動ジェットパック — doc `bcn:electric_jetpack`
+- [ ] Electric Treetap / 電動ツリータップ — doc `bcn:electric_treetap`
+- [ ] Electric Wrench / 電動レンチ — doc `bcn:electric_wrench`
+- [ ] Electrolyzed Water Cell / 電解水セル — doc `bcn:electrolyzed_water_cell`
+- [ ] Electrolyzer / 電解水精製装置 — doc `bcn:electrolyzer`
+- [ ] Electronic Circuit / 電子回路 — doc `bcn:electronic_circuit`
+- [ ] Empty Cell / 空のセル — doc `bcn:empty_cell`
+- [ ] Empty TFBP / 空のTFBP — doc `bcn:empty_tfbp`
+- [ ] Energy storage upgrade / エナジーストレージ — doc `bcn:energy_storage_upgrade`
+- [ ] Flatificator / 平地化 — doc `bcn:flatificator`
+- [ ] Flower / 黄の花、Tier 2 — doc `bcn:flower`
+- [ ] Food Can / 食物缶詰 — doc `bcn:food_can`
+- [ ] Frequency Transmitter / 周波数送信機 — doc `bcn:frequency_transmitter`
+- [ ] Full / フル — doc `bcn:full`
+- [ ] GrowStone Dusts / グロウストーンの粉 — doc `bcn:growstone_dusts`
+- [ ] Gunpowder / 火薬 — doc `bcn:gunpowder`
+- [ ] H. Coal Cell / 液化石炭セル — doc `bcn:h_coal_cell`
+- [ ] H.Coal / 圧縮した液化石炭 — doc `bcn:h_coal`
+- [ ] Hazmat Suit / HAZMATスーツ — doc `bcn:hazmat_suit`
+- [ ] Hydrated Coal Dust / 液状化石炭 — doc `bcn:hydrated_coal_dust`
+- [ ] Hydration Cell / 保水剤セル — doc `bcn:hydration_cell`
+- [ ] Induction Furnace / 誘導加熱炉 — doc `bcn:induction_furnace`
+- [ ] Industrial Credit / コイン — doc `bcn:industrial_credit`
+- [ ] IndustrialTNT / 工業用TNT — doc `bcn:industrialtnt`
+- [ ] Inslation Cutter / カッター — doc `bcn:inslation_cutter`
+- [ ] Integrated Heat Disperser / ヒートディスペンサー — doc `bcn:integrated_heat_disperser`
+- [ ] Integrated Reactor Plating / リアクタープレート — doc `bcn:integrated_reactor_plating`
+- [ ] Iridium Ore / イリジウム鉱石 — doc `bcn:iridium_ore`
+- [ ] Iridium Plate / イリジウムプレート — doc `bcn:iridium_plate`
+- [ ] Iron Fence / 鉄の柵 — doc `bcn:iron_fence`
+- [ ] Iron Furnace / 鉄のかまど — doc `bcn:iron_furnace`
+- [ ] Iron Scaffold / 鉄製の足場ブロック — doc `bcn:iron_scaffold`
+- [ ] Irrigation / 灌漑 — doc `bcn:irrigation`
+- [ ] Jetpack / ジェットパック — doc `bcn:jetpack`
+- [ ] Jungle Wood / 原木（ジャングル） — doc `bcn:jungle_wood`
+- [ ] Jungle Wooden Planks / 木材（ジャングル） — doc `bcn:jungle_wooden_planks`
+- [ ] Lava Cell / 溶岩セル — doc `bcn:lava_cell`
+- [ ] Lite / 薄い — doc `bcn:lite`
+- [ ] Luminator / ルミネータ — doc `bcn:luminator`
+- [ ] Machine / マシン — doc `bcn:machine`
+- [ ] Magnetizer / 磁気発生装置 — doc `bcn:magnetizer`
+- [ ] Mass Fabricator / 物質製造機 — doc `bcn:mass_fabricator`
+- [ ] Matter / マター — doc `bcn:matter`
+- [ ] Melon / スイカ、Tier 2 — doc `bcn:melon`
+- [ ] Miner / 掘削機 — doc `bcn:miner`
+- [ ] Mining Drill / 採掘用ドリル — doc `bcn:mining_drill`
+- [ ] Mining Laser / 採掘用レーザー — doc `bcn:mining_laser`
+- [ ] Mining Pipe / 採掘用パイプ — doc `bcn:mining_pipe`
+- [ ] Mixed Metal Ingot / 合金インゴット — doc `bcn:mixed_metal_ingot`
+- [ ] Mushroom / 榎茸 — doc `bcn:mushroom`
+- [ ] Nano Saber / ナノセイバー — doc `bcn:nano_saber`
+- [ ] Nano Suits / ナノアーマー — doc `bcn:nano_suits`
+- [ ] Near-Depleted Uranium Cell / 準劣化ウランセル — doc `bcn:near_depleted_uranium_cell`
+- [ ] Nether Wart / ネザーウォート、Tier 5 — doc `bcn:nether_wart`
+- [ ] Nuke / 核爆弾 — doc `bcn:nuke`
+- [ ] OD Scanner / ODスキャナー — doc `bcn:od_scanner`
+- [ ] OV Scanner / OVスキャナー — doc `bcn:ov_scanner`
+- [ ] Obsidian / 黒曜石 — doc `bcn:obsidian`
+- [ ] Overclocker upgrade / オーバークロッカー — doc `bcn:overclocker_upgrade`
+- [ ] Painter / ペインター — doc `bcn:painter`
+- [ ] Personal Safe / 個人チェスト — doc `bcn:personal_safe`
+- [ ] Piston / ピストン — doc `bcn:piston`
+- [ ] Plantball / 植物の玉 — doc `bcn:plantball`
+- [ ] Pumpkin / カボチャ、Tier 1 — doc `bcn:pumpkin`
+- [ ] Quantum Suits / クアンタムアーマー — doc `bcn:quantum_suits`
+- [ ] Rail / 線路 — doc `bcn:rail`
+- [ ] Raw Carbon Fible / Raw Carbon Mesh — doc `bcn:raw_carbon_fible`
+- [ ] Re-Enriched Uranium Cell / 再濃縮ウランセル — doc `bcn:re_enriched_uranium_cell`
+- [ ] Reactor Chamber / チャンバー — doc `bcn:reactor_chamber`
+- [ ] Recycler / リサイクル装置 — doc `bcn:recycler`
+- [ ] Refined Uranium / 精製ウラン — doc `bcn:refined_uranium`
+- [ ] Reinforced Door / 強化ドア — doc `bcn:reinforced_door`
+- [ ] Reinforced Glass / 強化ガラス — doc `bcn:reinforced_glass`
+- [ ] Reinforced Stone / 強化石材 — doc `bcn:reinforced_stone`
+- [ ] Rose / 赤の花、Tier 2 — doc `bcn:rose`
+- [ ] Rubber Boots / ゴムブーツ — doc `bcn:rubber_boots`
+- [ ] Rubber Sheet / ラバーシート — doc `bcn:rubber_sheet`
+- [ ] Rubbertree Wood / ゴムの木 — doc `bcn:rubbertree_wood`
+- [ ] Rum / ラム、未発酵 — doc `bcn:rum`
+- [ ] Scaffold / 足場ブロック — doc `bcn:scaffold`
+- [ ] Scrap / スクラップ — doc `bcn:scrap`
+- [ ] Scrap Box / スクラップ箱 — doc `bcn:scrap_box`
+- [ ] Small Pile of Iron Dust / 小さな鉄の粉 — doc `bcn:small_pile_of_iron_dust`
+- [ ] Solar Helmet / ソーラーヘルメット — doc `bcn:solar_helmet`
+- [ ] Soup / スープ — doc `bcn:soup`
+- [ ] Static Boots / スタティックブーツ — doc `bcn:static_boots`
+- [ ] Sticky Dynamite / 粘着ダイナマイト — doc `bcn:sticky_dynamite`
+- [ ] Sticky piston / 粘着ピストン — doc `bcn:sticky_piston`
+- [ ] Stodge / 特濃の — doc `bcn:stodge`
+- [ ] Strong / 強めの — doc `bcn:strong`
+- [ ] Sugar Canes / サトウキビ、Tier 2 — doc `bcn:sugar_canes`
+- [ ] Teleporter / テレポーター — doc `bcn:teleporter`
+- [ ] Terraformer / テラフォーマー — doc `bcn:terraformer`
+- [ ] Tesla Coil / テスラコイル — doc `bcn:tesla_coil`
+- [ ] Thick / 濃厚な — doc `bcn:thick`
+- [ ] Toolbox / ツールボックス — doc `bcn:toolbox`
+- [ ] Torch / 松明 — doc `bcn:torch`
+- [ ] Trade-O-Mat / トレード-O-Mat — doc `bcn:trade_o_mat`
+- [ ] Transformer upgrade / トランスフォーマー — doc `bcn:transformer_upgrade`
+- [ ] Treetap / ツリータップ — doc `bcn:treetap`
+- [ ] Uranium / ウラニウム — doc `bcn:uranium`
+- [ ] Uranium Cell / ウランセル — doc `bcn:uranium_cell`
+- [ ] Water Cell / 水セル — doc `bcn:water_cell`
+- [ ] Watery / 水っぽい — doc `bcn:watery`
+- [ ] Weed / 雑草、Tier 0 — doc `bcn:weed`
+- [ ] Wheat / 小麦、Tier 1 — doc `bcn:wheat`
+- [ ] White / ホワイト — doc `bcn:white`
+- [ ] Youngster / 若い酒 — doc `bcn:youngster`
+- [x] BatBox / バットボックス — doc `bcn:batbox`
+- [x] Booze Barrel / 酒樽 — doc `bcn:booze_barrel`
+- [x] Canning Machine / 缶詰製造機 — doc `bcn:canner`
+- [x] Coffee Powder / コーヒーの粉 — doc `bcn:coffee_powder`
+- [x] Compressor / 圧縮機 — doc `bcn:compressor`
+- [x] Copper Cable / 銅のケーブル — doc `bcn:cable_copper`
+- [x] Cropnalyzer / 作物分析機 — doc `bcn:crop_analyzer`
+- [x] Deepslate Uranium Ore / 深層ウラン鉱石 — doc `bcn:deepslate_uranium_ore`
+- [x] Detector Cable / 検出ケーブル — doc `bcn:cable_detector`
+- [x] Extractor / 抽出機 — doc `bcn:extractor`
+- [x] Fertilizer / 肥料 — doc `bcn:fertilizer`
+- [x] Generator / 火力発電機 — doc `bcn:mj_generator`
+- [x] Geothermal Generator / 地熱発電機 — doc `bcn:generator_geothermal`
+- [x] Glass Fibre / グラスファイバー — doc `bcn:cable_glass_fiber`
+- [x] Gold Cable / 金のケーブル — doc `bcn:cable_gold`
+- [x] Grin Powder / グリンパウダー — doc `bcn:grin_powder`
+- [x] HV Cable / 高圧用のケーブル — doc `bcn:cable_hv`
+- [x] HV Transformer / 高圧変換装置 — doc `bcn:transformer_hv`
+- [x] LV Transformer / 低圧変換装置 — doc `bcn:transformer_lv`
+- [x] MFE Unit / MFEユニット — doc `bcn:mfe`
+- [x] MFS Unit / MFSユニット — doc `bcn:mfsu`
+- [x] MV Transformer / 中圧変換装置 — doc `bcn:transformer_mv`
+- [x] Macerator / 粉砕機 — doc `bcn:macerator`
+- [x] Nuclear Reactor / 原子炉 — doc `bcn:reactor`
+- [x] Solar Panel / ソーラーパネル — doc `bcn:solar_panel`
+- [x] Splitter Cable / 分割ケーブル — doc `bcn:cable_splitter`
+- [x] Stone Mug / マグカップ — doc `bcn:stone_mug`
+- [x] Tin Can / スズ製の缶 — doc `bcn:tin_can`
+- [x] Ultra-low-Current Cable / 超低圧用のケーブル — doc `bcn:cable_tin`
+- [x] Uninsulated Cable / 被覆なし銅ケーブル — doc `bcn:cable_copper`
+- [x] Uranium Ore / ウラン鉱石 — doc `bcn:uranium_ore`
+- [x] Water Mill / 水力発電機 — doc `bcn:generator_water`
+- [x] Weed-EX / 除草スプレー — doc `bcn:weed_ex`
+- [x] Wind Mill / 風力発電機 — doc `bcn:generator_wind`
+- [x] Wrench / レンチ — doc `bcn:wrench`
+- [~] BatPack / バットパック — doc `bcn:batpack` (登録済み・レシピ/ルート未整備)
+- [~] Coal Chunk / 石炭の塊 — doc `bcn:coal_chunk` (登録済み・レシピ/ルート未整備)
+- [~] Copper Dust / 銅の粉 — doc `bcn:copper_dust` (登録済み・レシピ/ルート未整備)
+- [~] Energy Crystal / エナジークリスタル — doc `bcn:energy_crystal` (登録済み・レシピ/ルート未整備)
+- [~] Fuel Can / 空の燃料缶 — doc `bcn:fuel_can` (登録済み・レシピ/ルート未整備)
+- [~] Fuel Can_Filled / 燃料缶 — doc `bcn:fuel_can_filled` -> 実装 `bcn:fuel_can` (登録済み・レシピ/ルート未整備)
+- [~] Gold Dust / 金の粉 — doc `bcn:gold_dust` (登録済み・レシピ/ルート未整備)
+- [~] Hops / ホップ — doc `bcn:hops` (登録済み・レシピ/ルート未整備)
+- [~] Iron Dust / 鉄の粉 — doc `bcn:iron_dust` (登録済み・レシピ/ルート未整備)
+- [~] LapPack / ラップパック — doc `bcn:lappack` (登録済み・レシピ/ルート未整備)
+- [~] Lapotron Crystal / ラポトロンクリスタル — doc `bcn:lapotron_crystal` (登録済み・レシピ/ルート未整備)
+- [~] RE Battery / 充電式電池 — doc `bcn:re_battery` (登録済み・レシピ/ルート未整備)
+- [~] Raw Uranium / ウラン原石 — doc `bcn:raw_uranium` (登録済み・レシピ/ルート未整備)
+- [~] Refined Iron / 精錬鉄 — doc `bcn:steel_ingot` (登録済み・レシピ/ルート未整備)
+- [~] Rubber / ゴム — doc `bcn:rubber` (登録済み・レシピ/ルート未整備)
+- [~] SU Battery / 使い捨て電池 — doc `bcn:su_battery` (登録済み・レシピ/ルート未整備)
+- [~] Tin Dust / 錫の粉 — doc `bcn:tin_dust` (登録済み・レシピ/ルート未整備)
+- [~] Uranium Ingot / ウランインゴット — doc `bcn:uranium_ingot` (登録済み・レシピ/ルート未整備)
+
+## 3. Project:Red / RedPower 系 (160 件)
+
+- [ ] AND Cell / AND素子 — doc `bcn:and_cell`
+- [ ] Athame / アサメ — doc `bcn:athame`
+- [ ] Basalt Brick / 玄武岩レンガ — doc `bcn:basalt_brick`
+- [ ] Block Breaker / ブロック粉砕器、ブロックブレイカー — doc `bcn:block_breaker`
+- [ ] Blue Alloy Wire / 青合金ワイヤー — doc `bcn:blue_alloy_wire`
+- [ ] Blue-Doped Wafer / ブルーウェハー — doc `bcn:blue_doped_wafer`
+- [ ] Blulectric Furnace / 青電力かまど — doc `bcn:blulectric_furnace`
+- [ ] Blulectric Motor / 青電力モーター — doc `bcn:blulectric_motor`
+- [ ] Blulectric Transformer / 変圧器、トランスフォーマー — doc `bcn:blulectric_transformer`
+- [ ] Buffer / 緩衝器、バッファー — doc `bcn:buffer`
+- [ ] Buffer Cell / 連動交差素子 — doc `bcn:buffer_cell`
+- [ ] Bus Converter / コンバータバス — doc `bcn:bus_converter`
+- [ ] Bus Input Panel / 挿入パネルバス — doc `bcn:bus_input_panel`
+- [ ] Bus Randomizer / 乱数バス — doc `bcn:bus_randomizer`
+- [ ] Bus Transceiver / トランシーババス — doc `bcn:bus_transceiver`
+- [ ] Cage Lamp / LEDケージ照明 — doc `bcn:cage_lamp`
+- [ ] Charging Bench / チャージングベンチ — doc `bcn:charging_bench`
+- [ ] Comparator / コンパレータ回路 — doc `bcn:comparator`
+- [ ] Copper Ingot / 銅インゴット — doc `bcn:copper_ingot`
+- [ ] Counter / カウンタ回路 — doc `bcn:counter`
+- [ ] Deployer / アイテム差配器、デプロイヤー — doc `bcn:deployer`
+- [ ] Deviating Lily Seeds / 百合の花の種 — doc `bcn:deviating_lily_seeds`
+- [ ] Ejector / 排出器、イジェクター — doc `bcn:ejector`
+- [ ] Fallout Light / FO.LED飾り照明 — doc `bcn:fallout_light`
+- [ ] Filter / 選別配送器、フィルター — doc `bcn:filter`
+- [ ] Fine Copper Wire / 銅細線 — doc `bcn:fine_copper_wire`
+- [ ] Fine Iron Wire / 鉄細線 — doc `bcn:fine_iron_wire`
+- [ ] Fixture / LED飾り照明 — doc `bcn:fixture`
+- [ ] Framed Bundled Cable / ジャケットケーブル — doc `bcn:framed_bundled_cable`
+- [ ] Framed Insulated Wire / ジャケット絶縁ワイヤー — doc `bcn:framed_insulated_wire`
+- [ ] Framed Red Alloy Wire / ジャケットワイヤー — doc `bcn:framed_red_alloy_wire`
+- [ ] Green Sapphire / グリーンサファイア — doc `bcn:green_sapphire`
+- [ ] Green Sapphire Ore / グリーンサファイア鉱石 — doc `bcn:green_sapphire_ore`
+- [ ] Green Sapphire Tools / グリーンサファイアツール各種 — doc `bcn:green_sapphire_tools`
+- [ ] Hollow Cover / Hollow Panel — doc `bcn:hollow_cover`
+- [ ] Igniter / 着火装置、イグナイター — doc `bcn:igniter`
+- [ ] Illumar Button / LED照明ボタン — doc `bcn:illumar_button`
+- [ ] Illumar Feedback Button / FB.LED照明ボタン — doc `bcn:illumar_feedback_button`
+- [ ] Invert Cell / 反転交差素子 — doc `bcn:invert_cell`
+- [ ] Inverted Cage Lamp / 反転LEDケージ照明 — doc `bcn:inverted_cage_lamp`
+- [ ] Inverted Fallout Light / 反転FO.LED飾り照明 — doc `bcn:inverted_fallout_light`
+- [ ] Inverted Fixture / 反転LED飾り照明 — doc `bcn:inverted_fixture`
+- [ ] Inverted Lamp / 反転LED照明ブロック — doc `bcn:inverted_lamp`
+- [ ] Inverted Lantern / 反転LEDランタン — doc `bcn:inverted_lantern`
+- [ ] Item Detector / アイテム検知器、アイテムディテクター — doc `bcn:item_detector`
+- [ ] Jacketed Bluewire / ジャケット青合金ワイヤー — doc `bcn:jacketed_bluewire`
+- [ ] Kinetic Generator / 動力発電機、キネティックジェネレータ — doc `bcn:kinetic_generator`
+- [ ] Lamp / LED照明ブロック — doc `bcn:lamp`
+- [ ] Lantern / LEDランタン — doc `bcn:lantern`
+- [ ] Light Sensor / 光センサー — doc `bcn:light_sensor`
+- [ ] Manager / 管理器、マネージャー — doc `bcn:manager`
+- [ ] Marble Brick / 大理石レンガ — doc `bcn:marble_brick`
+- [ ] Multiplexer / マルチプレクサ回路 — doc `bcn:multiplexer`
+- [ ] Nikolite Ore / ニコライト鉱石 — doc `bcn:nikolite_ore`
+- [ ] Null Cell / 交差素子 — doc `bcn:null_cell`
+- [ ] Pneumatic Tube / 気送管、ニューマティックチューブ — doc `bcn:pneumatic_tube`
+- [ ] Pulse Former / パルス回路 — doc `bcn:pulse_former`
+- [ ] Rain Sensor / 雨センサー — doc `bcn:rain_sensor`
+- [ ] Randomizer / 乱数回路 — doc `bcn:randomizer`
+- [ ] Red Alloy Wire / 赤合金ワイヤー — doc `bcn:red_alloy_wire`
+- [ ] Red-Doped Wafer / レッドウェハー — doc `bcn:red_doped_wafer`
+- [ ] Redstone Sequencer / シーケンス回路 — doc `bcn:redstone_sequencer`
+- [ ] Redstone Timer / タイマー回路 — doc `bcn:redstone_timer`
+- [ ] Redstone Tube Frame / RSチューブ内蔵フレーム — doc `bcn:redstone_tube_frame`
+- [ ] Regulator / 調整器、レギュレーター — doc `bcn:regulator`
+- [ ] Relay / 中継器、リレー — doc `bcn:relay`
+- [ ] Repeater / リピーター回路 — doc `bcn:repeater`
+- [ ] Restriction Tube / 制限チューブ、リストリクションチューブ — doc `bcn:restriction_tube`
+- [ ] Retriever / 取寄器、リトリーバー — doc `bcn:retriever`
+- [ ] Ruby Tools / ルビーツール各種 — doc `bcn:ruby_tools`
+- [ ] Sapphire Tools / サファイアツール各種 — doc `bcn:sapphire_tools`
+- [ ] Sickcle / 草刈り鎌 — doc `bcn:sickcle`
+- [ ] Silicon Wafer / シリコンウェハー — doc `bcn:silicon_wafer`
+- [ ] Sonic Screwdriver / 電動ドライバー — doc `bcn:sonic_screwdriver`
+- [ ] Sorting Machine / 分類器、ソーティングマシン — doc `bcn:sorting_machine`
+- [ ] Sortron / 電子分類器、ソートロン — doc `bcn:sortron`
+- [ ] Stacking Latch / データ素子 — doc `bcn:stacking_latch`
+- [ ] State Cell / State Cell回路 — doc `bcn:state_cell`
+- [ ] Stone Bundle / ケーブル束基板 — doc `bcn:stone_bundle`
+- [ ] Stone Redwire / ワイヤー基板 — doc `bcn:stone_redwire`
+- [ ] Stone Rod / 石の棒 — doc `bcn:stone_rod`
+- [ ] Stone Saw / 石ノコ — doc `bcn:stone_saw`
+- [ ] Stone Wafer / ストーンウェハー — doc `bcn:stone_wafer`
+- [ ] Stone Wire / 導線基板 — doc `bcn:stone_wire`
+- [ ] Support Frame / フレーム — doc `bcn:support_frame`
+- [ ] Synchronizer / 同期回路 — doc `bcn:synchronizer`
+- [ ] Thermopile / 温度差発電器、サーモパイル — doc `bcn:thermopile`
+- [ ] Transparent Latch / D Latch回路 — doc `bcn:transparent_latch`
+- [ ] Transposer / 配送器、トランスポーザー — doc `bcn:transposer`
+- [ ] Tube Frame / チューブ内蔵フレーム — doc `bcn:tube_frame`
+- [ ] Wooden Wind Turbine / 風力タービン — doc `bcn:wooden_wind_turbine`
+- [ ] Wooden Windmill / 風車 — doc `bcn:wooden_windmill`
+- [ ] Wool Card / 紡毛カード — doc `bcn:wool_card`
+- [ ] 再染色 / 絶縁ワイヤー — doc `bcn:item`
+- [x] AND Gate / ANDゲート — doc `bcn:gate_and`
+- [x] BT Battery / 青電力電池、BTバッテリー — doc `bcn:bt_battery`
+- [x] BatteryBox / 蓄電器、バッテリーボックス — doc `bcn:bt_battery_box`
+- [x] Blue Alloy Ingot / 青合金インゴット — doc `bcn:electrotine_ingot`
+- [x] Blulectric Alloy Furnace / 青電力合金かまど — doc `bcn:alloy_smelter`
+- [x] Buffer Gate / Bufferゲート — doc `bcn:gate_buffer`
+- [x] Copper Coil / 銅製のコイル — doc `bcn:copper_coil`
+- [x] Copper Ore / 銅鉱石 — doc `bcn:copper_ore`
+- [x] Diamond Drawplate / 絞り板 — doc `bcn:draw_plate`
+- [x] Diamond Saw / ダイヤノコ — doc `bcn:diamond_handsaw`
+- [x] Draw Plate / 絞り板 — doc `bcn:draw_plate`
+- [x] Electotine Iron Compound / 青合金化合物 — doc `bcn:electrotine_iron_comp`
+- [x] Electro Silicon / ブルーウェハー — doc `bcn:electro_silicon`
+- [x] Electrotine Alloy Ingot / 青合金インゴット — doc `bcn:electrotine_ingot`
+- [x] Electrotine Silicon Compound / ブルーシリコン化合物 — doc `bcn:electrotine_silicon_comp`
+- [x] Energized Silicon / 不純物入りシリコンウェハー — doc `bcn:energized_silicon`
+- [x] Energized Silicon Chip / 不純物入りシリコンチップ基板 — doc `bcn:energized_silicon_chip`
+- [x] Frame Motor / モーター — doc `bcn:frame_motor`
+- [x] Gem Handsaws / 宝石製の手ノコ — doc `bcn:gem_handsaws` -> 実装 `bcn:ruby_handsaw` (宝石ノコ 3 種 (ruby/sapphire/peridot) として実装)
+- [x] Glowing Silicon Compound / 不純物シリコン化合物 — doc `bcn:glow_silicon_comp`
+- [x] Gold Coil / 金製のコイル — doc `bcn:gold_coil`
+- [x] Infused Silicon / レッドウェハー — doc `bcn:infused_silicon`
+- [x] Iron Coil / 鉄製のコイル — doc `bcn:iron_coil`
+- [x] Iron Saw / 鉄ノコ — doc `bcn:handsaw`
+- [x] Marble / 大理石 — doc `bcn:marble`
+- [x] Motor / モーター — doc `bcn:motor`
+- [x] Multimeter / 検流計 — doc `bcn:multimeter`
+- [x] NAND Gate / NANDゲート — doc `bcn:gate_nand`
+- [x] NOR Gate / NORゲート — doc `bcn:gate_nor`
+- [x] NOT Gate / NOTゲート — doc `bcn:gate_not`
+- [x] OR Gate / ORゲート — doc `bcn:gate_or`
+- [x] Plate Assembly / アセンブリ基板 — doc `bcn:plate_assembly`
+- [x] Pointer / 指針基板 — doc `bcn:pointer`
+- [x] RS Latch / RS NOR Latch回路 — doc `bcn:gate_rs_latch`
+- [x] Red Alloy Ingot / 赤合金インゴット — doc `bcn:red_ingot`
+- [x] Red Iron Compound / 赤合金化合物 — doc `bcn:red_iron_comp`
+- [x] Red Silicon Compound / レッドシリコン化合物 — doc `bcn:red_silicon_comp`
+- [x] Ruby Ore / ルビー鉱石 — doc `bcn:ruby_ore`
+- [x] Sail / 帆 — doc `bcn:sail`
+- [x] Sandy Coal Compound / 砂石炭化合物 — doc `bcn:sand_coal_comp`
+- [x] Sapphire Ore / サファイア鉱石 — doc `bcn:sapphire_ore`
+- [x] Screw Driver / ドライバー — doc `bcn:screwdriver`
+- [x] Silicon Boule / 高純度シリコン — doc `bcn:boule`
+- [x] Silicon Chip / シリコンチップ基板 — doc `bcn:silicon_chip`
+- [x] Silver Ore / 銀鉱石 — doc `bcn:silver_ore`
+- [x] Solar Panel / ソーラーパネル — doc `bcn:solar_panel`
+- [x] Stone Anode / 陽極基板 — doc `bcn:anode`
+- [x] Stone Cathode / 陰極基板 — doc `bcn:cathode`
+- [x] Tin Ore / 錫鉱石 — doc `bcn:tin_ore`
+- [x] Toggle Latch / Toggle Latch回路 — doc `bcn:gate_t_latch`
+- [x] Voltmeter / 検流計、ボルトメーター — doc `bcn:multimeter`
+- [x] Wooden Sail / 帆 — doc `bcn:sail`
+- [x] Woven Cloth / 帆布 — doc `bcn:woven_cloth`
+- [x] XNOR Gate / XNORゲート — doc `bcn:gate_xnor`
+- [x] XOR Gate / XORゲート — doc `bcn:gate_xor`
+- [~] Insulated Wire / 絶縁ワイヤー — doc `bcn:insulated_wire` -> 実装 `bcn:insulated_wire_` (16 色として実装)
+- [~] Microblock / マイクロブロック — doc `bcn:microblock` (登録済み・レシピ/ルート未整備)
+- [~] Nikolite / ニコライトパウダー — doc `bcn:electrotine_dust` (登録済み・レシピ/ルート未整備)
+- [~] Peridot / ペリドット — doc `bcn:peridot` (登録済み・レシピ/ルート未整備)
+- [~] Raw Silver / 銀原石 — doc `bcn:raw_silver` (登録済み・レシピ/ルート未整備)
+- [~] Raw Tin / 錫原石 — doc `bcn:raw_tin` (登録済み・レシピ/ルート未整備)
+- [~] Ruby / ルビー — doc `bcn:ruby` (登録済み・レシピ/ルート未整備)
+- [~] Sapphire / サファイヤ — doc `bcn:sapphire` (登録済み・レシピ/ルート未整備)
+- [~] Silicon / シリコンウェハー — doc `bcn:silicon` (登録済み・レシピ/ルート未整備)
+- [~] Silver Ingot / 銀インゴット — doc `bcn:silver_ingot` (登録済み・レシピ/ルート未整備)
+- [~] Tin Ingot / 錫インゴット — doc `bcn:tin_ingot` (登録済み・レシピ/ルート未整備)
+
+## 4. LogisticsPipes (73 件)
+
+- [ ] Advanced Extractor module / 抽出モジュール改 — doc `bcn:advanced_extractor_module`
+- [ ] Advanced Satellite Upgrade / 発展型加工補佐チップ — doc `bcn:advanced_satellite_upgrade`
+- [ ] Apiary Refiller module / 蜂再補充モジュール — doc `bcn:apiary_refiller_module`
+- [ ] Bee Analyzer Logistics Pipe / 蜂鑑定パイプ — doc `bcn:bee_analyzer_logistics_pipe`
+- [ ] Bee Analyzer module / 蜂鑑定モジュール — doc `bcn:bee_analyzer_module`
+- [ ] BeeSink Logistics Pipe / 蜂回収パイプ — doc `bcn:beesink_logistics_pipe`
+- [ ] BeeSink module / 蜂回収モジュール — doc `bcn:beesink_module`
+- [ ] Crafting Byproduct Extracting Upgrade / 加工副産物排出チップ — doc `bcn:crafting_byproduct_extracting_upgrade`
+- [ ] Crafting Sign Creator / サインクリエイター — doc `bcn:crafting_sign_creator`
+- [ ] Creative Tab Based ItemSink module / クリエイティブタブ指定回収モジュール — doc `bcn:creative_tab_based_itemsink_module`
+- [ ] Drone Terminus module / Drone終端モジュール — doc `bcn:drone_terminus_module`
+- [ ] Electric Buffer module / 充電緩衝モジュール — doc `bcn:electric_buffer_module`
+- [ ] Electric Manage module / 充電管理モジュール — doc `bcn:electric_manage_module`
+- [ ] Enchantment Sink module / エンチャント回収モジュール — doc `bcn:enchantment_sink_module`
+- [ ] Fluid Crafting Upgrade / 液体加工補佐チップ — doc `bcn:fluid_crafting_upgrade`
+- [ ] Fuzzy Upgrade / ファジーチップ — doc `bcn:fuzzy_upgrade`
+- [ ] Item Speed Upgrade / 速度加速チップ — doc `bcn:item_speed_upgrade`
+- [ ] Logistic Security Station / セキュリティステーション — doc `bcn:logistic_security_station`
+- [ ] Logistics Crafting Table / ロジスティクス作業台 — doc `bcn:logistics_crafting_table`
+- [ ] Logistics Disk / リクエストディスク — doc `bcn:logistics_disk`
+- [ ] Logistics EU Power Provider / EU変換機 — doc `bcn:logistics_eu_power_provider`
+- [ ] Logistics Firewall Pipe / ファイアーウォールパイプ — doc `bcn:logistics_firewall_pipe`
+- [ ] Logistics Fuzzy Crafting Table / ファジーロジスティクス作業台 — doc `bcn:logistics_fuzzy_crafting_table`
+- [ ] Logistics Inventory System Connector / コネクタパイプ — doc `bcn:logistics_inventory_system_connector`
+- [ ] Logistics Liquid Basic Pipe / 液体基本パイプ — doc `bcn:logistics_liquid_basic_pipe`
+- [ ] Logistics Liquid Connector Pipe / 液体接続パイプ — doc `bcn:logistics_liquid_connector_pipe`
+- [ ] Logistics Liquid Extractor Pipe / 液体抽出パイプ — doc `bcn:logistics_liquid_extractor_pipe`
+- [ ] Logistics Liquid Insertion Pipe / 液体挿入パイプ — doc `bcn:logistics_liquid_insertion_pipe`
+- [ ] Logistics Liquid Provider Pipe / 液体供給パイプ — doc `bcn:logistics_liquid_provider_pipe`
+- [ ] Logistics Liquid Request Pipe / 液体要求パイプ — doc `bcn:logistics_liquid_request_pipe`
+- [ ] Logistics Liquid Satellite Pipe / 液体補佐パイプ — doc `bcn:logistics_liquid_satellite_pipe`
+- [ ] Logistics Pipe Controller / パイプコントローラー — doc `bcn:logistics_pipe_controller`
+- [ ] Logistics Power Junction / LP変換機 — doc `bcn:logistics_power_junction`
+- [ ] Logistics RF Power Provider / RF変換機 — doc `bcn:logistics_rf_power_provider`
+- [ ] Logistics Request Table / 要求作業台 — doc `bcn:logistics_request_table`
+- [ ] Logistics System Destination Pipe / 出口パイプ — doc `bcn:logistics_system_destination_pipe`
+- [ ] Logistics System Entrance Pipe / 入口パイプ — doc `bcn:logistics_system_entrance_pipe`
+- [ ] Mod Based ItemSink module / MOD指定回収モジュール — doc `bcn:mod_based_itemsink_module`
+- [ ] Network monitor / ネットワークモニター — doc `bcn:network_monitor`
+- [ ] OreDict ItemSink module / 鉱石辞書回収モジュール — doc `bcn:oredict_itemsink_module`
+- [ ] Placement Rules Upgrade / 補給配置規則チップ — doc `bcn:placement_rules_upgrade`
+- [ ] Reset Module / モジュールの初期化 — doc `bcn:reset_module`
+- [ ] Reset Pipe / パイプの初期化 — doc `bcn:reset_pipe`
+- [ ] Satellite Logistics Pipe / 加工補佐パイプ — doc `bcn:satellite_logistics_pipe`
+- [ ] Sneaky Combination Upgrade / 搬入偽装組み合わせチップ — doc `bcn:sneaky_combination_upgrade`
+- [ ] Thaumic AspectSink module / 相指定回収モジュール — doc `bcn:thaumic_aspectsink_module`
+- [ ] Unrouted Transport Pipe / 不定経路輸送パイプ — doc `bcn:unrouted_transport_pipe`
+- [ ] Upgrade Manager / アップグレーダー — doc `bcn:upgrade_manager`
+- [x] Active Supplier module / 積極補給モジュール — doc `bcn:module_active_supplier`
+- [x] Basic Logistics Pipe / 基本パイプ — doc `bcn:pipe_basic_logistics`
+- [x] Blank module / ブランクモジュール — doc `bcn:module_blank`
+- [x] Crafting Logistics Pipe / 加工パイプ — doc `bcn:pipe_crafting`
+- [x] Crafting module / 加工モジュール — doc `bcn:module_crafting`
+- [x] Extractor module / 抽出モジュール — doc `bcn:module_extractor`
+- [x] ItemSink module / 回収モジュール — doc `bcn:module_item_sink`
+- [x] Logistics Fluid Supplier / 液体補給パイプ — doc `bcn:pipe_liquid_supplier`
+- [x] Passive Supplier module / 消極補給モジュール — doc `bcn:module_passive_supplier`
+- [x] Polymorphic ItemSink module / 読取回収モジュール — doc `bcn:module_polymorphic`
+- [x] Provider Logistics Pipe / 供給パイプ — doc `bcn:pipe_provider`
+- [x] Provider module / 供給モジュール — doc `bcn:module_provider`
+- [x] QuickSort module / 高速分別モジュール — doc `bcn:module_quick_sort`
+- [x] Remote Orderer / リモートオーダー — doc `bcn:remote_orderer`
+- [x] Remote Orderer Logistics Pipe / 遠隔要求パイプ — doc `bcn:remote_orderer`
+- [x] Request Logistics Pipe / 要求パイプ — doc `bcn:pipe_request`
+- [x] Soldering Station / 溶接作業台 — doc `bcn:soldering_station`
+- [x] Supplier Logistics Pipe / 補給パイプ — doc `bcn:pipe_supplier`
+- [x] Terminus ItemSink module / 終端回収モジュール — doc `bcn:module_terminus`
+- [~] Logistics HUD Bow / 眼鏡のツル — doc `bcn:hud_bow` (登録済み・レシピ/ルート未整備)
+- [~] Logistics HUD Glass / 眼鏡のレンズ — doc `bcn:hud_glass` (登録済み・レシピ/ルート未整備)
+- [~] Logistics HUD Glasses / ロジスティクス眼鏡 — doc `bcn:hud_glasses` (登録済み・レシピ/ルート未整備)
+- [~] Logistics HUD Nose / 眼鏡のブリッジ — doc `bcn:hud_nose` (登録済み・レシピ/ルート未整備)
+- [~] Logistics Item Card / 周波数カード — doc `bcn:item_card` (登録済み・レシピ/ルート未整備)
+- [~] Nano Hopper / ナノ漏斗 — doc `bcn:nano_hopper` (登録済み・レシピ/ルート未整備)
+
+## 5. BCN 独自 (5 件)
+
+- [x] Cannon / キャノン砲 — doc `bcn:cannon`
+- [x] MJ Source / MJ Consumer — doc `bcn:mj_source`
+- [x] Planter / 自動栽培機 — doc `bcn:planter`
+- [x] Trebuchet / トレビュシェット — doc `bcn:trebuchet`
+- [~] Engine Frame / エンジン筐体 — doc `bcn:engine_frame` (登録済み・レシピ/ルート未整備)
+
+## 6. 実装済み・doc 未記載 (62 件)
+
+コードに登録されているが TECH_*.md に項目が無いもの. 追補が必要:
+
+- [x] `bcn:battery_box`
+- [~] `bcn:bronze_ingot`
+- [x] `bcn:bundled_cable`
+- [x] `bcn:bundled_plate`
+- [x] `bcn:cable_gold_2x`
+- [x] `bcn:cable_gold_4x`
+- [x] `bcn:cable_hv_2x`
+- [x] `bcn:cable_hv_4x`
+- [~] `bcn:canned_food`
+- [x] `bcn:cannonball` (砲弾)
+- [~] `bcn:coffee_beans`
+- [x] `bcn:conductive_plate`
+- [~] `bcn:crop_seed_bag`
+- [x] `bcn:crop_stick`
+- [x] `bcn:deepslate_copper_ore`
+- [x] `bcn:deepslate_electrotine_ore`
+- [x] `bcn:deepslate_peridot_ore`
+- [x] `bcn:deepslate_ruby_ore`
+- [x] `bcn:deepslate_sapphire_ore`
+- [x] `bcn:deepslate_silver_ore`
+- [x] `bcn:deepslate_tin_ore`
+- [x] `bcn:electrotine_ore`
+- [x] `bcn:frame`
+- [~] `bcn:fuel`
+- [~] `bcn:gate_diamond_or`
+- [~] `bcn:gate_emerald_or`
+- [~] `bcn:gate_gold_or`
+- [x] `bcn:gate_iron_or`
+- [~] `bcn:gate_quartz_or`
+- [x] `bcn:generator_solar` (ソーラー発電機)
+- [x] `bcn:hydrated_coal`
+- [x] `bcn:ic_gate`
+- [x] `bcn:mj_consumer` (MJ デバッグ負荷)
+- [x] `bcn:oil_spring`
+- [x] `bcn:paintbrush_black`
+- [x] `bcn:paintbrush_blue`
+- [x] `bcn:paintbrush_brown`
+- [x] `bcn:paintbrush_cyan`
+- [x] `bcn:paintbrush_gray`
+- [x] `bcn:paintbrush_green`
+- [x] `bcn:paintbrush_light_blue`
+- [x] `bcn:paintbrush_light_gray`
+- [x] `bcn:paintbrush_lime`
+- [x] `bcn:paintbrush_magenta`
+- [x] `bcn:paintbrush_orange`
+- [x] `bcn:paintbrush_pink`
+- [x] `bcn:paintbrush_purple`
+- [x] `bcn:paintbrush_red`
+- [x] `bcn:paintbrush_white`
+- [x] `bcn:paintbrush_yellow`
+- [x] `bcn:peridot_handsaw`
+- [x] `bcn:peridot_ore`
+- [x] `bcn:pipe_chassis_mk1` (シャーシパイプ Mk1)
+- [x] `bcn:pipe_chassis_mk2` (シャーシパイプ Mk2)
+- [x] `bcn:pipe_chassis_mk3` (シャーシパイプ Mk3)
+- [x] `bcn:pipe_chassis_mk4` (シャーシパイプ Mk4)
+- [x] `bcn:pipe_chassis_mk5` (シャーシパイプ Mk5)
+- [x] `bcn:plate`
+- [x] `bcn:redwire`
+- [x] `bcn:sapphire_handsaw`
+- [x] `bcn:siege_shot` (投石器弾)
+- [x] `bcn:wired_plate`
+
+## 7. doc 内で New ID が未記載・不正なエントリ
+
+- TECH_ORES.md:1343 Deepslate Ores / 深層鉱石各種 / PR
+- `bcn:item` / `bcn:lite` / `bcn:dark` / `bcn:full` — ワイヤー太さ・再染色の記述が ID として混入 (doc 側の記入ミス)
+
+## 8. 設計上の未決・既知ギャップ
+
+- [!] IC2 `Electronic Circuit` / `Advanced Circuit` / `Machine Block` が未登録. 多数レシピの前提部品のため優先度高
+- [!] Forestry 依存レシピ (Propolis/Pollen/Liquid Honey を要求する LP モジュール 4 種) — Forestry 未導入のため代替素材か削除が必要
+- [!] LP 動力経路 — `logistics_power_junction` は実装なし. `battery_box` を MJ 蓄電兼 LP ネットワーク電源として使う方針で統一するか要決定
+- [~] アイテム輸送パイプは `item_pipe` 単一実装 (0.1 block/tick・分岐ランダム・宛先ルート計算あり). 各材質パイプの機能差分は未実装

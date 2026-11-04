@@ -7,7 +7,7 @@
 ### Wooden Transport Pipe / 木の輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Wooden Transport Pipe / 日本語: 木の輸送パイプ / Origin: `-` / New: `bcn:wooden_transport_pipe`
+* 名称: Wooden Transport Pipe / 日本語: 木の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Wooden Planks` x2 -> `Wooden Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 搬出パイプ. 使用時には木エンジン必須. 入力がある度に、隣接した"内部にアイテム置き場を有するブロック"から アイテムを1個吸い出して、パイプラインに乗せる作用を持つ. レンチで右クリックすると、搬出口の切り替えが可能.
@@ -19,7 +19,7 @@
 ### Cobblestone Transport Pipe / 丸石の輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Cobblestone Transport Pipe / 日本語: 丸石の輸送パイプ / Origin: `-` / New: `bcn:cobblestone_transport_pipe`
+* 名称: Cobblestone Transport Pipe / 日本語: 丸石の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Cobblestone` x2 -> `Cobblestone Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ノーマルパイプその1. これといって特別な効果を持たない. 焼石パイプとは互いに連結せず、使い分けると複雑な配管が可能.
@@ -31,7 +31,7 @@
 ### Stone Transport Pipe / 焼石の輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Stone Transport Pipe / 日本語: 焼石の輸送パイプ / Origin: `-` / New: `bcn:stone_transport_pipe`
+* 名称: Stone Transport Pipe / 日本語: 焼石の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Stone` x2 -> `Stone Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ノーマルパイプその2. 少しだけ速度保持効果が上. 金パイプで加速されたアイテムの速度を、丸石パイプの2倍の距離保つ. が、それでも金パイプから16ブロック進んだ所で減速が開始、 徐々に速度が落ちていき、60ブロック進んだ所で完全に元の速度に戻る.
@@ -43,7 +43,7 @@
 ### Sandstone Transport Pipe / 砂岩の輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Sandstone Transport Pipe / 日本語: 砂岩の輸送パイプ / Origin: `-` / New: `bcn:sandstone_transport_pipe`
+* 名称: Sandstone Transport Pipe / 日本語: 砂岩の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Sandstone` x2 -> `Sandstone Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ノーマルパイプその3. 加速保持性能は丸石パイプと同等. アイテムパイプとだけ連結し、それ以外とは一切連結しないパイプ. 隣のチェストやかまどにパイプを繋げたくない時に使用するが、 アイテムパイプ全種と結合してしまうため、複雑な配管には向かない.
@@ -55,7 +55,7 @@
 ### Iron Transport Pipe / 鉄の輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Iron Transport Pipe / 日本語: 鉄の輸送パイプ / Origin: `-` / New: `bcn:iron_transport_pipe`
+* 名称: Iron Transport Pipe / 日本語: 鉄の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Iron Ingot` x2 -> `Iron Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 一方通行パイプ. 搬送ラインの分岐点ないし合流点で、多方向から入ってきたアイテムを 一つの方向にだけ送り出す作用を持つ. 設置時に覆いが無いのが出口側で、覆いの掛かった残り全てが入口側. レンチで右クリックする毎に、覆いの掛かっていない側の向きを変わる. また、レッドストーン入力すると搬出方向が切り替わる. これによって複雑なパイプラインが構築できる.
@@ -67,7 +67,7 @@
 ### Golden Transport Pipe / 金の輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Golden Transport Pipe / 日本語: 金の輸送パイプ / Origin: `-` / New: `bcn:golden_transport_pipe`
+* 名称: Golden Transport Pipe / 日本語: 金の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Gold Ingot` x2 -> `Golden Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 加速パイプ. 通過アイテムの搬送速度を加速する. ただしある程度進むと徐々に減速、やがて元に戻ってしまうので、 高速を維持させたい場合は一定間隔で金パイプを設置する必要がある. v3.2.0以降はレッドストーン入力不要、通過アイテムを常に加速させる. また最遅から最速まで加速させるには3個並べたのを通す必要がある.
@@ -79,7 +79,7 @@
 ### Obsidian Transport Pipe / 黒曜石の輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Obsidian Transport Pipe / 日本語: 黒曜石の輸送パイプ / Origin: `-` / New: `bcn:obsidian_transport_pipe`
+* 名称: Obsidian Transport Pipe / 日本語: 黒曜石の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Obsidian` x2 -> `Obsidian Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 吸引パイプ. 地面に落ちているアイテムを吸引し、搬送ラインに乗せる作用を持つ. 通常状態でも、設置マスに落ちてきたドロップアイテムは吸引する. 木エンジンの入力を受ける毎、僅かに吸引効果がアップ(範囲+1) 石＆鉄エンジンから入力を受けると、大幅に吸引効果アップ(範囲+4)
@@ -91,7 +91,7 @@
 ### Emerald Transport Pipe / エメラルドの輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Emerald Transport Pipe / 日本語: エメラルドの輸送パイプ / Origin: `-` / New: `bcn:emerald_transport_pipe`
+* 名称: Emerald Transport Pipe / 日本語: エメラルドの輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Emerald` x2 -> `Emerald Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 通常の木パイプにダイヤパイプのフィルター機能を足したようなパイプ. 右クリックで専用のGUIを開く事ができ、Filter欄に置いたアイテムのみを、 通常木パイプ同様、対象チェストの左上から順に搬出していく. Filter欄には9種類までアイテムを置く事が可能.
@@ -103,7 +103,7 @@
 ### Diamond Transport Pipe / ダイヤモンドの輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Diamond Transport Pipe / 日本語: ダイヤモンドの輸送パイプ / Origin: `-` / New: `bcn:diamond_transport_pipe`
+* 名称: Diamond Transport Pipe / 日本語: ダイヤモンドの輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Diamond` x2 -> `Diamond Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 仕分けパイプ. 他のパイプに接して置くと、接合部位の色が全六色のどれかに変わる. 設置後のパイプを右クリックすると、色分けされた特殊なGUIが開く. あらかじめここで仕分けしたいブロックを指定して置くと、 通過アイテムが対応する色側出口へとそれぞれ自動で仕分けされる. アイテム未指定の色側出口には、指定外の全アイテムが流される.
@@ -115,7 +115,7 @@
 ### Void Transport Pipe / 虚空の輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Void Transport Pipe / 日本語: 虚空の輸送パイプ / Origin: `-` / New: `bcn:void_transport_pipe`
+* 名称: Void Transport Pipe / 日本語: 虚空の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Ink Sac` x1 + `Redstone` x1 -> `Void Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ゴミ箱パイプ. このパイプの中央に入ったアイテムは全てデリートされる. 捌き切れない余剰アイテムの処分用に使う.
@@ -127,7 +127,7 @@
 ### Stripes Transport Pipe / ストライプの輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Stripes Transport Pipe / 日本語: ストライプの輸送パイプ / Origin: `-` / New: `bcn:stripes_transport_pipe`
+* 名称: Stripes Transport Pipe / 日本語: ストライプの輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Ink Sac` x1 + `Yellow Dye` x1 / `Glass` x1 + `Gold Gear` x2 -> `Stripes Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 設置 or 撤去回収パイプ. ブロックやアイテムが流れてくると、目の前の空間に設置や使用を試みる. 使用後のアイテムや、設置できないブロックはラインアウト. また、エンジン入力があると、自身の正面1マスにあるブロックを破壊し、 ドロップしたアイテムを搬送ラインに乗せる作用も持つ.
@@ -139,7 +139,7 @@
 ### Quartz Transport Pipe / 水晶の輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Quartz Transport Pipe / 日本語: 水晶の輸送パイプ / Origin: `-` / New: `bcn:quartz_transport_pipe`
+* 名称: Quartz Transport Pipe / 日本語: 水晶の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Nether Quartz Block` -> `Quartz Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ノーマルパイプその4. 石パイプより速度保持が上. 丸石、石パイプと接続できない.
@@ -151,7 +151,7 @@
 ### Lazuli Transport Pipe / ラピスラズリの輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Lazuli Transport Pipe / 日本語: ラピスラズリの輸送パイプ / Origin: `-` / New: `bcn:lazuli_transport_pipe`
+* 名称: Lazuli Transport Pipe / 日本語: ラピスラズリの輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Lapis Lazuli Block` x2 -> `Lazuli Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: このパイプを通過したアイテムに色を付ける. レンチ右クリック（Shift+右クリック）で付けられる色が変わる. 全16色
@@ -163,7 +163,7 @@
 ### Daizuli Transport Pipe / ダイズリの輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Daizuli Transport Pipe / 日本語: ダイズリの輸送パイプ / Origin: `-` / New: `bcn:daizuli_transport_pipe`
+* 名称: Daizuli Transport Pipe / 日本語: ダイズリの輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Lapis Lazuli Block` x1 + `Diamond` x1 -> `Daizuli Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 設定した色のアイテムを通す. レンチ右クリックでパイプの向き変更、Shift+右クリックで色変更
@@ -175,7 +175,7 @@
 ### Emzuli Transport Pipe / エメズリの輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Emzuli Transport Pipe / 日本語: エメズリの輸送パイプ / Origin: `-` / New: `bcn:emzuli_transport_pipe`
+* 名称: Emzuli Transport Pipe / 日本語: エメズリの輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Lapis Lazuli Block` x1 + `Emerald` x1 -> `Emzuli Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: アイテムに色を付けつつインベントリから搬出する. インベントリへ設置後のパイプを右クリックするとGUIが開き、4種類の設定が可能. 設定後、パイプに設定した色と同じ色をゲート出力しながらエンジン出力を受けると、対応するアイテムに色を付けつつ搬出する. エンジンでの搬出はできない.
@@ -187,7 +187,7 @@
 ### Clay Transport Pipe / 粘土の輸送パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Clay Transport Pipe / 日本語: 粘土の輸送パイプ / Origin: `-` / New: `bcn:clay_transport_pipe`
+* 名称: Clay Transport Pipe / 日本語: 粘土の輸送パイプ / Origin: `-` / New: `bcn:item_pipe`
 * レシピ: `Glass` x1 + `Clay Block` x2 -> `Clay Transport Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 隣接した空きのあるインベントリを持ったブロックに優先的に挿入するパイプ. インベントリが埋まっている場合は通過する.
@@ -211,7 +211,7 @@
 ### Wooden Fluid Pipe / 木の防水パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Wooden Fluid Pipe / 日本語: 木の防水パイプ / Origin: `-` / New: `bcn:wooden_fluid_pipe`
+* 名称: Wooden Fluid Pipe / 日本語: 木の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Wooden Transport Pipe` x1 -> `Wooden Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 基本的な使い方はアイテム用と同じで、木エンジン必須. もっぱら内部に液体貯蔵領域を持つブロックに対して使用する. （例：液体タンク、リファイナリー、鉄エンジン） ただしポンプには液体が自動搬出される関係で必要ない. 輸送速度:10mB/t
@@ -223,7 +223,7 @@
 ### Cobblestone Fluid Pipe / 丸石の防水パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Cobblestone Fluid Pipe / 日本語: 丸石の防水パイプ / Origin: `-` / New: `bcn:cobblestone_fluid_pipe`
+* 名称: Cobblestone Fluid Pipe / 日本語: 丸石の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Cobblestone Transport Pipe` x1 -> `Cobblestone Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 液体用のノーマルパイプその1. 輸送速度:10mB/t
@@ -235,7 +235,7 @@
 ### Stone Fluid Pipe / 焼石の防水パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Stone Fluid Pipe / 日本語: 焼石の防水パイプ / Origin: `-` / New: `bcn:stone_fluid_pipe`
+* 名称: Stone Fluid Pipe / 日本語: 焼石の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Stone Transport Pipe` x1 -> `Stone Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 液体用のノーマルパイプその2. 丸石パイプの倍輸送が可能. 輸送速度:20mB/t
@@ -247,7 +247,7 @@
 ### Sandstone Fluid Pipe / 砂岩の防水パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Sandstone Fluid Pipe / 日本語: 砂岩の防水パイプ / Origin: `-` / New: `bcn:sandstone_fluid_pipe`
+* 名称: Sandstone Fluid Pipe / 日本語: 砂岩の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Sandstone Transport Pipe` x1 -> `Sandstone Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: アイテム用の砂岩パイプと全く同じ特性＆使い方. 輸送速度:20mB/t
@@ -259,7 +259,7 @@
 ### Iron Fluid Pipe / 鉄の防水パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Iron Fluid Pipe / 日本語: 鉄の防水パイプ / Origin: `-` / New: `bcn:iron_fluid_pipe`
+* 名称: Iron Fluid Pipe / 日本語: 鉄の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Iron Transport Pipe` x1 -> `Iron Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: アイテム用の鉄パイプと全く同じ特性＆使い方. 輸送性能も丸石パイプと何ら変わらない. 輸送速度:40mB/t
@@ -271,7 +271,7 @@
 ### Golden Fluid Pipe / 金の防水パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Golden Fluid Pipe / 日本語: 金の防水パイプ / Origin: `-` / New: `bcn:golden_fluid_pipe`
+* 名称: Golden Fluid Pipe / 日本語: 金の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Golden Transport Pipe` x1 -> `Golden Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 輸送速度が速いパイプ. 使う場合は全区間金パイプにする必要があり、 途中に一箇所でも木パイプや鉄パイプや砂岩パイプを使うと、 そこで液体が渋滞するので、結局液体を加速させた意味がなくなる. 輸送速度:80mB/t
@@ -283,7 +283,7 @@
 ### Emerald Fluid Pipe / エメラルドの防水パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Emerald Fluid Pipe / 日本語: エメラルドの防水パイプ / Origin: `-` / New: `bcn:emerald_fluid_pipe`
+* 名称: Emerald Fluid Pipe / 日本語: エメラルドの防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Emerald Transport Pipe` x1 -> `Emerald Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 使い方は木パイプと同じだが、液体の輸送速度が速い. 輸送速度:40mB/t
@@ -295,7 +295,7 @@
 ### Void Fluid Pipe / 虚空の防水パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Void Fluid Pipe / 日本語: 虚空の防水パイプ / Origin: `-` / New: `bcn:void_fluid_pipe`
+* 名称: Void Fluid Pipe / 日本語: 虚空の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Void Transport Pipe` x1 -> `Void Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: アイテム用の虚空パイプと全く同じ特性＆使い方. この中に運び込まれた液体は全て除去される. 輸送速度:10mB/t
@@ -307,7 +307,7 @@
 ### Quartz Fluid Pipe / 水晶の防水パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Quartz Fluid Pipe / 日本語: 水晶の防水パイプ / Origin: `-` / New: `bcn:quartz_fluid_pipe`
+* 名称: Quartz Fluid Pipe / 日本語: 水晶の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Quartz Transport Pipe` x1 -> `Quartz Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 基本液体パイプの最上位互換. 輸送速度:40mB/t
@@ -319,7 +319,7 @@
 ### Diamond Fluid Pipe / ダイヤモンドの防水パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Diamond Fluid Pipe / 日本語: ダイヤモンドの防水パイプ / Origin: `-` / New: `bcn:diamond_fluid_pipe`
+* 名称: Diamond Fluid Pipe / 日本語: ダイヤモンドの防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Diamond Transport Pipe` x1 -> `Diamond Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: アイテム用ダイヤパイプの液体版. 何気に輸送速度が金の液体パイプと同じである. 輸送速度:80mB/t
@@ -331,7 +331,7 @@
 ### Clay Fluid Pipe / 粘土の防水パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Clay Fluid Pipe / 日本語: 粘土の防水パイプ / Origin: `-` / New: `bcn:clay_fluid_pipe`
+* 名称: Clay Fluid Pipe / 日本語: 粘土の防水パイプ / Origin: `-` / New: `bcn:waterproof_pipe`
 * レシピ: `Pipe Sealant` x1 + `Clay Transport Pipe` x1 -> `Clay Fluid Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: アイテム用粘土パイプの液体版. 輸送速度:40mB/t
@@ -343,7 +343,7 @@
 ### Wooden Conductive Pipe / 木の伝導パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Wooden Conductive Pipe / 日本語: 木の伝導パイプ / Origin: `-` / New: `bcn:wooden_conductive_pipe`
+* 名称: Wooden Conductive Pipe / 日本語: 木の伝導パイプ / Origin: `-` / New: `-` (廃止、MJ ケーブル網に統合)
 * レシピ: `Redstone` x1 + `Wooden Transport Pipe` x1 -> `Wooden Conductive Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 石、鉄エンジンからエネルギーを受け取ると、 エネルギーをムラなく均分化し、安定した配給をする効果を持つパイプ. ただしこれ単体はエンジンからの受取口、入口としてのみ作用し、 エネルギーラインの始端にしか使えず、道中 or 末端部には使用不可. 320RF/tまで対応
@@ -355,7 +355,7 @@
 ### Cobblestone Kinesis Pipe / 丸石の伝導パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Cobblestone Kinesis Pipe / 日本語: 丸石の伝導パイプ / Origin: `-` / New: `bcn:cobblestone_kinesis_pipe`
+* 名称: Cobblestone Kinesis Pipe / 日本語: 丸石の伝導パイプ / Origin: `-` / New: `-` (廃止、MJ ケーブル網に統合)
 * レシピ: `Redstone` x1 + `Cobblestone Transport Pipe` x1 -> `Cobblestone Kinesis Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 木パイプからのエネルギーを各マシンに送り届ける役目のパイプ. エネルギーパイプラインの道中 or 末端部分に使用する. 80RF/tまで対応
@@ -367,7 +367,7 @@
 ### Stone Kinesis Pipe / 焼石の伝導パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Stone Kinesis Pipe / 日本語: 焼石の伝導パイプ / Origin: `-` / New: `bcn:stone_kinesis_pipe`
+* 名称: Stone Kinesis Pipe / 日本語: 焼石の伝導パイプ / Origin: `-` / New: `-` (廃止、MJ ケーブル網に統合)
 * レシピ: `Redstone` x1 + `Stone Transport Pipe` x1 -> `Stone Kinesis Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 木パイプからのエネルギーを各マシンに送り届ける役目のパイプ. エネルギーパイプラインの道中 or 末端部分に使用する. 160RF/tまで対応
@@ -379,7 +379,7 @@
 ### Quartz Kinesis Pipe / 水晶の伝導パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Quartz Kinesis Pipe / 日本語: 水晶の伝導パイプ / Origin: `-` / New: `bcn:quartz_kinesis_pipe`
+* 名称: Quartz Kinesis Pipe / 日本語: 水晶の伝導パイプ / Origin: `-` / New: `-` (廃止、MJ ケーブル網に統合)
 * レシピ: `Redstone` x1 + `Quartz Transport Pipe` x1 -> `Quartz Kinesis Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: エネルギーパイプラインの道中 or 末端部分に使用する. 640RF/tまで対応
@@ -391,7 +391,7 @@
 ### Iron Kinesis Pipe / 鉄の伝導パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Iron Kinesis Pipe / 日本語: 鉄の伝導パイプ / Origin: `-` / New: `bcn:iron_kinesis_pipe`
+* 名称: Iron Kinesis Pipe / 日本語: 鉄の伝導パイプ / Origin: `-` / New: `-` (廃止、MJ ケーブル網に統合)
 * レシピ: `Redstone` x1 + `Iron Transport Pipe` -> `Iron Kinesis Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: エネルギーパイプラインの分岐 or末端に使用. 流す最大MJ/tを設定出来る. レンチ右クリックで変更 20RF/t～1280RF/tまで対応.
@@ -403,7 +403,7 @@
 ### Golden Kinesis Pipe / 金の伝導パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Golden Kinesis Pipe / 日本語: 金の伝導パイプ / Origin: `-` / New: `bcn:golden_kinesis_pipe`
+* 名称: Golden Kinesis Pipe / 日本語: 金の伝導パイプ / Origin: `-` / New: `-` (廃止、MJ ケーブル網に統合)
 * レシピ: `Redstone` x1 + `Golden Transport Pipe` x1 -> `Golden Kinesis Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 木パイプからのエネルギーを各マシンに送り届ける役目のパイプ. エネルギーパイプラインの道中 or 末端部分に使用する. 2560RF/tまで対応
@@ -415,7 +415,7 @@
 ### Diamond Kinesis Pipe / ダイヤモンドの伝導パイプ / BC
 
 * 実装状態: [ ]
-* 名称: Diamond Kinesis Pipe / 日本語: ダイヤモンドの伝導パイプ / Origin: `-` / New: `bcn:diamond_kinesis_pipe`
+* 名称: Diamond Kinesis Pipe / 日本語: ダイヤモンドの伝導パイプ / Origin: `-` / New: `-` (廃止、MJ ケーブル網に統合)
 * レシピ: `Redstone` x1 + `Diamond Transport Pipe` x1 -> `Diamond Kinesis Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 木パイプからのエネルギーを各マシンに送り届ける役目のパイプ. エネルギーパイプラインの道中 or 末端部分に使用する. 10240RF/tまで対応
@@ -571,7 +571,7 @@
 ### Basic Logistics Pipe / 基本パイプ / LP
 
 * 実装状態: [ ]
-* 名称: Basic Logistics Pipe / 日本語: 基本パイプ / Origin: `logisticspipes:pipe_basic` / New: `bcn:basic_logistics_pipe`
+* 名称: Basic Logistics Pipe / 日本語: 基本パイプ / Origin: `logisticspipes:pipe_basic` / New: `bcn:pipe_basic_logistics`
 * レシピ: `Chip Fpga` x1 + `Pipe Transport Basic` x1 -> `Basic Logistics Pipe` x1
 * レシピ配置図: `A` / `B`
 * 概要: 最も基本的なロジパイプ. 他のロジパイプの素材にもなる. GUIでアイテム指定しておく事でそのアイテムの回収ポイントになり、 隣接して回収物搬入用のインベントリ内包ブロックを設置しておくと、 抽出モジュールの発送物や、加工パイプの余剰物など、 発送側に宛先指定されなかったアイテムの受け皿として機能する.
@@ -583,7 +583,7 @@
 ### Provider Logistics Pipe / 供給パイプ / LP
 
 * 実装状態: [ ]
-* 名称: Provider Logistics Pipe / 日本語: 供給パイプ / Origin: `-` / New: `bcn:provider_logistics_pipe`
+* 名称: Provider Logistics Pipe / 日本語: 供給パイプ / Origin: `-` / New: `bcn:pipe_provider`
 * レシピ: `Basic Logistics Pipe` x1 + `Glowstone Dust` x1 / `Basic Logistics Pipe` x1 + `Gold Gear` x1 + `Redstone` x1 / `Basic Logistics Pipe` x1 + `Golden Chipset` x1 + `Redstone Torch` x1 -> `Provider Logistics Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: このパイプに隣接するインベントリ内包ブロックが、加工、加工補佐、 要求、補給パイプからアイテム取寄先として認識される. 逆に言えば、チェストetc.のインベントリ内包ブロックは、 このパイプに隣接していないと内容物がネットワークに登録されない. 内部にアイテム置き場を有する全ブロックが認識対象になる. Dev571にてコストが増加、大量生産には手間がかかるように.
@@ -607,7 +607,7 @@
 ### Request Logistics Pipe / 要求パイプ / LP
 
 * 実装状態: [ ]
-* 名称: Request Logistics Pipe / 日本語: 要求パイプ / Origin: `-` / New: `bcn:request_logistics_pipe`
+* 名称: Request Logistics Pipe / 日本語: 要求パイプ / Origin: `-` / New: `bcn:pipe_request`
 * レシピ: `Basic Logistics Pipe` x1 + `Golden Chipset` x2 / `Basic Logistics Pipe` x1 + `Golden Chipset` x1 + `Iron Gear` x1 -> `Request Logistics Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ネットワーク全体から、アイテムを任意で取り寄せるのに使う. （ただし事前に供給、加工パイプetc.を使っての取寄先の登録が必要） 任意のアイテムを任意の個数、プレイヤーの思い通りに引き出せる一方、 要求の毎にいちいちレンチで右クリックしてGUIを開き、 要求アイテムの種類＆個数を指定しなければならない煩雑さがある.
@@ -631,7 +631,7 @@
 ### Remote Orderer Logistics Pipe / 遠隔要求パイプ / LP
 
 * 実装状態: [ ]
-* 名称: Remote Orderer Logistics Pipe / 日本語: 遠隔要求パイプ / Origin: `-` / New: `bcn:remote_orderer_logistics_pipe`
+* 名称: Remote Orderer Logistics Pipe / 日本語: 遠隔要求パイプ / Origin: `-` / New: `bcn:remote_orderer`
 * レシピ: `Basic Logistics Pipe` x1 + `Ender Pearl` x1 / `Basic Logistics Pipe` x1 + `Ender Pearl` x1 + `Redstone` x1 -> `Remote Orderer Logistics Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: リモートオーダーで右クリックすると、その遠隔要求パイプを記憶する. 記憶済みリモートオーダーで何も無い空間を右クリックすると、 どこからでもその遠隔要求パイプに対して取り寄せ実行命令を出せる. 普通にプレイする範囲ではこれを作る必要も使う出番もない. が、遠隔共有チェスト系のMODと組み合わせると反則的な便利さとなる.
@@ -643,7 +643,7 @@
 ### Supplier Logistics Pipe / 補給パイプ / LP
 
 * 実装状態: [ ]
-* 名称: Supplier Logistics Pipe / 日本語: 補給パイプ / Origin: `-` / New: `bcn:supplier_logistics_pipe`
+* 名称: Supplier Logistics Pipe / 日本語: 補給パイプ / Origin: `-` / New: `bcn:pipe_supplier`
 * レシピ: `Basic Logistics Pipe` x1 + `Lapis Lazuli` x2 -> `Supplier Logistics Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: GUI内でアイテムとその個数を設定すると、 隣接するインベントリ内包ブロックに対し、指定アイテムが指定個数分、 常にストックされるようなアイテムの自動補給が行われる. が、2つ以上のインベントリに同時に隣接していると正常動作しないので、 必ず"1インベントリに1補給パイプ"の比率で配管する必要がある. 上記の補給パイプの液体版. BCの鉄エンジン、IC2の地熱発電機、FFMのバイオマス発酵槽など、 容器を使った液体投入スロットを持つ装置の隣に設置、 バケツ、ガラス瓶、セル、カン、カプセルを使っての液体自動補給を行う. 補給は、液体が常にバケツ(指定個数)杯以上になるように行われる. BCのビルダー専用の補給パイプ. ロジパイプの中では珍しく、レンチで右クリックした時に開くGUIを持たない. ブループリントを読み込ませたビルダーに隣接させると、 ビルダーが要求するアイテムをネットワーク内から自動で取り寄せる. （要するに加工は行わない） Dev632の時点ではビルダー凍結に伴い?消滅しており、その後ビルダー復帰後も復活していない.
@@ -655,7 +655,7 @@
 ### Crafting Logistics Pipe / 加工パイプ / LP
 
 * 実装状態: [ ]
-* 名称: Crafting Logistics Pipe / 日本語: 加工パイプ / Origin: `-` / New: `bcn:crafting_logistics_pipe`
+* 名称: Crafting Logistics Pipe / 日本語: 加工パイプ / Origin: `-` / New: `bcn:pipe_crafting`
 * レシピ: `Basic Logistics Pipe` x1 + `Glowstone Dust` x2 / `Basic Logistics Pipe` x1 + `Redstone` x1 + `Stone Gear` -> `Crafting Logistics Pipe` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: バニラのかまど、BCの全自動作業台、IC2の粉砕機などに隣接設置. 原材料のみから加工を経つつ、加工後のアイテムを直接取り寄せられる. かまどのように燃料を同時搬入する必要のある装置や、水バケツetc.のスタック不可アイテムを原材料に使った加工を行うには、後述の"加工補佐パイプ"との併用が必須になる. BCの全自動作業台の仕様変更とロジスティクス作業台の登場により、 スタック付加アイテムを原材料に使う場合でも大量発注しない限り 加工補佐パイプは必要なくなった. それでもかまどでの作業などでは加工補佐パイプとの併用を行った方が良いことが多々ある.
@@ -787,7 +787,7 @@
 ### Logistics Chassis Pipe Mk1 / 物流制御パイプ Mk1 / LP
 
 * 実装状態: [ ]
-* 名称: Logistics Chassis Pipe Mk1 / 日本語: 物流制御パイプ Mk1 / Origin: `-` / New: `bcn:logistics_chassis_pipe_mk1`
+* 名称: Logistics Chassis Pipe Mk1 / 日本語: 物流制御パイプ Mk1 / Origin: `-` / New: `bcn:pipe_chassis_mk1`
 * レシピ: `Basic Logistics Pipe` x1 + `Redstone` x8 / `Redstone Chipset` x3 / `Basic Logistics Pipe` x1 + `Iron Ingot` x2 + `Redstone` x3 / `Redstone Chipset` x1 -> `Logistics Chassis Pipe Mk1` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 設置後に下に挙げた様々なモジュール(＝ソフトウェア)をセットする事で、 様々な機能を組み合わせつつ複合的に持たせる事ができるが、 これ自体は単なるモジュールの容れ物(＝ハードウェア)に過ぎない. Mk1からMk5まで存在し、 Mk1～4はそれぞれ1～4個のモジュールを同時にセットできる. Mk5のみ8つ同時セットが可能だが、コスト的に使う機会はほぼ無い. Dev571のレシピ変更にて、全体的にコストが低減され作りやすくなった（特にMk5）
@@ -799,7 +799,7 @@
 ### Logistics Chassis Pipe Mk2 / 物流制御パイプ Mk2 / LP
 
 * 実装状態: [ ]
-* 名称: Logistics Chassis Pipe Mk2 / 日本語: 物流制御パイプ Mk2 / Origin: `-` / New: `bcn:logistics_chassis_pipe_mk2`
+* 名称: Logistics Chassis Pipe Mk2 / 日本語: 物流制御パイプ Mk2 / Origin: `-` / New: `bcn:pipe_chassis_mk2`
 * レシピ: `Basic Logistics Pipe` x1 + `Iron Ingot` x8 / `Iron Chipset` x3 / `Basic Logistics Pipe` x1 + `Iron Ingot` x2 + `Iron Ingot` x3 / `Iron Chipset` x1 -> `Logistics Chassis Pipe Mk2` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 設置後に下に挙げた様々なモジュール(＝ソフトウェア)をセットする事で、 様々な機能を組み合わせつつ複合的に持たせる事ができるが、 これ自体は単なるモジュールの容れ物(＝ハードウェア)に過ぎない. Mk1からMk5まで存在し、 Mk1～4はそれぞれ1～4個のモジュールを同時にセットできる. Mk5のみ8つ同時セットが可能だが、コスト的に使う機会はほぼ無い. Dev571のレシピ変更にて、全体的にコストが低減され作りやすくなった（特にMk5）
@@ -811,7 +811,7 @@
 ### Logistics Chassis Pipe Mk3 / 物流制御パイプ Mk3 / LP
 
 * 実装状態: [ ]
-* 名称: Logistics Chassis Pipe Mk3 / 日本語: 物流制御パイプ Mk3 / Origin: `-` / New: `bcn:logistics_chassis_pipe_mk3`
+* 名称: Logistics Chassis Pipe Mk3 / 日本語: 物流制御パイプ Mk3 / Origin: `-` / New: `bcn:pipe_chassis_mk3`
 * レシピ: `Basic Logistics Pipe` x1 + `Gold Ingot` x8 / `Golden Chipset` x3 / `Basic Logistics Pipe` x1 + `Iron Ingot` x2 + `Iron Ingot` x6 / `Iron Chipset` x2 -> `Logistics Chassis Pipe Mk3` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 設置後に下に挙げた様々なモジュール(＝ソフトウェア)をセットする事で、 様々な機能を組み合わせつつ複合的に持たせる事ができるが、 これ自体は単なるモジュールの容れ物(＝ハードウェア)に過ぎない. Mk1からMk5まで存在し、 Mk1～4はそれぞれ1～4個のモジュールを同時にセットできる. Mk5のみ8つ同時セットが可能だが、コスト的に使う機会はほぼ無い. Dev571のレシピ変更にて、全体的にコストが低減され作りやすくなった（特にMk5）
@@ -823,7 +823,7 @@
 ### Logistics Chassis Pipe Mk4 / 物流制御パイプ Mk4 / LP
 
 * 実装状態: [ ]
-* 名称: Logistics Chassis Pipe Mk4 / 日本語: 物流制御パイプ Mk4 / Origin: `-` / New: `bcn:logistics_chassis_pipe_mk4`
+* 名称: Logistics Chassis Pipe Mk4 / 日本語: 物流制御パイプ Mk4 / Origin: `-` / New: `bcn:pipe_chassis_mk4`
 * レシピ: `Basic Logistics Pipe` x1 + `Diamond` x8 / `Diamond Chipset` x3 / `Basic Logistics Pipe` x1 + `Iron Ingot` x2 + `Gold Ingot` x3 + `Golden Chipset` x1 -> `Logistics Chassis Pipe Mk4` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 設置後に下に挙げた様々なモジュール(＝ソフトウェア)をセットする事で、 様々な機能を組み合わせつつ複合的に持たせる事ができるが、 これ自体は単なるモジュールの容れ物(＝ハードウェア)に過ぎない. Mk1からMk5まで存在し、 Mk1～4はそれぞれ1～4個のモジュールを同時にセットできる. Mk5のみ8つ同時セットが可能だが、コスト的に使う機会はほぼ無い. Dev571のレシピ変更にて、全体的にコストが低減され作りやすくなった（特にMk5）
@@ -835,7 +835,7 @@
 ### Logistics Chassis Pipe Mk5 / 物流制御パイプ Mk5 / LP
 
 * 実装状態: [ ]
-* 名称: Logistics Chassis Pipe Mk5 / 日本語: 物流制御パイプ Mk5 / Origin: `-` / New: `bcn:logistics_chassis_pipe_mk5`
+* 名称: Logistics Chassis Pipe Mk5 / 日本語: 物流制御パイプ Mk5 / Origin: `-` / New: `bcn:pipe_chassis_mk5`
 * レシピ: `Basic Logistics Pipe` x1 + `Gold Block` x4 + `Diamond Block` x4 / `物流制御パイプMk` x41 + `Diamond Chipset` x1 -> `Logistics Chassis Pipe Mk5` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 設置後に下に挙げた様々なモジュール(＝ソフトウェア)をセットする事で、 様々な機能を組み合わせつつ複合的に持たせる事ができるが、 これ自体は単なるモジュールの容れ物(＝ハードウェア)に過ぎない. Mk1からMk5まで存在し、 Mk1～4はそれぞれ1～4個のモジュールを同時にセットできる. Mk5のみ8つ同時セットが可能だが、コスト的に使う機会はほぼ無い. Dev571のレシピ変更にて、全体的にコストが低減され作りやすくなった（特にMk5）

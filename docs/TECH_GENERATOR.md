@@ -7,10 +7,11 @@
 ### Redstone Engine / 木エンジン / BC
 
 * 実装状態: [ ]
-* 名称: Redstone Engine / 日本語: 木エンジン / Origin: `buildcraftcore:engine#0` / New: `bcn:redstone_engine`
+* 名称: Redstone Engine / 日本語: 木エンジン / Origin: `buildcraftcore:engine#0` / New: `bcn:engine_redstone`
 * レシピ: `Wooden Planks` x3 + `Glass` x1 + `Wooden Gear` x2 + `Piston` x1 -> `Redstone Engine` x1
 * レシピ配置図: `AAA` / `0B0` / `CDC`
 * 概要: 燃料が不要、レッドストーン入力だけで動くが、出力が極めて弱いエンジン. 燃料コスト0なので、パイプへの半永久的な入力役としては非常に優秀. 撤去時はつるはしが必須.
+* EFP: 加算 (稼働中)
 * 専用GUI: 無 — レバーで起動するのみ
 * 実装方法: 木エンジン …… 燃料が不要だが、最も出力の弱いエンジン。単機では木パイプ・黒曜石パイプぐらいしか動かせない。 [engine] / 鉄エンジン(金油)1台に対しては、石の液体パイプ1本道＋木エンジン(橙⇔赤)2台で冷却水の供給が追いつく。鉄エンジン(金油)2台に対しては、金の液体パイプ2分岐＋木エンジン(橙⇔赤)3台で冷却水の供給が追いつく。鉄エンジン(金油)3台に対しては、金の液体パイプ3分岐＋木エンジン(橙⇔赤)4台で冷却水の供給がギリギリ追い [engine]
 
@@ -19,10 +20,11 @@
 ### Stirling Engine / 石エンジン / BC
 
 * 実装状態: [ ]
-* 名称: Stirling Engine / 日本語: 石エンジン / Origin: `buildcraftcore:engine#1` / New: `bcn:stirling_engine`
+* 名称: Stirling Engine / 日本語: 石エンジン / Origin: `buildcraftcore:engine#1` / New: `bcn:engine_stone`
 * レシピ: `Cobblestone` x3 + `Glass` x1 + `Stone Gear` x2 + `Piston` x1 -> `Stirling Engine` x1
 * レシピ配置図: `AAA` / `0B0` / `CDC`
 * 概要: 初心者向けエンジン(マシン用) 扱いやすい. レッドストーン入力に加えて、精錬用の燃料を消費するが、 中程度の出力を持ち、単機でマシンを動かせるエンジン. 木炭を燃料に使える関係で、持ち運び、設置、撤去が非常に楽なのが嬉しい. ただ、クァーリー等の高燃費マシンを1機で動かすのは色々とキツい. 撤去時はつるはしが必須.
+* EFP: 加算 (稼働中)
 * 専用GUI: 有 — 燃料投入と燃焼進行の表示
 * 実装方法: :石エンジンは木炭1個につき1,600tick(80秒)燃焼、その間1tickに1MJのペースでしめて1,600MJ。 [engine] / :石エンジン(木炭)は、青色だと52tick毎にピストン1回52MJ放出、赤色だと8tick毎にピストン1回8MJ放出 [engine]
 
@@ -31,10 +33,11 @@
 ### Combustion Engine / 鉄エンジン / BC
 
 * 実装状態: [ ]
-* 名称: Combustion Engine / 日本語: 鉄エンジン / Origin: `buildcraftcore:engine#2` / New: `bcn:combustion_engine`
+* 名称: Combustion Engine / 日本語: 鉄エンジン / Origin: `buildcraftcore:engine#2` / New: `bcn:engine_combustion`
 * レシピ: `Iron Ingot` x3 + `Glass` x1 + `Iron Gear` x2 + `Piston` x1 -> `Combustion Engine` x1
 * レシピ配置図: `AAA` / `0B0` / `CDC`
 * 概要: 上級者向けのエンジン. 高性能だが扱いにくい. レッドストーン入力に加えて、"黒オイル"か"金オイル"が必要. 液体しか燃料に使えない関係で、気軽な設置や撤去ができない. また、更に追加で冷却用の"水"も注入し続けてやらないと、 長時間に渡って連続稼動させ続けた場合、必ず爆発するようになっている. 撤去時はつるはしが必須.
+* EFP: 加算 (稼働中)
 * 専用GUI: 有 — 燃料と冷却材の投入、稼働状態の表示
 * 実装方法: :鉄エンジンは金オイル1杯につき101,000tick(5050秒)燃焼、その間1tickに60RFのペースでしめて606,000MJ。 [engine] / :鉄エンジン(金オイル)は、青色だと26tick毎にピストン1回130MJ放出、赤色だと15tick毎にピストン1回75MJ放出 [engine]
 
@@ -43,7 +46,7 @@
 ### Creative Engine / クリエイティブエンジン / BC
 
 * 実装状態: [ ]
-* 名称: Creative Engine / 日本語: クリエイティブエンジン / Origin: `-` / New: `bcn:creative_engine`
+* 名称: Creative Engine / 日本語: クリエイティブエンジン / Origin: `-` / New: `bcn:engine_creative`
 * レシピ: なし
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -55,10 +58,11 @@
 ### Generator / 火力発電機 / IC2
 
 * 実装状態: [ ]
-* 名称: Generator / 日本語: 火力発電機 / Origin: `ic2:generator` / New: `bcn:generator`
+* 名称: Generator / 日本語: 火力発電機 / Origin: `ic2:generator` / New: `bcn:mj_generator`
 * レシピ: `RE Battery` x1 + `Machine Block` x1 + `Furnace` x1 -> `Generator` x1
 * レシピ配置図: `0A0` / `0B0` / `0C0`
 * 概要: 最もポピュラーな発電機. 他の発電機の作成にも必要. 使用できる燃料が最も多く、発電量は燃料によって異なる. 石かまどで使える燃料は、溶岩バケツを除いてこちらでも燃料として使える.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 燃料投入と発電状態の表示
 * 実装方法: 発電量(発電速度): 石炭1個当たり 4,000EU (10EU/t)
 
@@ -67,10 +71,11 @@
 ### Geothermal Generator / 地熱発電機 / IC2
 
 * 実装状態: [ ]
-* 名称: Geothermal Generator / 日本語: 地熱発電機 / Origin: `ic2:geothermal_generator` / New: `bcn:geothermal_generator`
+* 名称: Geothermal Generator / 日本語: 地熱発電機 / Origin: `ic2:geothermal_generator` / New: `bcn:generator_geothermal`
 * レシピ: `Glass` x4 + `Empty Cell` x2 + `Refined Iron Ingot` x2 + `Generator` x1 -> `Geothermal Generator` x1
 * レシピ配置図: `ABA` / `ABA` / `CDC`
 * 概要: 溶岩の熱で発電する発電機. 発電速度が火力よりも早い. 溶岩バケツ又は溶岩セルを燃料として発電ができる. 溶岩セルはスタックが可能で序盤の発電機としてはなかなか優秀. ポンプを隣接させることで溶岩を汲み上げ自動で燃料の補給も可能 (ポンプに空セルを入れておくことでセルを消費せずに発電機へ溶岩を送り込める) また、Buildcraftを導入していれば液体用パイプから溶岩を注入することができる. Jenkinsビルドの1.6.2対応版では、Buildcraftのパイプが繋がらない. 他MODを活用すれば自動バケツリレーができないこともない.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 燃料投入と発電状態の表示
 * 実装方法: 発電量(発電速度): 溶岩バケツ1杯 溶岩セル1個 20,000EU (20EU/t)
 
@@ -79,10 +84,11 @@
 ### Water Mill / 水力発電機 / IC2
 
 * 実装状態: [ ]
-* 名称: Water Mill / 日本語: 水力発電機 / Origin: `ic2:water_mill` / New: `bcn:water_mill`
+* 名称: Water Mill / 日本語: 水力発電機 / Origin: `ic2:water_mill` / New: `bcn:generator_water`
 * レシピ: `Stick` x4 + `Wooden Planks` x4 + `Generator` x1 -> `Water Mill` x2
 * レシピ配置図: `ABA` / `BCB` / `ABA`
 * 概要: 水入りバケツを燃料として使用できるほか、水と隣接することでも発電ができる発電機. 製作コストが最も安いが発電量も抑え目となっている. 水流発電の場合、発電機を中心とした3*3*3の空間の水ブロックの数に比例して発電力が増加. 水1ブロックにつき0.01、本体とケーブルを除いて最大25ブロックなので0.25EU/tとなる. また、Buildcraftを導入していても液体用パイプから水を注入することは出来ない.
+* EFP: -1.0e-6/t (稼働中、クリーン電力のため減算)
 * 専用GUI: 有 — 燃料(水)と発電状態
 * 実装方法: 発電量(発電速度): 水入りバケツ: 1,000EU(1EU/t) 水流発電: 6,000EU/day (0.25 EU/t) ; 水力発電機は一回の製作で2個生産出来るので実質的には 0.5 EU/t と考えて良い [machines]
 
@@ -91,10 +97,11 @@
 ### Wind Mill / 風力発電機 / IC2
 
 * 実装状態: [ ]
-* 名称: Wind Mill / 日本語: 風力発電機 / Origin: `ic2:windmill` / New: `bcn:wind_mill`
+* 名称: Wind Mill / 日本語: 風力発電機 / Origin: `ic2:windmill` / New: `bcn:generator_wind`
 * レシピ: `Complex Circuit` x1 + `HV Transformer` x1 + `Wind Turbine` x1 + `Iron Fence` x1 + `Advanced Machine Block` x1 -> `Wind Mill` x1
 * レシピ配置図: `0A0` / `BCD` / `0E0`
 * 概要: リソース不要な発電機の中では高出力を誇り生産コストも非常に安い. 発電するにはある程度のスペースが必要かつ高さに応じて発電量がかなり変わる. 発電力が非常に不安定でまったく発電しないこともある. 設置高度が高すぎると発電量が5EU/tを超えてしまい風力発電機が壊れる可能性がある. (Y=147がギリギリで壊れない高さ. この高さで発電量最大値が4.98EU/t. ただしこれはケーブル設置を考慮していない理論値なので、実運用ではY=149が壊れないギリギリの高さとなる) かといって、5EU/tさえ超えなければ高い方がいいというものでもないようで、 計算上の発電量が3EU/tを超えると逆に実際の発電力が減少しはじめ、4EU/tを超えると0になってしまう模様. （簡略的な実験結果は各機械についてを参照） （4EU/tで発電が停止するとして）雷雨でも確実に発電を行いたい場合、Y=130(ケーブルを考慮するとY=132)が3.96EU/tでギリギリの高さとなる. 余談だが、発電量に関係してくるのは高度と周囲のスペースのみなので、 （スペースさえ確保できれば）屋内風力発電所などというわけのわからないものが作れたりもするというか作れる.
+* EFP: -1.0e-6/t (稼働中、クリーン電力のため減算)
 * 専用GUI: 有 — 発電状態の確認
 * 実装方法: 発電量(発電速度): ???EU/day (0-3EU/t) ; "y"は風力発電機の高さ。つまりはY座標のこと [machines] / 風力発電機を中心とした 9*9*7 (下図参照)の範囲を判定する [machines]
 
@@ -107,6 +114,7 @@
 * レシピ: `Coal And Charcoal` x3 + `Glass` x3 + `Circuit` x2 + `Generator` x1 -> `Solar Panel` x1
 * レシピ配置図: `ABA` / `BAB` / `CDC`
 * 概要: 日光を使っての発電が可能なリソース不要の発電機. 個々の発電量は低いが数さえ揃えば強力な電力源となる. 発電には日光が必要で夜間は発電が出来ない. また、パネルの上に不透明なブロックを置くことでも発電は止まる.
+* EFP: -1.0e-6/t (稼働中、クリーン電力のため減算)
 * 専用GUI: 有 — 発電状態の確認
 * 実装方法: 発電量(発電速度): 13,050EU/day (1EU/t)
 
@@ -115,10 +123,11 @@
 ### Nuclear Reactor / 原子炉 / IC2
 
 * 実装状態: [ ]
-* 名称: Nuclear Reactor / 日本語: 原子炉 / Origin: `ic2:nuclear_reactor` / New: `bcn:nuclear_reactor`
+* 名称: Nuclear Reactor / 日本語: 原子炉 / Origin: `ic2:nuclear_reactor` / New: `bcn:reactor`
 * レシピ: `Advanced Circuit` x1 + `Reactor Chamber` x3 + `Generator` x1 -> `Nuclear Reactor` x1
 * レシピ配置図: `0A0` / `BBB` / `0C0`
 * 概要: ウランを使うことで莫大な発電量を得ることが出来る原子炉. ウランセル1個当たり1,000,000EU(10EU/t)発電する. 熱量を管理することで安全な運用が可能. レッドストーン入力で発電を停止することができる.
+* EFP: メルトダウン時に一括加算
 * 専用GUI: 有 — 燃料セル/冷却部品の配置と稼働管理
 * 実装方法: 発電量(発電速度): ウランセル1個当たり 1,000,000EU(5EU/t)
 
@@ -127,7 +136,7 @@
 ### Uninsulated Cable / 被覆なし銅ケーブル / IC2
 
 * 実装状態: [ ]
-* 名称: Uninsulated Cable / 日本語: 被覆なし銅ケーブル / Origin: `-` / New: `bcn:uninsulated_cable`
+* 名称: Uninsulated Cable / 日本語: 被覆なし銅ケーブル / Origin: `-` / New: `bcn:cable_copper`
 * レシピ: `Copper Ingot` x3 / `Gold Ingot` x3 / `Refined Iron` x3 -> `Uninsulated Cable` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ラバーによる被覆がないケーブル. 周囲が絶縁されていないので稼動中に触ると感電する. 被覆付きのケーブルよりEU損失量が多い. ラバーの節約がしたい場合に使うといい.
@@ -139,7 +148,7 @@
 ### Copper Cable / 銅のケーブル / IC2
 
 * 実装状態: [ ]
-* 名称: Copper Cable / 日本語: 銅のケーブル / Origin: `ic2:copper_cable_item` / New: `bcn:copper_cable`
+* 名称: Copper Cable / 日本語: 銅のケーブル / Origin: `ic2:copper_cable_item` / New: `bcn:cable_copper`
 * レシピ: `Copper Ingot` x3 -> `Copper Cable` x6
 * レシピ配置図: `AAA`
 * 概要: 低圧(32EU/t)まで耐えられる最もポピュラーな電線. レシピ素材、配線の両方で使う. 被覆されているので感電を防げる.
@@ -151,7 +160,7 @@
 ### Gold Cable / 金のケーブル / IC2
 
 * 実装状態: [ ]
-* 名称: Gold Cable / 日本語: 金のケーブル / Origin: `ic2:gold_cable_item` / New: `bcn:gold_cable`
+* 名称: Gold Cable / 日本語: 金のケーブル / Origin: `ic2:gold_cable_item` / New: `bcn:cable_gold`
 * レシピ: `Gold` x3 -> `Gold Cable` x12
 * レシピ配置図: `AAA`
 * 概要: 中圧(128EU/t)まで耐えられる. 損失量が銅のケーブルより大きい. このままでは感電するので注意.
@@ -175,7 +184,7 @@
 ### HV Cable / 高圧用のケーブル / IC2
 
 * 実装状態: [ ]
-* 名称: HV Cable / 日本語: 高圧用のケーブル / Origin: `-` / New: `bcn:hv_cable`
+* 名称: HV Cable / 日本語: 高圧用のケーブル / Origin: `-` / New: `bcn:cable_hv`
 * レシピ: `Refined Iron` x1 + `Rubber` x4 / `Refined Iron` x1 + `Rubber` x1 -> `HV Cable` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 精錬鉄製のケーブル. 高電圧(512EU/t)や超高電圧(2048EU/t)を扱う際に使う. このままでは感電するので注意
@@ -211,7 +220,7 @@
 ### Glass Fibre / グラスファイバー / IC2
 
 * 実装状態: [ ]
-* 名称: Glass Fibre / 日本語: グラスファイバー / Origin: `-` / New: `bcn:glass_fibre`
+* 名称: Glass Fibre / 日本語: グラスファイバー / Origin: `-` / New: `bcn:cable_glass_fiber`
 * レシピ: `Glass` x6 + `Redstone` x2 + `Diamond` x1 -> `Glass Fibre` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 高圧(512EU/t)まで耐えられる. 生産コストが高く、その分損失量は0.025EU/Bと極小. このままでも感電はしない RP2又はTEを導入しているならばレッドストーンの代わりに銀インゴットを使ってもできる. その場合、生産量は6つとなる.
@@ -223,7 +232,7 @@
 ### Ultra-low-Current Cable / 超低圧用のケーブル / IC2
 
 * 実装状態: [ ]
-* 名称: Ultra-low-Current Cable / 日本語: 超低圧用のケーブル / Origin: `-` / New: `bcn:ultra_low_current_cable`
+* 名称: Ultra-low-Current Cable / 日本語: 超低圧用のケーブル / Origin: `-` / New: `bcn:cable_tin`
 * レシピ: `Tin Ingot` x3 -> `Ultra-low-Current Cable` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: v1.15で新たに追加されたスズ製のケーブル. 耐圧は超低圧(5EU/t)、損失量は0.025EU/Bと極端に低い. ペイントは不可能. 感電はしない. 風力発電などの発電力が弱い発電機はこちらを使わないと、短い距離でEU損失してしまうため、 蓄電器までに発電したEUがなくなってしまうことがある.
@@ -235,7 +244,7 @@
 ### Detector Cable / 検出ケーブル / IC2
 
 * 実装状態: [ ]
-* 名称: Detector Cable / 日本語: 検出ケーブル / Origin: `ic2:detector_cable_item` / New: `bcn:detector_cable`
+* 名称: Detector Cable / 日本語: 検出ケーブル / Origin: `ic2:detector_cable_item` / New: `bcn:cable_detector`
 * レシピ: `Circuit` x1 + `Redstone` x3 + `Iron Triple Insulated Cable Item` x1 -> `Detector Cable` x1
 * レシピ配置図: `0A0` / `BCB` / `0B0`
 * 概要: 検出ケーブルはEUが流れているときにレッドストーンの動力を出力する. また、蓄電器などのオーバーフローも検出できる？
@@ -247,7 +256,7 @@
 ### Splitter Cable / 分割ケーブル / IC2
 
 * 実装状態: [ ]
-* 名称: Splitter Cable / 日本語: 分割ケーブル / Origin: `ic2:splitter_cable_item` / New: `bcn:splitter_cable`
+* 名称: Splitter Cable / 日本語: 分割ケーブル / Origin: `ic2:splitter_cable_item` / New: `bcn:cable_splitter`
 * レシピ: `Redstone` x2 + `Iron Triple Insulated Cable Item` x2 + `Lever` x1 -> `Splitter Cable` x1
 * レシピ配置図: `0A0` / `BCB` / `0A0`
 * 概要: 分割ケーブルはレッドストーンの動力が入るとEUの送電をせき止める.
@@ -259,7 +268,7 @@
 ### LV Transformer / 低圧変換装置 / IC2
 
 * 実装状態: [ ]
-* 名称: LV Transformer / 日本語: 低圧変換装置 / Origin: `ic2:transformer_lv` / New: `bcn:lv_transformer`
+* 名称: LV Transformer / 日本語: 低圧変換装置 / Origin: `ic2:transformer_lv` / New: `bcn:transformer_lv`
 * レシピ: `Wooden Planks` x4 + `Copper Insulated Cable Item` x2 + `Copper Ingot` x3 -> `LV Transformer` x1
 * レシピ配置図: `ABA` / `CCC` / `ABA`
 * 概要: 中圧以下を低圧に、低圧以下を中圧に変換出来る変圧装置.
@@ -271,7 +280,7 @@
 ### MV Transformer / 中圧変換装置 / IC2
 
 * 実装状態: [ ]
-* 名称: MV Transformer / 日本語: 中圧変換装置 / Origin: `ic2:transformer_mv` / New: `bcn:mv_transformer`
+* 名称: MV Transformer / 日本語: 中圧変換装置 / Origin: `ic2:transformer_mv` / New: `bcn:transformer_mv`
 * レシピ: `Bronze Double Insulated Cable Item` x2 + `Machine Block` x1 -> `MV Transformer` x1
 * レシピ配置図: `0A0` / `0B0` / `0A0`
 * 概要: ver1.97より銅ケーブルから金の2倍絶縁ケーブルに変更 高圧以下を中圧に、中圧以下を高圧に変換出来る変圧装置.
@@ -283,7 +292,7 @@
 ### HV Transformer / 高圧変換装置 / IC2
 
 * 実装状態: [ ]
-* 名称: HV Transformer / 日本語: 高圧変換装置 / Origin: `ic2:transformer_hv` / New: `bcn:hv_transformer`
+* 名称: HV Transformer / 日本語: 高圧変換装置 / Origin: `ic2:transformer_hv` / New: `bcn:transformer_hv`
 * レシピ: `Iron Triple Insulated Cable Item` x2 + `Circuit` x1 + `MV Transformer` x1 + `Energy Crystal` x1 -> `HV Transformer` x1
 * レシピ配置図: `0A0` / `BCD` / `0A0`
 * 概要: ver1.97より銅ケーブルから高圧用の4倍絶縁ケーブルに変更 超高圧以下を高圧に、高圧以下を超高圧に変換出来る変圧装置. ここでミソなのが超高圧以上を扱える点である. 2048EU/t以上の電圧を原発で発電した場合、ケーブルは蒸発するので使えないがこれを直付けすれば電気を高圧にして取り出すことができる. 追加アドオン等の超高圧以上の発電機にも言えることである.
@@ -307,7 +316,7 @@
 ### MFE Unit / MFEユニット / IC2
 
 * 実装状態: [ ]
-* 名称: MFE Unit / 日本語: MFEユニット / Origin: `-` / New: `bcn:mfe_unit`
+* 名称: MFE Unit / 日本語: MFEユニット / Origin: `-` / New: `bcn:mfe`
 * レシピ: `Machine` x1 + `Energy Crystal` x4 + `Gold Cable Insulated 2x` x4 -> `MFE Unit` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ver1.97より銅ケーブルから金の2倍絶縁ケーブルに変更 蓄電量と出力が大幅に強化された上級蓄電器. 中圧までの入力に対応している. 出力は中圧なので、うっかり機械装置を直接繋がないよう注意.
@@ -691,10 +700,11 @@
 ### Nuclear Reactor / 原子炉 / IC2
 
 * 実装状態: [ ]
-* 名称: Nuclear Reactor / 日本語: 原子炉 / Origin: `ic2:nuclear_reactor` / New: `bcn:nuclear_reactor`
+* 名称: Nuclear Reactor / 日本語: 原子炉 / Origin: `ic2:nuclear_reactor` / New: `bcn:reactor`
 * レシピ: `Advanced Circuit` x1 + `Reactor Chamber` x3 + `Generator` x1 -> `Nuclear Reactor` x1
 * レシピ配置図: `0A0` / `BBB` / `0C0`
 * 概要: ウランを使うことで莫大な発電量を得ることが出来る原子炉. ウランセル1個当たり1,000,000EU(10EU/t)発電する. 熱量を管理することで安全な運用が可能. レッドストーン入力で発電を停止することができる.
+* EFP: メルトダウン時に一括加算
 * 専用GUI: 有 — 燃料セル/冷却部品の配置と稼働管理
 * 実装方法: 発電量(発電速度): ウランセル1個当たり 1,000,000EU(5EU/t)
 
@@ -979,7 +989,7 @@
 ### Blulectric Alloy Furnace / 青電力合金かまど / PR
 
 * 実装状態: [ ]
-* 名称: Blulectric Alloy Furnace / 日本語: 青電力合金かまど / Origin: `-` / New: `bcn:blulectric_alloy_furnace`
+* 名称: Blulectric Alloy Furnace / 日本語: 青電力合金かまど / Origin: `-` / New: `bcn:alloy_smelter`
 * レシピ: `Bricks` x5 + `Iron Ingot` x2 + `Electrotine Alloy Ingot` -> `Blulectric Alloy Furnace` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ◆青電力消費 青電力で動く合金かまど. かまどが合金かまどになっただけで、仕様は青電力かまどと同じ.
@@ -1003,7 +1013,7 @@
 ### BatteryBox / 蓄電器、バッテリーボックス / PR
 
 * 実装状態: [ ]
-* 名称: BatteryBox / 日本語: 蓄電器、バッテリーボックス / Origin: `projectred_expansion:battery_box` / New: `bcn:batterybox`
+* 名称: BatteryBox / 日本語: 蓄電器、バッテリーボックス / Origin: `projectred_expansion:battery_box` / New: `bcn:bt_battery_box`
 * レシピ: `Battery` x4 + `Wooden Planks` x1 + `Iron Ingot` x3 + `Electrotine Alloy Ingot` x1 -> `BatteryBox` x1
 * レシピ配置図: `ABA` / `ACA` / `CDC`
 * 概要: ◆青電力貯蓄 発電した青電力を貯めておく蓄電器. BTバッテリーと相互に充電できる. 破壊しアイテム化しても中の蓄電量は保持される. ただし電圧は保持されないので多少のロスが生じる.
@@ -1031,6 +1041,7 @@
 * レシピ: `Coal And Charcoal` x3 + `Glass` x3 + `Circuit` x2 + `Generator` x1 -> `Solar Panel` x1
 * レシピ配置図: `ABA` / `BAB` / `CDC`
 * 概要: ◆青電力生産 太陽光を青電力に変えるパネル. 青電力のメイン生産源. 真上から遮蔽物なしに降り注ぐ太陽光以外の光源では動作しない （ガラス等の透明ブロックは可）ので、夜間は動作させられない. IC2の太陽光発電機同様、1枚1枚の単位時間あたりの生産効率は低いので、 大量の青電力を確保するためには敷地が必要. ちなみに、これ1個作るのにニコライトパウダーが36個も必要.
+* EFP: -1.0e-6/t (稼働中、クリーン電力のため減算)
 * 専用GUI: 無
 * 実装方法: 発電量(発電速度): 13,050EU/day (1EU/t)
 
@@ -1055,6 +1066,7 @@
 * レシピ: `Iron Ingot` x6 + `Brass Ingot` + `Blulectric Motor` + `Electrotine Alloy Ingot` -> `Kinetic Generator` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: ◆青電力生産 風力発電機. これだけには役に立たず風力タービンか風車をセットする必要がある. セットする羽根の種類によって設置すべき向きが変わるので注意が必要. 発電効率はそこそこ高めで、雨の日は発電量が増える.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 無
 * 実装方法: 
 

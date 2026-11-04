@@ -47,6 +47,7 @@
 * レシピ: `Iron Gear` x3 + `Redstone` x1 + `Gold Gear` x2 + `Diamond Gear` x2 + `Diamond Pickaxe` x1 -> `Quarry` x1
 * レシピ配置図: `ABA` / `CAC` / `DED`
 * 概要: 稼動にはエンジン動力が必要. 採掘マシンその2. 露天掘り機. ボーリングマシンの強化版で、1列だけでなく広い範囲を採掘できる. ただし作成コストが高い、範囲指定などの要素がある、 低出力エンジンでは動かし辛いなど、初心者にはハードルが高い面もある. またBC7よりデザインが変化. 作業状況に応じたランプが点灯するようになっている.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 採掘範囲と回収物の確認
 * 実装方法: ! style='vertical-align:MIDDLE;background-color:lightgray;' rowspan='2'|燃料x1での採掘数(クァーリー) [engine] / 石エンジン …… バランスの取れたエンジン。大抵のマシンを動かせるが、クァーリー・リファイナリー・レーザー等には出力不足。 [engine]
 
@@ -83,6 +84,7 @@
 * レシピ: `Complex Circuit` x1 + `Nether Bricks` x2 + `Alloy Smelter` x1 + `Machine Tank` x2 + `Advanced Machine Block` x1 -> `Refinery` x1
 * レシピ配置図: `0A0` / `BCB` / `DED`
 * 概要: 稼動にはエンジン動力が必要. "黒オイル"を濾過蒸留して"金オイル"に変換する、オイル精製マシン. v3.2.0から稼動方式が変わってエネルギー減衰が無くなり、 エンジン直付けでも問題なく動かせるようになった.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 精製フィルタとタンク管理
 * 実装方法: 石エンジン …… バランスの取れたエンジン。大抵のマシンを動かせるが、クァーリー・リファイナリー・レーザー等には出力不足。 [engine] / ＜バイオエタノールの精製＞ForestryForMinecraftを導入している場合、リファイナリーを使ってもバイオ燃料(緑)からバイオエタノール(橙)を精製する事ができる。これに関しても装置内のGUIの操作は必須でなく、単に液体パイプを使ってバイオ燃料を流し込むか、容器を使ってバイオ燃料を投入するかするだけで普通に液 [mach1]
 
@@ -91,7 +93,7 @@
 ### Land Mark / 青マーカー / BC
 
 * 実装状態: [ ]
-* 名称: Land Mark / 日本語: 青マーカー / Origin: `-` / New: `bcn:land_mark`
+* 名称: Land Mark / 日本語: 青マーカー / Origin: `-` / New: `bcn:landmark`
 * レシピ: `Lapis Lazuli` x1 + `Redstone Torch` x1 -> `Land Mark` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: "クァーリー"、"フィラー"、"製図机"の3マシンを設置するに当たり、 その前段階として作業範囲を指定するのに使うマーカーロッド. 2本使って直線範囲、3本使って面範囲、4本使って空間範囲を……と、 こればかりは百聞は一見に如かず、図を見た方が早いので、 詳細解説（青マーカーでの範囲指定）の項目を参照の事. 地味に光度8(レッドストーントーチより1高い)の光を発している.
@@ -287,6 +289,7 @@
 * レシピ: `Iron Ingot` x5 + `Furnace` x1 -> `Iron Furnace` x1
 * レシピ配置図: `0A0` / `A0A` / `ABA`
 * 概要: 
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 機械操作画面
 * 実装方法: 必要電力 (最低連続動作量): なし
 
@@ -299,6 +302,7 @@
 * レシピ: `Circuit` x1 + `Redstone` x2 + `Furnace` x1 + `Machine Block` x1 -> `Electric Furnace` x1
 * レシピ配置図: `0A0` / `BCB` / `0D0`
 * 概要: 序盤に作っておきたい機械の一つ. 電気で動くかまどで精錬速度はさらに1.125倍. リソース不要な発電機と組み合わせれば燃料要らず.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 電気精錬
 * 実装方法: 必要電力 (最低連続動作量): 313EU(3EU/t) ; 電気炉、リサイクル装置はオーバークロッカーを1枚使用した方が効率が良くなる。 [machines]
 
@@ -311,6 +315,7 @@
 * レシピ: `Copper Ingot` x7 + `Electric Furnace` x1 + `Advanced Machine Block` x1 -> `Induction Furnace` x1
 * レシピ配置図: `AAA` / `ABA` / `ACA`
 * 概要: IC2で追加された超高性能炉. 精錬スロットが2つある. 非常にスロースターターで時間が経つと精錬速度がかなり速くなり、同時に効率もあがる. 火を落とすとゆっくり冷えていき、冷えてる状態から暖めるのは時間が掛かる. 一度に大量の精錬がしたい時に非常に役に立つ. また、レッドストーンの動力を入力しておけば1EU/tで空焚きし、炉が温まった状態を作成、維持出来る. 中圧まで対応. アップグレードモジュールはセットできない.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 機械操作画面
 * 実装方法: 必要電力 (最低連続動作量): 6000EU(0% heat時) (16EU/t) 208EU(100% heat時) (16 EU/t) ; 誘導加熱炉は非常に精錬が速く、最大速度での精錬を自動化するにはホッパーでは力不足であり、各種MODを用いる必要がある。 [machines]
 
@@ -323,6 +328,7 @@
 * レシピ: `Stone` x6 + `Machine Block` x1 + `Circuit` x1 -> `Compressor` x1
 * レシピ配置図: `A0A` / `ABA` / `ACA`
 * 概要: 色々な物を圧縮出来る装置. 原発を作るなら必須となる.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 圧縮処理
 * 実装方法: 必要電力 (最低連続動作量): 625EU(2EU/t)
 
@@ -335,6 +341,7 @@
 * レシピ: `Treetap` x4 + `Machine Block` x1 + `Circuit` x1 -> `Extractor` x1
 * レシピ配置図: `ABA` / `ACA`
 * 概要: 序盤に作っておきたい機械の一つ. ゴムの木からゴムを抽出する時や燃料セルなどで使う.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 抽出処理
 * 実装方法: 必要電力 (最低連続動作量): 313EU(2EU/t)
 
@@ -347,6 +354,7 @@
 * レシピ: `Flint` x3 + `Cobblestone` x2 + `Machine Block` x1 + `Circuit` x1 -> `Macerator` x1
 * レシピ配置図: `AAA` / `BCB` / `0D0`
 * 概要: 序盤に作っておきたい機械の一つ. 鉱物1個を粉末2つに変換する. 粉末は精錬することでインゴットになるので、実質的に鉱物の取得量を二倍に出来る装置. また、インゴットを1つの粉末にすることや、丸石を粉砕機にかけることで砂にすることもできる.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 粉砕処理
 * 実装方法: 必要電力 (最低連続動作量): 625EU(2EU/t)
 
@@ -379,7 +387,7 @@
 ### Pump / ポンプ装置 / IC2
 
 * 実装状態: [ ]
-* 名称: Pump / 日本語: ポンプ装置 / Origin: `ic2:pump` / New: `bcn:pump`
+* 名称: Pump / 日本語: ポンプ装置 / Origin: `ic2:pump` / New: `bcn:ic2_pump`
 * レシピ: `Empty Cell` x4 + `Circuit` x1 + `Machine Block` x1 + `Mining Pipe Shaft` x2 + `Treetap` x1 -> `Pump` x1
 * レシピ配置図: `ABA` / `ACA` / `DED`
 * 概要: 水や溶岩を汲み取れる装置. セルを入れておくと下にある液体を汲み取る. 隣にチェストがあると、そちらに水の入ったセルを入れる. また、チェスト内に空のバケツがあればそれに汲み取ってくれる. 掘削機と地熱発電機を隣接させると溶岩を汲み上げ自動で燃料の補給も可能 (ポンプに空セルを入れておくことでセルを消費せずに発電機へ溶岩を送り込める) 溶岩源でなく溶岩流でも汲み上げられるので、実質的に永久機関となる. また、チェストと発電機が隣接していた場合は発電機が優先される.
@@ -415,10 +423,11 @@
 ### Canning Machine / 缶詰製造機 / IC2
 
 * 実装状態: [ ]
-* 名称: Canning Machine / 日本語: 缶詰製造機 / Origin: `ic2:canner` / New: `bcn:canning_machine`
+* 名称: Canning Machine / 日本語: 缶詰製造機 / Origin: `ic2:canner` / New: `bcn:canner`
 * レシピ: `Tin Ingot` x7 + `Circuit` x1 + `Stone Canner` x1 -> `Canning Machine` x1
 * レシピ配置図: `ABA` / `ACA` / `AAA`
 * 概要: 食べ物を缶詰にしたり燃料缶やジェットパックに燃料を注入したり出来る装置. 缶詰を作るにはその食べ物の空腹回復量と同数だけ缶が必要になる. マイナス効果を持つ食べ物を缶詰にした場合、マイナス効果を引き継ぐので注意.
+* EFP: +2.8e-6/t (稼働中)
 * 専用GUI: 有 — 缶詰/封入処理
 * 実装方法: 必要電力 (最低連続動作量): ？EU(1EU/t)
 
@@ -631,7 +640,7 @@
 ### Cropnalyzer / 作物分析機 / IC2
 
 * 実装状態: [ ]
-* 名称: Cropnalyzer / 日本語: 作物分析機 / Origin: `-` / New: `bcn:cropnalyzer`
+* 名称: Cropnalyzer / 日本語: 作物分析機 / Origin: `-` / New: `bcn:crop_analyzer`
 * レシピ: `Glass` x1 + `Electronic Circuit` x1 + `Redstone` x4 + `Copper Cable` x2 -> `Cropnalyzer` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -667,7 +676,7 @@
 ### Cropnalyzer / 作物分析機 / IC2
 
 * 実装状態: [ ]
-* 名称: Cropnalyzer / 日本語: 作物分析機 / Origin: `-` / New: `bcn:cropnalyzer`
+* 名称: Cropnalyzer / 日本語: 作物分析機 / Origin: `-` / New: `bcn:crop_analyzer`
 * レシピ: `Glass` x1 + `Electronic Circuit` x1 + `Redstone` x4 + `Copper Cable` x2 -> `Cropnalyzer` x1
 * レシピ配置図: `[000]` / `[000]` / `[000]`
 * 概要: 
@@ -783,3 +792,44 @@
 * 実装方法: 
 
 ![](assets/tech_items/pr_CraftChargingBench.png)
+
+### Planter / 自動栽培機 / BCN
+
+* 実装状態: [~]
+* 名称: Planter / 日本語: 自動栽培機 / Origin: `-` / New: `bcn:planter`
+* レシピ: なし
+* レシピ配置図: なし
+* EFP: +2.8e-6/t (稼働中)
+* 概要: 自身を中心とした 5x5 (自ブロックを除く 24 区画) の作物層を走査し、成熟作物の収穫と空き耕地への種まきを自動で行う農業機械. IC2 の Crop-Matron の発展相当.
+* 専用GUI: 有 — 種スロット 0-8、収穫スロット 9-17 の 18 スロット
+* 実装方法: MJ 駆動 (許容圧 MV、内部 1000 MJ、植付 10 MJ/回・収穫 20 MJ/回、10 tick 間隔). 収穫物は隣接 Container へ自動放出
+
+### Cannon / キャノン砲 / BCN
+
+* 実装状態: [~]
+* 名称: Cannon / 日本語: キャノン砲 / Origin: `-` / New: `bcn:cannon`
+* レシピ: なし
+* レシピ配置図: なし
+* 概要: 砲弾 (`bcn:cannonball`) を発射する攻城兵器. 拠点攻め・防衛用の大型兵器.
+* 専用GUI: 有 — 砲弾・装薬の投入
+* 実装方法: `BcnCannonBlock` (BcnArtilleryBlock 系) として登録済み
+
+### Trebuchet / トレビュシェット / BCN
+
+* 実装状態: [~]
+* 名称: Trebuchet / 日本語: トレビュシェット / Origin: `-` / New: `bcn:trebuchet`
+* レシピ: なし
+* レシピ配置図: なし
+* 概要: 投石器弾 (`bcn:siege_shot`) を放物線で射出する攻城兵器. キャノン砲より大型で長射程.
+* 専用GUI: 有 — 弾の投入
+* 実装方法: `BcnTrebuchetBlock` (BcnArtilleryBlock 系) として登録済み
+
+### MJ Source / MJ Consumer / MJデバッグ電源・負荷 / BCN
+
+* 実装状態: [x]
+* 名称: MJ Source / MJ Consumer / 日本語: MJデバッグ電源・負荷 / Origin: `-` / New: `bcn:mj_source` / `bcn:mj_consumer`
+* レシピ: なし (デバッグ用)
+* レシピ配置図: なし
+* 概要: MJ ネットワーク検証用の無限電源・消費ブロック. 開発・検証専用で通常プレイでは入手しない.
+* 専用GUI: 無
+* 実装方法: `BcnMjSourceBlock` + `MjSourceBlockEntity`

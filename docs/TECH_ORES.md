@@ -4,69 +4,43 @@
 
 BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの資源.
 
-### Oil / 黒オイル / BC
+### `Oil` / `黒オイル` / BC
 
-* 実装状態: [ ]
-* 名称: Oil / 日本語: 黒オイル / Origin: `-` / New: `bcn:oil`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
-* 概要: 
-* 専用GUI: 無
-* 実装方法: 生成条件: 油溜まり=脈14×3個/一様8〜56(砂漠・海洋のみ) + 同1個/-32〜56(全域). 地表油田=砂漠1/200・海洋1/250, 砂漠油湖=1/80 ; 稼動にはレッドストーン入力だけでなく、「溶岩」or「黒オイル」or「金オイル」が燃料として必要(左のゲージ)また、冷却用に「水」の搬入も半必須で(右のゲージ)、無いと長時間稼動させ続けた場合、最終的に必ず爆発する。これらの液体の搬入はバケツでも行えるが、バケツリレーが大変になるため、大抵は「ポンプ」「液体タンク」「液体 [engine] / 黒オイルを燃料に使った場合、出力(MJ/t)は石エンジンの3倍で、バケツ1杯分が1050秒燃焼。出力×燃焼時間で見た場合、総合的にはバケツ1杯分で石エンジン(木炭1個)の39.375倍の仕事をする計算。廃熱の発生は多く、冷却水が枯渇してから爆発まで約14分ほどしかない。 [engine]
+* レシピ配置図: なし
+* 概要: 稀にマップ上に油田形式で発見できる液体. 油田は砂漠・海洋バイオーム、ジ・エンドで見つかりやすい。特に砂漠では、油田と別にオイル溜まりが生成される事がある。砂漠と海洋に油田バイオームがあり、見つけることさえできれば大量のオイルが確保できる。大型油田の底には油源泉が存在する可能性があり、存在していればそこからまれに黒オイルが湧き出す。液体としての性質は、無限水源が作れない以外は実質「黒くなった水」、エンダーマンやブレイズはダメージを受け、サトウキビも植えられ、溶岩を黒曜石にでき、プレイヤーが泳いでも毒やダメージは受けない。広がる速度は遅く、溶岩のように3マスまでしか広がらない。近くに炎があると燃え移るので注意。燃えると油源は消失する（油流になる）が、油流は自然消滅するまで燃え続ける。
+* 専用GUI: なし
+* 実装方法: 生成条件: 油溜まり=脈14×3個/一様8〜56(砂漠・海洋のみ) + 同1個/-32〜56(全域). 地表油田=砂漠1/200・海洋1/250, 砂漠油湖=1/80
 
 ![](assets/tech_items/bc_BlockOil.png)
 
-### Oil Bucket / 黒オイルバケツ / BC
+### `Oil Bucket` / `黒オイルバケツ` / BC
 
-* 実装状態: [ ]
+
 * 名称: Oil Bucket / 日本語: 黒オイルバケツ / Origin: `-` / New: `bcn:oil_bucket`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
-* 概要: 
-* 専用GUI: 無
-* 実装方法: 生成条件: 油溜まり=脈14×3個/一様8〜56(砂漠・海洋のみ) + 同1個/-32〜56(全域). 地表油田=砂漠1/200・海洋1/250, 砂漠油湖=1/80
+* レシピ配置図: なし
+* 概要: `Oil` をバケツですくうと手に入る. 他にも、`Oil` の入ったタンクをバケツで右クリしても手に入る.
+* 専用GUI: なし
+* 実装方法:
 
 ![](assets/tech_items/bc_CraftingOilBucket.png)
 
 ### Fuel Bucket / 金オイルバケツ / BC
 
-* 実装状態: [ ]
+
 * 名称: Fuel Bucket / 日本語: 金オイルバケツ / Origin: `-` / New: `bcn:fuel_bucket`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
-* 概要: 
+* レシピ配置図: なし
+* 概要: `Oil` をバケツですくうと手に入る. 他にも、`Oil` の入ったタンクをバケツで右クリしても手に入る.
 * 専用GUI: 無
 * 実装方法: リファイナリーでの精製生成物
 
 ![](assets/tech_items/bc_IconFuelBucket.png)
 
-### Template / テンプレート / BC
-
-* 実装状態: [ ]
-* 名称: Template / 日本語: テンプレート / Origin: `buildcraftbuilders:snapshot#0` / New: `bcn:template`
-* レシピ: `Paper` x8 + `Dye Black` x1 -> `Template` x1
-* レシピ配置図: `AAA` / `ABA` / `AAA`
-* 概要: 下記の製図机で使用する未記入状態の製図. 指定範囲内のブロック情報を0(＝ある)か1(=ない)かだけで記録する. 個々のブロックの種類までは記憶できない代わりに、 記録した再現する時はプレイヤーが任意の建材を使用できる. 1種類のブロックを使った単純な構造物を反復作成する場合に向く.
-* 専用GUI: 無
-* 実装方法: 
-
-![](assets/tech_items/bc_CraftTemplate2.png)
-
-### Redstone Crystal / レッドストーンクリスタル / BC
-
-* 実装状態: [ ]
-* 名称: Redstone Crystal / 日本語: レッドストーンクリスタル / Origin: `-` / New: `bcn:redstone_crystal`
-* レシピ: `Redstone Block` x1 -> `Redstone Crystal` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
-* 概要: 中間素材. 精密作業台で作成.
-* 専用GUI: 無
-* 実装方法: 
-
-<!-- 画像なし -->
-
 ### Energy Crystal / エナジークリスタル / IC2
 
-* 実装状態: [ ]
+
 * 名称: Energy Crystal / 日本語: エナジークリスタル / Origin: `ic2:energy_crystal` / New: `bcn:energy_crystal`
 * レシピ: `Redstone` x8 + `Diamond` x1 -> `Energy Crystal` x1
 * レシピ配置図: `AAA` / `ABA` / `AAA`
@@ -78,7 +52,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Lapotron Crystal / ラポトロンクリスタル / IC2
 
-* 実装状態: [ ]
+
 * 名称: Lapotron Crystal / 日本語: ラポトロンクリスタル / Origin: `ic2:lapatron_crystal` / New: `bcn:lapotron_crystal`
 * レシピ: `Lapis Lazuli` x6 + `Circuit` x2 + `Energy Crystal` x1 -> `Lapotron Crystal` x1
 * レシピ配置図: `ABA` / `ACA` / `ABA`
@@ -90,7 +64,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Tesla Coil / テスラコイル / IC2
 
-* 実装状態: [ ]
+
 * 名称: Tesla Coil / 日本語: テスラコイル / Origin: `ic2:tesla_coil` / New: `bcn:tesla_coil`
 * レシピ: `Redstone` x5 + `MV Transformer` x1 + `Refined Iron Ingot` x2 + `Circuit` x1 -> `Tesla Coil` x1
 * レシピ配置図: `AAA` / `ABA` / `CDC`
@@ -102,7 +76,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### IndustrialTNT / 工業用TNT / IC2
 
-* 実装状態: [ ]
+
 * 名称: IndustrialTNT / 日本語: 工業用TNT / Origin: `ic2:itnt` / New: `bcn:industrialtnt`
 * レシピ: `Flint` x6 + `Tnt` x3 -> `IndustrialTNT` x4
 * レシピ配置図: `ABA` / `ABA` / `ABA`
@@ -114,7 +88,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Rubber Sheet / ラバーシート / IC2
 
-* 実装状態: [ ]
+
 * 名称: Rubber Sheet / 日本語: ラバーシート / Origin: `ic2:rubber_sheet` / New: `bcn:rubber_sheet`
 * レシピ: `Rubber` x6 -> `Rubber Sheet` x3
 * レシピ配置図: `AAA` / `AAA`
@@ -126,10 +100,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Refined Iron / 精錬鉄 / IC2
 
-* 実装状態: [ ]
-* 名称: Refined Iron / 日本語: 精錬鉄 / Origin: `-` / New: `bcn:refined_iron`
+
+* 名称: Refined Iron / 日本語: 精錬鉄 / Origin: `-` / New: `bcn:steel_ingot`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 鉄インゴットを更に精錬するとことで精製出来る上質な鉄. IC2ではこれを主体として機械や道具を作ることになる. 粉砕すると普通の鉄の粉になるので、普通の鉄に戻すことが可能.
 * 専用GUI: 無
 * 実装方法: 
@@ -138,7 +112,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Mixed Metal Ingot / 合金インゴット / IC2
 
-* 実装状態: [ ]
+
 * 名称: Mixed Metal Ingot / 日本語: 合金インゴット / Origin: `ic2:ingot_advanced_alloy` / New: `bcn:mixed_metal_ingot`
 * レシピ: `Refined Iron Ingot` x3 + `Bronze Ingot` x3 + `Aluminium` x3 -> `Mixed Metal Ingot` x2
 * レシピ配置図: `AAA` / `BBB` / `CCC`
@@ -150,10 +124,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Advanced Alloy / 合金板 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Advanced Alloy / 日本語: 合金板 / Origin: `-` / New: `bcn:advanced_alloy`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 上の合金インゴットを圧縮機にかけたもの.
 * 専用GUI: 無
 * 実装方法: 
@@ -162,10 +136,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Dense Copper Plate / 銅板 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Dense Copper Plate / 日本語: 銅板 / Origin: `-` / New: `bcn:dense_copper_plate`
 * レシピ: `Copper Ingot` x8 -> `Dense Copper Plate` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 銅インゴット8枚を圧縮機にかけると出来る中間素材.
 * 専用GUI: 無
 * 実装方法: 
@@ -174,10 +148,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Iridium Ore / イリジウム鉱石 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Iridium Ore / 日本語: イリジウム鉱石 / Origin: `-` / New: `bcn:iridium_ore`
 * レシピ: `Iridium Ore` x4 + `Advanced Alloy` x4 + `Diamond` x1 -> `Iridium Ore` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: マターを組み合わせることでイリジウム鉱石が製作可能. イリジウム鉱石を組み合わせることでイリジウム板が製作可能.
 * 専用GUI: 無
 * 実装方法: 
@@ -186,7 +160,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Iridium Plate / イリジウムプレート / IC2
 
-* 実装状態: [ ]
+
 * 名称: Iridium Plate / 日本語: イリジウムプレート / Origin: `ic2:plate_iridium` / New: `bcn:iridium_plate`
 * レシピ: `Iridium Ore` x4 + `Plate Advanced Alloy` x4 + `Diamond` x1 -> `Iridium Plate` x1
 * レシピ配置図: `ABA` / `BCB` / `ABA`
@@ -198,10 +172,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Small Pile of Iron Dust / 小さな鉄の粉 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Small Pile of Iron Dust / 日本語: 小さな鉄の粉 / Origin: `-` / New: `bcn:small_pile_of_iron_dust`
 * レシピ: `Small Pile of Iron Dust` x5 + `Tin Dust` x4 / `Copper Dust` x4 + `スズの粉5 鉄の粉小さな鉄の粉` x2 -> `Small Pile of Iron Dust` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 鉄の粉を別の方法で作るためのレシピ. 2つ組み合わせることで鉄の粉になる.
 * 専用GUI: 無
 * 実装方法: 
@@ -210,10 +184,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Coal Dust / 石炭の粉 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Coal Dust / 日本語: 石炭の粉 / Origin: `-` / New: `bcn:coal_dust`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 石炭を粉砕機で砕いたもの. 木炭で作ることは出来ない.
 * 専用GUI: 無
 * 実装方法: 
@@ -222,7 +196,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Bronze Dust / ブロンズの粉 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Bronze Dust / 日本語: ブロンズの粉 / Origin: `ic2:dust_bronze` / New: `bcn:bronze_dust`
 * レシピ: `Bronze Dust Block` x1 -> `Bronze Dust` x9
 * レシピ配置図: `[不定形]`
@@ -234,10 +208,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Clay Dust / 粘土の粉 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Clay Dust / 日本語: 粘土の粉 / Origin: `-` / New: `bcn:clay_dust`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 粘土を粉砕機で砕いたもの.
 * 専用GUI: 無
 * 実装方法: 
@@ -246,10 +220,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Carbon Plate / カーボンプレート / IC2
 
-* 実装状態: [ ]
+
 * 名称: Carbon Plate / 日本語: カーボンプレート / Origin: `-` / New: `bcn:carbon_plate`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: ナノスーツなどの材料になる.
 * 専用GUI: 無
 * 実装方法: 
@@ -258,7 +232,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Coal Ball / 石炭の玉 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Coal Ball / 日本語: 石炭の玉 / Origin: `ic2:coal_ball` / New: `bcn:coal_ball`
 * レシピ: `Coal Dust` x8 + `Flint` x1 -> `Coal Ball` x1
 * レシピ配置図: `AAA` / `ABA` / `AAA`
@@ -270,10 +244,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Compressed Coal Ball / 圧縮した石炭玉 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Compressed Coal Ball / 日本語: 圧縮した石炭玉 / Origin: `-` / New: `bcn:compressed_coal_ball`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 石炭の玉を圧縮したもの.
 * 専用GUI: 無
 * 実装方法: 
@@ -282,7 +256,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Coal Chunk / 石炭の塊 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Coal Chunk / 日本語: 石炭の塊 / Origin: `ic2:coal_chunk` / New: `bcn:coal_chunk`
 * レシピ: `Bio Chunk` x1 -> `Coal Chunk` x1
 * レシピ配置図: `[不定形]`
@@ -294,7 +268,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Hydrated Coal Dust / 液状化石炭 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Hydrated Coal Dust / 日本語: 液状化石炭 / Origin: `ic2:dust_hydrated_coal` / New: `bcn:hydrated_coal_dust`
 * レシピ: `Coal Dust` x8 + `Water` x1 -> `Hydrated Coal Dust` x8
 * レシピ配置図: `AAA` / `ABA` / `AAA`
@@ -306,10 +280,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### H.Coal / 圧縮した液化石炭 / IC2
 
-* 実装状態: [ ]
+
 * 名称: H.Coal / 日本語: 圧縮した液化石炭 / Origin: `-` / New: `bcn:h_coal`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 液状化石炭を圧縮したもの.
 * 専用GUI: 無
 * 実装方法: 
@@ -318,7 +292,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Fuel Can / 空の燃料缶 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Fuel Can / 日本語: 空の燃料缶 / Origin: `ic2:fuel_can` / New: `bcn:fuel_can`
 * レシピ: `Tin Ingot` x7 -> `Fuel Can` x1
 * レシピ配置図: `0AA` / `A0A` / `AAA`
@@ -330,10 +304,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Fuel Can_Filled / 燃料缶 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Fuel Can_Filled / 日本語: 燃料缶 / Origin: `-` / New: `bcn:fuel_can_filled`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 燃料を詰めた状態の燃料缶で鉄のかまどや火力発電の燃料に使う. 缶詰製造機を使うことで燃料を補充出来る. 燃料を詰め込むにはバイオ燃料セルもしくは石炭燃料セルが6個必要.
 * 専用GUI: 無
 * 実装方法: 
@@ -342,10 +316,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Rubbertree Wood / ゴムの木 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Rubbertree Wood / 日本語: ゴムの木 / Origin: `-` / New: `bcn:rubbertree_wood`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: ゴムの木は湿地帯のバイオームに多く見られ、寒冷地では群生量が少ない. ゴムの木の葉を壊すとゴムの木の苗木が手に入る. ゴムの木を伐採、もしくは樹液が出ている部分にツリータップを使うと樹液が手に入る. 樹液を採取した後、時間が経つと再び採取できるようになる. 樹液が復活する前に再度ツリータップを使っても樹液が追加で手に入る可能性があるが、穴が潰れて樹液が出てこなくなる可能性もあるので注意. 樹液は粘着ピストンや松明のレシピ代わりとして使うことも出来る. また、ブロックの上に配置することができ、その上を歩くと移動速度が遅くなり、ジャンプも低くなる. ゴムの木の原木は、作業台で加工するとジャングルの木からできるものと同じ木材が3個に、 精錬するとジャングルの木の原木になる.
 * 専用GUI: 無
 * 実装方法: 
@@ -354,7 +328,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Rubber / ゴム / IC2
 
-* 実装状態: [ ]
+
 * 名称: Rubber / 日本語: ゴム / Origin: `ic2:rubber` / New: `bcn:rubber`
 * レシピ: `Sticky Resin` x1 -> `Rubber` x1
 * レシピ配置図: `[不定形]`
@@ -366,7 +340,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Rubber Boots / ゴムブーツ / IC2
 
-* 実装状態: [ ]
+
 * 名称: Rubber Boots / 日本語: ゴムブーツ / Origin: `ic2:armor_hazmat_boots` / New: `bcn:rubber_boots`
 * レシピ: `Rubber` x6 + `Wool` x1 -> `Rubber Boots` x1
 * レシピ配置図: `A0A` / `A0A` / `ABA`
@@ -378,10 +352,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Bronze Armor / ブロンズアーマー / IC2
 
-* 実装状態: [ ]
+
 * 名称: Bronze Armor / 日本語: ブロンズアーマー / Origin: `-` / New: `bcn:bronze_armor`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 青銅製のアーマー. 耐久値が鉄製のものより1.25倍ほど多い.
 * 専用GUI: 無
 * 実装方法: 
@@ -390,10 +364,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Bronze Tools / ブロンズ製工具 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Bronze Tools / 日本語: ブロンズ製工具 / Origin: `-` / New: `bcn:bronze_tools`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: ブロンズ製のツール. 掘る性能は鉄製ツールと同等. 耐久度は鉄製ツールの1.25倍. 鉄の消費が多いことによる救済措置.
 * 専用GUI: 無
 * 実装方法: 
@@ -402,7 +376,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Industrial Credit / コイン / IC2
 
-* 実装状態: [ ]
+
 * 名称: Industrial Credit / 日本語: コイン / Origin: `ic2:coin` / New: `bcn:industrial_credit`
 * レシピ: `Coin 8x` x1 -> `Industrial Credit` x8
 * レシピ配置図: `[不定形]`
@@ -414,10 +388,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### GrowStone Dusts / グロウストーンの粉 / IC2
 
-* 実装状態: [ ]
+
 * 名称: GrowStone Dusts / 日本語: グロウストーンの粉 / Origin: `-` / New: `bcn:growstone_dusts`
 * レシピ: `Redstone` x5 + `Gold Dust` x4 -> `GrowStone Dusts` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: グロウストーンの粉の追加レシピ.
 * 専用GUI: 無
 * 実装方法: 
@@ -426,10 +400,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Refined Iron / 精錬鉄 / IC2
 
-* 実装状態: [ ]
-* 名称: Refined Iron / 日本語: 精錬鉄 / Origin: `-` / New: `bcn:refined_iron`
+
+* 名称: Refined Iron / 日本語: 精錬鉄 / Origin: `-` / New: `bcn:steel_ingot`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 鉄インゴットを更に精錬するとことで精製出来る上質な鉄. IC2ではこれを主体として機械や道具を作ることになる. 粉砕すると普通の鉄の粉になるので、普通の鉄に戻すことが可能.
 * 専用GUI: 無
 * 実装方法: 
@@ -438,7 +412,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Mixed Metal Ingot / 合金インゴット / IC2
 
-* 実装状態: [ ]
+
 * 名称: Mixed Metal Ingot / 日本語: 合金インゴット / Origin: `ic2:ingot_advanced_alloy` / New: `bcn:mixed_metal_ingot`
 * レシピ: `Refined Iron Ingot` x3 + `Bronze Ingot` x3 + `Aluminium` x3 -> `Mixed Metal Ingot` x2
 * レシピ配置図: `AAA` / `BBB` / `CCC`
@@ -450,10 +424,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Advanced Alloy / 合金板 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Advanced Alloy / 日本語: 合金板 / Origin: `-` / New: `bcn:advanced_alloy`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 上の合金インゴットを圧縮機にかけたもの.
 * 専用GUI: 無
 * 実装方法: 
@@ -462,10 +436,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Dense Copper Plate / 銅板 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Dense Copper Plate / 日本語: 銅板 / Origin: `-` / New: `bcn:dense_copper_plate`
 * レシピ: `Copper Ingot` x8 -> `Dense Copper Plate` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 銅インゴット8枚を圧縮機にかけると出来る中間素材.
 * 専用GUI: 無
 * 実装方法: 
@@ -474,7 +448,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Iridium Plate / イリジウム鉱石、イリジウムプレート / IC2
 
-* 実装状態: [ ]
+
 * 名称: Iridium Plate / 日本語: イリジウム鉱石、イリジウムプレート / Origin: `ic2:plate_iridium` / New: `bcn:iridium_plate`
 * レシピ: `Iridium Ore` x4 + `Plate Advanced Alloy` x4 + `Diamond` x1 -> `Iridium Plate` x1
 * レシピ配置図: `ABA` / `BCB` / `ABA`
@@ -486,10 +460,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Small Pile of Iron Dust / 小さな鉄の粉 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Small Pile of Iron Dust / 日本語: 小さな鉄の粉 / Origin: `-` / New: `bcn:small_pile_of_iron_dust`
 * レシピ: `Small Pile of Iron Dust` x5 + `Tin Dust` x4 / `Copper Dust` x4 + `Tin Dust` x5 / `鉄の粉小さな鉄の粉` x2 -> `Small Pile of Iron Dust` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 鉄の粉を別の方法で作るためのレシピ. 2つ組み合わせることで鉄の粉になる.
 * 専用GUI: 無
 * 実装方法: 
@@ -498,10 +472,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Coal Dust / 石炭の粉 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Coal Dust / 日本語: 石炭の粉 / Origin: `-` / New: `bcn:coal_dust`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 石炭を粉砕機で砕いたもの. 木炭で作ることは出来ない.
 * 専用GUI: 無
 * 実装方法: 
@@ -510,10 +484,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Bronze Dusts / ブロンズの粉 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Bronze Dusts / 日本語: ブロンズの粉 / Origin: `-` / New: `bcn:bronze_dusts`
 * レシピ: `Copper Dust` x3 + `Tin Dust` x1 -> `Bronze Dusts` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 銅の粉とスズの粉を混ぜたもの. 精錬することでインゴットになる.
 * 専用GUI: 無
 * 実装方法: 
@@ -522,10 +496,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Clay Dust / 粘土の粉 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Clay Dust / 日本語: 粘土の粉 / Origin: `-` / New: `bcn:clay_dust`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 粘土を粉砕機で砕いたもの.
 * 専用GUI: 無
 * 実装方法: 
@@ -534,10 +508,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Carbon Plate / カーボンプレート / IC2
 
-* 実装状態: [ ]
+
 * 名称: Carbon Plate / 日本語: カーボンプレート / Origin: `-` / New: `bcn:carbon_plate`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: ナノスーツなどの材料になる.
 * 専用GUI: 無
 * 実装方法: 
@@ -546,7 +520,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Coal Ball / 石炭の玉 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Coal Ball / 日本語: 石炭の玉 / Origin: `ic2:coal_ball` / New: `bcn:coal_ball`
 * レシピ: `Coal Dust` x8 + `Flint` x1 -> `Coal Ball` x1
 * レシピ配置図: `AAA` / `ABA` / `AAA`
@@ -558,10 +532,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Compressed Coal Ball / 圧縮した石炭玉 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Compressed Coal Ball / 日本語: 圧縮した石炭玉 / Origin: `-` / New: `bcn:compressed_coal_ball`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 石炭の玉を圧縮したもの.
 * 専用GUI: 無
 * 実装方法: 
@@ -570,7 +544,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Coal Chunk / 石炭の塊 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Coal Chunk / 日本語: 石炭の塊 / Origin: `ic2:coal_chunk` / New: `bcn:coal_chunk`
 * レシピ: `Bio Chunk` x1 -> `Coal Chunk` x1
 * レシピ配置図: `[不定形]`
@@ -582,7 +556,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Hydrated Coal Dust / 液状化石炭 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Hydrated Coal Dust / 日本語: 液状化石炭 / Origin: `ic2:dust_hydrated_coal` / New: `bcn:hydrated_coal_dust`
 * レシピ: `Coal Dust` x8 + `Water` x1 -> `Hydrated Coal Dust` x8
 * レシピ配置図: `AAA` / `ABA` / `AAA`
@@ -594,10 +568,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### H.Coal / 圧縮した液化石炭 / IC2
 
-* 実装状態: [ ]
+
 * 名称: H.Coal / 日本語: 圧縮した液化石炭 / Origin: `-` / New: `bcn:h_coal`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 液状化石炭を圧縮したもの.
 * 専用GUI: 無
 * 実装方法: 
@@ -606,7 +580,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Fuel Can / 空の燃料缶 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Fuel Can / 日本語: 空の燃料缶 / Origin: `ic2:fuel_can` / New: `bcn:fuel_can`
 * レシピ: `Tin Ingot` x7 -> `Fuel Can` x1
 * レシピ配置図: `0AA` / `A0A` / `AAA`
@@ -618,10 +592,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Fuel Can_Filled / 燃料缶 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Fuel Can_Filled / 日本語: 燃料缶 / Origin: `-` / New: `bcn:fuel_can_filled`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 燃料を詰めた状態の燃料缶で鉄のかまどや火力発電の燃料に使う. 缶詰製造機を使うことで燃料を補充出来る. 燃料を詰め込むにはバイオ燃料セルもしくは石炭燃料セルが6個必要.
 * 専用GUI: 無
 * 実装方法: 
@@ -630,10 +604,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Rubbertree Wood / ゴムの木 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Rubbertree Wood / 日本語: ゴムの木 / Origin: `-` / New: `bcn:rubbertree_wood`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: ゴムの木は湿地帯のバイオームに多く見られ、寒冷地では群生量が少ない. ゴムの木の葉を壊すとゴムの木の苗木が手に入る. ゴムの木を伐採、もしくは樹液が出ている部分にツリータップを使うと樹液が手に入る. 樹液を採取した後、時間が経つと再び採取できるようになる. 樹液が復活する前に再度ツリータップを使っても樹液が追加で手に入る可能性があるが、穴が潰れて樹液が出てこなくなる可能性もあるので注意. 樹液は粘着ピストンや松明のレシピ代わりとして使うことも出来る. また、ブロックの上に配置することができ、その上を歩くと移動速度が遅くなり、ジャンプも低くなる. ゴムの木の原木は、作業台で加工するとジャングルの木からできるものと同じ木材が3個に、 精錬するとジャングルの木の原木になる.
 * 専用GUI: 無
 * 実装方法: 
@@ -642,7 +616,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Rubber / ゴム / IC2
 
-* 実装状態: [ ]
+
 * 名称: Rubber / 日本語: ゴム / Origin: `ic2:rubber` / New: `bcn:rubber`
 * レシピ: `Sticky Resin` x1 -> `Rubber` x1
 * レシピ配置図: `[不定形]`
@@ -654,7 +628,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Rubber Boots / ゴムブーツ / IC2
 
-* 実装状態: [ ]
+
 * 名称: Rubber Boots / 日本語: ゴムブーツ / Origin: `ic2:armor_hazmat_boots` / New: `bcn:rubber_boots`
 * レシピ: `Rubber` x6 + `Wool` x1 -> `Rubber Boots` x1
 * レシピ配置図: `A0A` / `A0A` / `ABA`
@@ -666,10 +640,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Bronze Armor / ブロンズアーマー / IC2
 
-* 実装状態: [ ]
+
 * 名称: Bronze Armor / 日本語: ブロンズアーマー / Origin: `-` / New: `bcn:bronze_armor`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 青銅製のアーマー. 耐久値が鉄製のものより1.25倍ほど多い.
 * 専用GUI: 無
 * 実装方法: 
@@ -678,10 +652,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Bronze Tools / ブロンズ製工具 / IC2
 
-* 実装状態: [ ]
+
 * 名称: Bronze Tools / 日本語: ブロンズ製工具 / Origin: `-` / New: `bcn:bronze_tools`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: ブロンズ製のツール. 掘る性能は鉄製ツールと同等. 耐久度は鉄製ツールの1.25倍. 鉄の消費が多いことによる救済措置.
 * 専用GUI: 無
 * 実装方法: 
@@ -690,7 +664,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Industrial Credit / コイン / IC2
 
-* 実装状態: [ ]
+
 * 名称: Industrial Credit / 日本語: コイン / Origin: `ic2:coin` / New: `bcn:industrial_credit`
 * レシピ: `Coin 8x` x1 -> `Industrial Credit` x8
 * レシピ配置図: `[不定形]`
@@ -702,10 +676,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### GrowStone Dusts / グロウストーンの粉 / IC2
 
-* 実装状態: [ ]
+
 * 名称: GrowStone Dusts / 日本語: グロウストーンの粉 / Origin: `-` / New: `bcn:growstone_dusts`
 * レシピ: `Redstone` x5 + `Gold Dust` x4 -> `GrowStone Dusts` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: グロウストーンの粉の追加レシピ.
 * 専用GUI: 無
 * 実装方法: 
@@ -714,7 +688,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Silicon Chip / シリコンチップ基板 / PR
 
-* 実装状態: [ ]
+
 * 名称: Silicon Chip / 日本語: シリコンチップ基板 / Origin: `projectred_core:silicon_chip` / New: `bcn:silicon_chip`
 * レシピ: `Infused Silicon` x1 + `Plate` x3 -> `Silicon Chip` x1
 * レシピ配置図: `0A0` / `BBB`
@@ -726,7 +700,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Energized Silicon Chip / 不純物入りシリコンチップ基板 / PR
 
-* 実装状態: [ ]
+
 * 名称: Energized Silicon Chip / 日本語: 不純物入りシリコンチップ基板 / Origin: `projectred_core:energized_silicon_chip` / New: `bcn:energized_silicon_chip`
 * レシピ: `Energized Silicon` x1 + `Plate` x3 -> `Energized Silicon Chip` x1
 * レシピ配置図: `0A0` / `BBB`
@@ -738,10 +712,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Plate Assembly / アセンブリ基板 / PR
 
-* 実装状態: [ ]
+
 * 名称: Plate Assembly / 日本語: アセンブリ基板 / Origin: `-` / New: `bcn:plate_assembly`
 * レシピ: `Stone Wafer` x3 + `Stick` x2 + `Stone Redwire` x2 -> `Plate Assembly` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 中間素材. 二枚のワイヤー基盤を仕込んで、小さな櫓状に組み上げた装置. 配列素子の作成に使用する.
 * 専用GUI: 無
 * 実装方法: 
@@ -750,10 +724,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Red Alloy Ingot / 赤合金インゴット / PR
 
-* 実装状態: [ ]
-* 名称: Red Alloy Ingot / 日本語: 赤合金インゴット / Origin: `projectred_core:red_ingot` / New: `bcn:red_alloy_ingot`
+
+* 名称: Red Alloy Ingot / 日本語: 赤合金インゴット / Origin: `projectred_core:red_ingot` / New: `bcn:red_ingot`
 * レシピ: 赤鉄化合物を精錬
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: レッドストーンを添加し合金化した金属. これを材料にして作られる各種ワイヤーは、 レッドストーンパウダーの実に16倍(256マス)という脅威の伝達距離を誇る. 銅インゴットからも作成可能.
 * 専用GUI: 無
 * 実装方法: 
@@ -762,10 +736,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Silicon Boule / 高純度シリコン / PR
 
-* 実装状態: [ ]
-* 名称: Silicon Boule / 日本語: 高純度シリコン / Origin: `projectred_core:boule` / New: `bcn:silicon_boule`
+
+* 名称: Silicon Boule / 日本語: 高純度シリコン / Origin: `projectred_core:boule` / New: `bcn:boule`
 * レシピ: 砂石炭化合物を精錬
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: ◆合金かまど(Alloy Furnace)で精錬 石炭でも木炭でも作成可能 ICチップの素材としてお馴染みのシリコン. 半導体として高い適性を持つ. ちなみに"Boule"とは、棒状に成長させた巨大な単結晶のこと.
 * 専用GUI: 無
 * 実装方法: 
@@ -774,7 +748,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Silicon / シリコンウェハー / PR
 
-* 実装状態: [ ]
+
 * 名称: Silicon / 日本語: シリコンウェハー / Origin: `projectred_core:silicon` / New: `bcn:silicon`
 * レシピ: `Diamond Saw` x1 + `Boule` x1 -> `Silicon` x8
 * レシピ配置図: `A` / `B`
@@ -786,10 +760,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Infused Silicon / レッドウェハー / PR
 
-* 実装状態: [ ]
+
 * 名称: Infused Silicon / 日本語: レッドウェハー / Origin: `projectred_core:infused_silicon` / New: `bcn:infused_silicon`
 * レシピ: レッドシリコン化合物を製錬
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: レッドストーンとシリコンの化合物. こちらも様々な用途に使用される.
 * 専用GUI: 無
 * 実装方法: 
@@ -798,10 +772,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Energized Silicon / 不純物入りシリコンウェハー / PR
 
-* 実装状態: [ ]
+
 * 名称: Energized Silicon / 日本語: 不純物入りシリコンウェハー / Origin: `projectred_core:energized_silicon` / New: `bcn:energized_silicon`
 * レシピ: 不純物シリコン化合物を製錬
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: シリコンに不純物を混ぜたもの. こちらも様々な用途に使用される.
 * 専用GUI: 無
 * 実装方法: 
@@ -810,7 +784,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Copper Coil / 銅製のコイル / PR
 
-* 実装状態: [ ]
+
 * 名称: Copper Coil / 日本語: 銅製のコイル / Origin: `projectred_core:copper_coil` / New: `bcn:copper_coil`
 * レシピ: `Copper Ingot` x1 + `Draw Plate` x1 -> `Copper Coil` x1
 * レシピ配置図: `AB`
@@ -822,7 +796,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Iron Coil / 鉄製のコイル / PR
 
-* 実装状態: [ ]
+
 * 名称: Iron Coil / 日本語: 鉄製のコイル / Origin: `projectred_core:iron_coil` / New: `bcn:iron_coil`
 * レシピ: `Iron Ingot` x1 + `Draw Plate` x1 -> `Iron Coil` x1
 * レシピ配置図: `AB`
@@ -834,7 +808,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Gold Coil / 金製のコイル / PR
 
-* 実装状態: [ ]
+
 * 名称: Gold Coil / 日本語: 金製のコイル / Origin: `projectred_core:gold_coil` / New: `bcn:gold_coil`
 * レシピ: `Gold` x1 + `Draw Plate` x1 -> `Gold Coil` x1
 * レシピ配置図: `AB`
@@ -846,7 +820,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Ruby / ルビー / PR
 
-* 実装状態: [ ]
+
 * 名称: Ruby / 日本語: ルビー / Origin: `projectred_core:ruby` / New: `bcn:ruby`
 * レシピ: `Ruby Block` x1 -> `Ruby` x9
 * レシピ配置図: `[不定形]`
@@ -858,7 +832,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Sapphire / サファイヤ / PR
 
-* 実装状態: [ ]
+
 * 名称: Sapphire / 日本語: サファイヤ / Origin: `projectred_core:sapphire` / New: `bcn:sapphire`
 * レシピ: `Sapphire Block` x1 -> `Sapphire` x9
 * レシピ配置図: `[不定形]`
@@ -870,7 +844,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Peridot / ペリドット / PR
 
-* 実装状態: [ ]
+
 * 名称: Peridot / 日本語: ペリドット / Origin: `projectred_core:peridot` / New: `bcn:peridot`
 * レシピ: `Peridot Block` x1 -> `Peridot` x9
 * レシピ配置図: `[不定形]`
@@ -882,10 +856,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Sandy Coal Compound / 砂石炭化合物 / PR
 
-* 実装状態: [ ]
-* 名称: Sandy Coal Compound / 日本語: 砂石炭化合物 / Origin: `-` / New: `bcn:sandy_coal_compound`
+
+* 名称: Sandy Coal Compound / 日本語: 砂石炭化合物 / Origin: `-` / New: `bcn:sand_coal_comp`
 * レシピ: `Coal Block` x1 + `Sand` / `Red Sand` x8 -> `Sandy Coal Compound` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 砂に石炭を化合したもの. これを精錬することで高純度シリコンを作成できる.
 * 専用GUI: 無
 * 実装方法: 
@@ -894,8 +868,8 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Red Silicon Compound / レッドシリコン化合物 / PR
 
-* 実装状態: [ ]
-* 名称: Red Silicon Compound / 日本語: レッドシリコン化合物 / Origin: `projectred_core:red_silicon_comp` / New: `bcn:red_silicon_compound`
+
+* 名称: Red Silicon Compound / 日本語: レッドシリコン化合物 / Origin: `projectred_core:red_silicon_comp` / New: `bcn:red_silicon_comp`
 * レシピ: `Redstone` x8 + `Silicon` x1 -> `Red Silicon Compound` x1
 * レシピ配置図: `AAA` / `ABA` / `AAA`
 * 概要: シリコンにレッドストーンを化合したもの. これを精錬することでレッドウェハーを作成できる.
@@ -906,8 +880,8 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Glowing Silicon Compound / 不純物シリコン化合物 / PR
 
-* 実装状態: [ ]
-* 名称: Glowing Silicon Compound / 日本語: 不純物シリコン化合物 / Origin: `projectred_core:glow_silicon_comp` / New: `bcn:glowing_silicon_compound`
+
+* 名称: Glowing Silicon Compound / 日本語: 不純物シリコン化合物 / Origin: `projectred_core:glow_silicon_comp` / New: `bcn:glow_silicon_comp`
 * レシピ: `Glowstone Dust` x8 + `Silicon` x1 -> `Glowing Silicon Compound` x1
 * レシピ配置図: `AAA` / `ABA` / `AAA`
 * 概要: シリコンにグロウストーンを化合したもの. これを精錬することで不純物入りシリコンウェハーを作成できる.
@@ -918,10 +892,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Electrotine Alloy Ingot / 青合金インゴット / PR
 
-* 実装状態: [ ]
-* 名称: Electrotine Alloy Ingot / 日本語: 青合金インゴット / Origin: `projectred_core:electrotine_ingot` / New: `bcn:electrotine_alloy_ingot`
+
+* 名称: Electrotine Alloy Ingot / 日本語: 青合金インゴット / Origin: `projectred_core:electrotine_ingot` / New: `bcn:electrotine_ingot`
 * レシピ: 青合金化合物を製錬
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: ニコライトと鉄の化合物. こちらも様々な用途に使用される.
 * 専用GUI: 無
 * 実装方法: 
@@ -930,8 +904,8 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Electrotine Silicon Compound / ブルーシリコン化合物 / PR
 
-* 実装状態: [ ]
-* 名称: Electrotine Silicon Compound / 日本語: ブルーシリコン化合物 / Origin: `projectred_core:electrotine_silicon_comp` / New: `bcn:electrotine_silicon_compound`
+
+* 名称: Electrotine Silicon Compound / 日本語: ブルーシリコン化合物 / Origin: `projectred_core:electrotine_silicon_comp` / New: `bcn:electrotine_silicon_comp`
 * レシピ: `Electrotine` x8 + `Silicon` x1 -> `Electrotine Silicon Compound` x1
 * レシピ配置図: `AAA` / `ABA` / `AAA`
 * 概要: シリコンにニコライトを化合したもの. これを精錬することでブルーウェハーを作成できる.
@@ -942,10 +916,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Electro Silicon / ブルーウェハー / PR
 
-* 実装状態: [ ]
+
 * 名称: Electro Silicon / 日本語: ブルーウェハー / Origin: `-` / New: `bcn:electro_silicon`
 * レシピ: ブルーシリコン化合物を製錬
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: ニコライトとシリコンの化合物. こちらも様々な用途に使用される.
 * 専用GUI: 無
 * 実装方法: 
@@ -954,7 +928,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Draw Plate / 絞り板 / PR
 
-* 実装状態: [ ]
+
 * 名称: Draw Plate / 日本語: 絞り板 / Origin: `projectred_core:draw_plate` / New: `bcn:draw_plate`
 * レシピ: `Iron Block` x4 + `Diamond Block` x1 -> `Draw Plate` x1
 * レシピ配置図: `0A0` / `ABA` / `0A0`
@@ -966,10 +940,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Diamond Drawplate / 絞り板 / PR
 
-* 実装状態: [ ]
-* 名称: Diamond Drawplate / 日本語: 絞り板 / Origin: `-` / New: `bcn:diamond_drawplate`
+
+* 名称: Diamond Drawplate / 日本語: 絞り板 / Origin: `-` / New: `bcn:draw_plate`
 * レシピ: `1` / `Diamond Block` x4 + `1` / `*` x1 / `Iron Block` x4 -> `Diamond Drawplate` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 中間素材. 銅を引き絞って導線に加工するもの. 【Digital】の手ノコと同じように、1回クラフティングに使用するごとに耐久値が1減る. 耐久値は1281. 1つ作るのにもダイヤが9個要るので地味にコストが高い. Pre5からは分割ダイヤブロックを元のダイヤに変換できるようになった.
 * 専用GUI: 無
 * 実装方法: 
@@ -978,7 +952,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Copper Coil / 銅線コイル / PR
 
-* 実装状態: [ ]
+
 * 名称: Copper Coil / 日本語: 銅線コイル / Origin: `projectred_core:copper_coil` / New: `bcn:copper_coil`
 * レシピ: `Copper Ingot` x1 + `Draw Plate` x1 -> `Copper Coil` x1
 * レシピ配置図: `AB`
@@ -990,10 +964,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Ruby Ore / ルビー鉱石 / PR
 
-* 実装状態: [ ]
+
 * 名称: Ruby Ore / 日本語: ルビー鉱石 / Origin: `-` / New: `bcn:ruby_ore`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: y=53以下に、ダイヤと同程度の比率で配置される. 性能やレア度にほとんど違いは無いので、『宝石』というダイヤの3倍の埋蔵量の鉱石と見て差し支えない. pre5からグリーンサファイア(旧称エメラルド）を材料に指定するアイテム（"電動ドライバー"）が追加された.
 * 専用GUI: 無
 * 実装方法: 生成条件: 脈サイズ=8, 回数/チャンク=1, 高度分布=台形 -80〜80
@@ -1002,10 +976,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Sapphire Ore / サファイア鉱石 / PR
 
-* 実装状態: [ ]
+
 * 名称: Sapphire Ore / 日本語: サファイア鉱石 / Origin: `-` / New: `bcn:sapphire_ore`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 
 * 専用GUI: 無
 * 実装方法: 生成条件: 脈サイズ=8, 回数/チャンク=1, 高度分布=台形 -80〜80
@@ -1014,10 +988,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Green Sapphire Ore / グリーンサファイア鉱石 / PR
 
-* 実装状態: [ ]
+
 * 名称: Green Sapphire Ore / 日本語: グリーンサファイア鉱石 / Origin: `-` / New: `bcn:green_sapphire_ore`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 
 * 専用GUI: 無
 * 実装方法: 生成条件: 脈サイズ=8, 回数/チャンク=1, 高度分布=台形 -80〜80
@@ -1026,10 +1000,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Copper Ore / 銅鉱石 / PR
 
-* 実装状態: [ ]
+
 * 名称: Copper Ore / 日本語: 銅鉱石 / Origin: `-` / New: `bcn:copper_ore`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: y=68以下に、石炭と同程度の比率で配置される.
 * 専用GUI: 無
 * 実装方法: 生成条件: 脈サイズ=9, 回数/チャンク=8, 高度分布=台形 0〜64
@@ -1038,10 +1012,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Tin Ore / 錫鉱石 / PR
 
-* 実装状態: [ ]
+
 * 名称: Tin Ore / 日本語: 錫鉱石 / Origin: `-` / New: `bcn:tin_ore`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: y=53以下に、鉄よりやや多めの比率で配置される.
 * 専用GUI: 無
 * 実装方法: 生成条件: 脈サイズ=8, 回数/チャンク=8, 高度分布=台形 -24〜56
@@ -1050,10 +1024,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Silver Ore / 銀鉱石 / PR
 
-* 実装状態: [ ]
+
 * 名称: Silver Ore / 日本語: 銀鉱石 / Origin: `-` / New: `bcn:silver_ore`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: y=31以下に、金よりやや多めの比率で配置される. 錫鉱石と非常に見分けがつきにくい.
 * 専用GUI: 無
 * 実装方法: 生成条件: 脈サイズ=9, 回数/チャンク=6, 高度分布=台形 -64〜32
@@ -1062,10 +1036,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Nikolite Ore / ニコライト鉱石 / PR
 
-* 実装状態: [ ]
+
 * 名称: Nikolite Ore / 日本語: ニコライト鉱石 / Origin: `-` / New: `bcn:nikolite_ore`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: y=20以下に、レッドストーンと同程度の比率で配置される. RP2の独自鉱石で、RP2装置類のエネルギーシステム青電力(Blulectricity)の導体として使用される. ダイヤ鉱石と非常に見分けがつきにくい.
 * 専用GUI: 無
 * 実装方法: 
@@ -1074,10 +1048,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Marble / 大理石 / PR
 
-* 実装状態: [ ]
+
 * 名称: Marble / 日本語: 大理石 / Origin: `-` / New: `bcn:marble`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: y=64以下に、しばしば巨大鉱脈(?)として見つかる石材. 鉱脈の生成率こそ低いのだが、1つの鉱脈の塊がとにかく巨大なので、一度見つけさえすれば粘土や石炭など比較にならないほど大量に手に入る. 建材としての用途以外、今のところ使い道はない.
 * 専用GUI: 無
 * 実装方法: 生成条件: 脈サイズ=64, 回数/チャンク=1, 高度分布=一様 -64〜64
@@ -1086,7 +1060,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Marble Brick / 大理石レンガ / PR
 
-* 実装状態: [ ]
+
 * 名称: Marble Brick / 日本語: 大理石レンガ / Origin: `projectred_exploration:marble_brick` / New: `bcn:marble_brick`
 * レシピ: `Marble` x4 -> `Marble Brick` x4
 * レシピ配置図: `AA` / `AA`
@@ -1098,7 +1072,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Basalt Brick / 玄武岩レンガ / PR
 
-* 実装状態: [ ]
+
 * 名称: Basalt Brick / 日本語: 玄武岩レンガ / Origin: `projectred_exploration:basalt_brick` / New: `bcn:basalt_brick`
 * レシピ: `Basalt` x4 -> `Basalt Brick` x4
 * レシピ配置図: `AA` / `AA`
@@ -1110,10 +1084,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Nikolite / ニコライトパウダー / PR
 
-* 実装状態: [ ]
-* 名称: Nikolite / 日本語: ニコライトパウダー / Origin: `-` / New: `bcn:nikolite`
+
+* 名称: Nikolite / 日本語: ニコライトパウダー / Origin: `-` / New: `bcn:electrotine_dust`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: ニコライトの鉱石ブロックを破壊した際、3～5個ドロップする. ダイヤやレッドストーン同様、鉱石ブロックを直接回収する事はできない. レッドストーンと似た見た目だが、地面に撒く事はできず、青電力関連のアイテムの材料として必要になる素材.
 * 専用GUI: 無
 * 実装方法: 
@@ -1122,7 +1096,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Ruby / ルビー / PR
 
-* 実装状態: [ ]
+
 * 名称: Ruby / 日本語: ルビー / Origin: `projectred_core:ruby` / New: `bcn:ruby`
 * レシピ: `Ruby Block` x1 -> `Ruby` x9
 * レシピ配置図: `[不定形]`
@@ -1134,7 +1108,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Sapphire / サファイア / PR
 
-* 実装状態: [ ]
+
 * 名称: Sapphire / 日本語: サファイア / Origin: `projectred_core:sapphire` / New: `bcn:sapphire`
 * レシピ: `Sapphire Block` x1 -> `Sapphire` x9
 * レシピ配置図: `[不定形]`
@@ -1146,10 +1120,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Green Sapphire / グリーンサファイア / PR
 
-* 実装状態: [ ]
+
 * 名称: Green Sapphire / 日本語: グリーンサファイア / Origin: `-` / New: `bcn:green_sapphire`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 
 * 専用GUI: 無
 * 実装方法: 
@@ -1158,7 +1132,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Copper Ingot / 銅インゴット / PR
 
-* 実装状態: [ ]
+
 * 名称: Copper Ingot / 日本語: 銅インゴット / Origin: `-` / New: `bcn:copper_ingot`
 * レシピ: `Copper` x1 -> `Copper Ingot` x1
 * レシピ配置図: `[不定形]`
@@ -1170,7 +1144,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Tin Ingot / 錫インゴット / PR
 
-* 実装状態: [ ]
+
 * 名称: Tin Ingot / 日本語: 錫インゴット / Origin: `projectred_exploration:tin_ingot` / New: `bcn:tin_ingot`
 * レシピ: `Tin Block` x1 -> `Tin Ingot` x9
 * レシピ配置図: `[不定形]`
@@ -1182,7 +1156,7 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Silver Ingot / 銀インゴット / PR
 
-* 実装状態: [ ]
+
 * 名称: Silver Ingot / 日本語: 銀インゴット / Origin: `projectred_exploration:silver_ingot` / New: `bcn:silver_ingot`
 * レシピ: `Silver Block` x1 -> `Silver Ingot` x9
 * レシピ配置図: `[不定形]`
@@ -1194,10 +1168,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Blue Alloy Ingot / 青合金インゴット / PR
 
-* 実装状態: [ ]
-* 名称: Blue Alloy Ingot / 日本語: 青合金インゴット / Origin: `-` / New: `bcn:blue_alloy_ingot`
+
+* 名称: Blue Alloy Ingot / 日本語: 青合金インゴット / Origin: `-` / New: `bcn:electrotine_ingot`
 * レシピ: `Silver Ingot` + `Nikolite` x4 -> `Blue Alloy Ingot` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: ◆合金かまど(Alloy Furnace)で精錬 青電力伝達のための専用導体. レシピに使用するのは銀インゴット
 * 専用GUI: 無
 * 実装方法: 
@@ -1206,10 +1180,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Silicon Boule / 高純度シリコン / PR
 
-* 実装状態: [ ]
-* 名称: Silicon Boule / 日本語: 高純度シリコン / Origin: `projectred_core:boule` / New: `bcn:silicon_boule`
+
+* 名称: Silicon Boule / 日本語: 高純度シリコン / Origin: `projectred_core:boule` / New: `bcn:boule`
 * レシピ: `Sand` x8 + `Coal` x8 / `Charcoal` x8 -> `Silicon Boule` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: ◆合金かまど(Alloy Furnace)で精錬 石炭でも木炭でも作成可能 ICチップの素材としてお馴染みのシリコン. 半導体として高い適性を持つ. ちなみに"Boule"とは、棒状に成長させた巨大な単結晶のこと.
 * 専用GUI: 無
 * 実装方法: 
@@ -1218,10 +1192,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Silicon Wafer / シリコンウェハー / PR
 
-* 実装状態: [ ]
+
 * 名称: Silicon Wafer / 日本語: シリコンウェハー / Origin: `-` / New: `bcn:silicon_wafer`
 * レシピ: `Diamond Saw` + `Silicon Boule` -> `Silicon Wafer` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: ダイヤノコは耐久値を消費するだけで、素材としては消費されない. ダイヤの手ノコで16枚にスライスされたシリコンウェハー. 実質、砂0.5＋木炭0.5から1枚作れる計算. 鉄や宝石の手ノコではここまで薄く切れないのか、ダイヤノコでしか作れない.
 * 専用GUI: 無
 * 実装方法: 
@@ -1230,10 +1204,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Gem Handsaws / 宝石製の手ノコ / PR
 
-* 実装状態: [ ]
+
 * 名称: Gem Handsaws / 日本語: 宝石製の手ノコ / Origin: `-` / New: `bcn:gem_handsaws`
 * レシピ: `Stick` x3 + `Iron Ingot` x2 + `Gems` x2 -> `Gem Handsaws` x1
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 宝石製の手ノコ. 性能は三種全てでどれも同じ(耐久値500、攻撃力＝素手並) "黒曜石"、"高純度シリコン"の2種を除いた、 ダイヤ手ノコがカットできる全てのブロックをカットする事ができる.
 * 専用GUI: 無
 * 実装方法: 
@@ -1242,10 +1216,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Ruby Tools / ルビーツール各種 / PR
 
-* 実装状態: [ ]
+
 * 名称: Ruby Tools / 日本語: ルビーツール各種 / Origin: `-` / New: `bcn:ruby_tools`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 宝石製のツール. 基本5種＋草刈り鎌. 性能は三種全てでどれも同じ(耐久値500、攻撃力&採掘速度＝ダイヤ並) ただし破壊可能なブロックは鉄ツールと同等、黒曜石の破壊はできない. また、クワと草刈り鎌だけは、攻撃力は素手と同じ0.5で固定. 宝石はツール以外に使い道が無いため備蓄を特に気にせず使い潰せる.
 * 専用GUI: 無
 * 実装方法: 
@@ -1254,10 +1228,10 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Sapphire Tools / サファイアツール各種 / PR
 
-* 実装状態: [ ]
+
 * 名称: Sapphire Tools / 日本語: サファイアツール各種 / Origin: `-` / New: `bcn:sapphire_tools`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 
 * 専用GUI: 無
 * 実装方法: 
@@ -1266,12 +1240,111 @@ BCN で追加される鉱石、鉱石粉、インゴット、オイルなどの�
 
 ### Green Sapphire Tools / グリーンサファイアツール各種 / PR
 
-* 実装状態: [ ]
+
 * 名称: Green Sapphire Tools / 日本語: グリーンサファイアツール各種 / Origin: `-` / New: `bcn:green_sapphire_tools`
 * レシピ: なし
-* レシピ配置図: `[000]` / `[000]` / `[000]`
+* レシピ配置図: なし
 * 概要: 
 * 専用GUI: 無
 * 実装方法: 
 
 ![](assets/tech_items/pr_CraftSapphireTools.gif)
+
+### Uranium Ore / ウラン鉱石 / IC2
+
+* 名称: Uranium Ore / 日本語: ウラン鉱石 / Origin: `ic2:uranium_ore` / New: `bcn:uranium_ore`
+* レシピ: なし
+* レシピ配置図: なし
+* 概要: ウラン原石を採掘できる鉱石. シルクタッチでブロックのまま採れる. 通常はウラン原石 x1 をドロップする. 原子炉の燃料材料.
+* 専用GUI: なし
+* 実装方法: 鉱脈サイズ 3. 深層版 (`bcn:deepslate_uranium_ore`) と同一フィーチャで生成
+
+### Deepslate Uranium Ore / 深層ウラン鉱石 / IC2
+
+* 名称: Deepslate Uranium Ore / 日本語: 深層ウラン鉱石 / Origin: `-` / New: `bcn:deepslate_uranium_ore`
+* レシピ: なし
+* レシピ配置図: なし
+* 概要: ウラン鉱石の深層岩版. ドロップ・用途はウラン鉱石と同じ.
+* 専用GUI: なし
+* 実装方法: `bcn:uranium_ore` と同一フィーチャで深層岩置換として生成
+
+### Raw Uranium / ウラン原石 / IC2
+
+* 名称: Raw Uranium / 日本語: ウラン原石 / Origin: `-` / New: `bcn:raw_uranium`
+* レシピ: なし (鉱石の採掘ドロップ)
+* レシピ配置図: なし
+* 概要: ウラン鉱石・深層ウラン鉱石の通常ドロップ. 精錬するとウランインゴットになる.
+* 専用GUI: なし
+* 実装方法: かまど・溶鉱炉で `bcn:uranium_ingot` に精錬可能
+
+### Uranium Ingot / ウランインゴット / IC2
+
+* 名称: Uranium Ingot / 日本語: ウランインゴット / Origin: `-` / New: `bcn:uranium_ingot`
+* レシピ: なし (原石・鉱石の精錬産物)
+* レシピ配置図: なし
+* 概要: ウラン原石またはウラン鉱石を精錬した金属. 原子炉 (`bcn:reactor`) の素材として使用する.
+* 専用GUI: なし
+* 実装方法: 精錬ウラン・燃料セル系への加工は IC2 系の精製チェーンとして別途定義
+
+### Iron Dust / 鉄の粉 / IC2
+
+* 名称: Iron Dust / 日本語: 鉄の粉 / Origin: `ic2:iron_dust` / New: `bcn:iron_dust`
+* レシピ: なし (粉砕機の産物)
+* レシピ配置図: なし
+* 概要: 鉄鉱石・深層鉄鉱石を粉砕機 (`bcn:macerator`) にかけた産物. 1 鉱石から 2 粉になり、精錬で鉄インゴットになるため鉱物を実質 2 倍化できる.
+* 専用GUI: なし
+* 実装方法: `data/bcn/processing/macerator.json` で定義. 精錬で `minecraft:iron_ingot` 化
+
+### Gold Dust / 金の粉 / IC2
+
+* 名称: Gold Dust / 日本語: 金の粉 / Origin: `ic2:gold_dust` / New: `bcn:gold_dust`
+* レシピ: なし (粉砕機の産物)
+* レシピ配置図: なし
+* 概要: 金鉱石系の粉砕産物. 鉄の粉と同様に鉱物 2 倍化ルートの一部.
+* 専用GUI: なし
+* 実装方法: 精錬で `minecraft:gold_ingot` 化
+
+### Copper Dust / 銅の粉 / IC2
+
+* 名称: Copper Dust / 日本語: 銅の粉 / Origin: `ic2:copper_dust` / New: `bcn:copper_dust`
+* レシピ: なし (粉砕機の産物)
+* レシピ配置図: なし
+* 概要: 銅鉱石系の粉砕産物. 精錬で銅インゴットになる. ブロンズの粉の原料にもなる.
+* 専用GUI: なし
+* 実装方法: 精錬で `minecraft:copper_ingot` 化
+
+### Tin Dust / 錫の粉 / IC2
+
+* 名称: Tin Dust / 日本語: 錫の粉 / Origin: `ic2:tin_dust` / New: `bcn:tin_dust`
+* レシピ: なし (粉砕機の産物)
+* レシピ配置図: なし
+* 概要: 錫鉱石系の粉砕産物. 精錬で錫インゴットになる.
+* 専用GUI: なし
+* 実装方法: 精錬で `bcn:tin_ingot` 化
+
+### Raw Tin / 錫原石 / PR
+
+* 名称: Raw Tin / 日本語: 錫原石 / Origin: `-` / New: `bcn:raw_tin`
+* レシピ: なし (錫鉱石の採掘ドロップ)
+* レシピ配置図: なし
+* 概要: 錫鉱石・深層錫鉱石の通常ドロップ. 精錬で錫インゴット、粉砕で錫の粉 x2 になる.
+* 専用GUI: なし
+* 実装方法: 精錬で `bcn:tin_ingot` 化
+
+### Raw Silver / 銀原石 / PR
+
+* 名称: Raw Silver / 日本語: 銀原石 / Origin: `-` / New: `bcn:raw_silver`
+* レシピ: なし (銀鉱石の採掘ドロップ)
+* レシピ配置図: なし
+* 概要: 銀鉱石・深層銀鉱石の通常ドロップ. 精錬で銀インゴットになる.
+* 専用GUI: なし
+* 実装方法: 精錬で `bcn:silver_ingot` 化
+
+### Deepslate Ores / 深層鉱石各種 / PR
+
+* 名称: Deepslate Ores / 日本語: 深層鉱石各種 / Origin: `-` / New: `bcn:deepslate_*_ore`
+* レシピ: なし
+* レシピ配置図: なし
+* 概要: 各追加鉱石の深層岩版. `deepslate_copper_ore`、`deepslate_tin_ore`、`deepslate_silver_ore`、`deepslate_uranium_ore`、`deepslate_ruby_ore`、`deepslate_sapphire_ore`、`deepslate_peridot_ore`、`deepslate_electrotine_ore` が存在し、ドロップ・用途は各通常版と同じ.
+* 専用GUI: なし
+* 実装方法: 各鉱石フィーチャの `deepslate_ore_replaceables` 対象として生成
