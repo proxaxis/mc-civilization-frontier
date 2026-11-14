@@ -7,5 +7,5 @@
     }
   },
   "background": "minecraft:textures/block/stone.png",
-  "exclusive_root": true
+  "exclusive_root": false
 }
