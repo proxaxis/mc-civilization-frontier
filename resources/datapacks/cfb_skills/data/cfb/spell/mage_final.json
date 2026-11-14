@@ -80,7 +80,7 @@
       "proportional": true
     },
     "item": {
-      "id": "#cfb:high_tier_scroll",
+      "id": "spell_engine:spell_scroll",
       "amount": 3
     }
   }
