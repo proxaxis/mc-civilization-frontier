@@ -1294,3 +1294,11 @@
 * hopo:piglin_ruin は locate 不能 (structure_set 空化で無効化済み)
 * 検証で発見・修正: processing レシピ 3 ファイルの `raw_beef` 等 26.3 廃止名 → `beef`/`porkchop`/`chicken`/`mutton`/`rabbit`/`cod`/`salmon` へ置換 (raw_iron/gold/copper は有効なまま)
 * 未検証 (要クライアント): foam の random tick 硬化と砂右クリック (ランダム tick はプレイヤー近傍限定のため無人サーバでは観測不能), ic_gate セル実動作, 機械の MJ 加工
+
+## ダミーボット検証 (Carpet fake player "DevinBot")
+
+* `player DevinBot spawn` で接続. 移動/drop/tp は動作確認
+* 検証成功: foam の random tick 硬化 — bot 近傍 + random_tick_speed=50 で `hardened=true` を観測
+* 副次確認: 未硬化 foam は isFaceSturdy=false (ドアが支持不能で脱落) — 「乗ることは出来ない」仕様と整合
+* 制限: Carpet 26.3 の fake player `use`/`attack` はブロックへ作用しない (レバー・ドア・草破壊すべて不発, flan の fake_player 許可は true で原因は flan ではない). 砂右クリック即硬化パスは実機未検証 — ただし hardened 遷移自体は random tick で実証済み, useItemOn パスは同一 setBlock 呼出しのため残リスク小
+* 注意: `tp` で水面に出すと溺死して切断される (resistance 付与で対策). 無人サーバでは random tick が動かないことも bot で実証
