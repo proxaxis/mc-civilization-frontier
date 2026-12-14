@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:bus_transceiver_cell",
+    "bcn:plate"
+  ],
+  "result": {
+    "id": "bcn:bus_transceiver",
+    "count": 1
+  }
+}

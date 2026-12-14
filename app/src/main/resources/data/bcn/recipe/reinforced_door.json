@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "bcn:reinforced_stone"
+  },
+  "pattern": [
+    "RR",
+    "RR",
+    "RR"
+  ],
+  "result": {
+    "id": "bcn:reinforced_door"
+  }
+}

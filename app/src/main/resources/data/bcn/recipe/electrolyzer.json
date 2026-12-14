@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "bcn:cable_copper",
+    "M": "bcn:machine",
+    "G": "minecraft:glass"
+  },
+  "pattern": [
+    "C C",
+    "CMC",
+    "G G"
+  ],
+  "result": {
+    "id": "bcn:electrolyzer"
+  }
+}

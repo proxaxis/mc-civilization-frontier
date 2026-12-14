@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:electric_manage_module"
+  ],
+  "result": {
+    "id": "bcn:electric_manage_module",
+    "count": 1
+  }
+}

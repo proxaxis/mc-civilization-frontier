@@ -1,0 +1,48 @@
+{
+  "variants": {
+    "facing=down,active=false": {
+      "model": "bcn:block/tesla_coil",
+      "x": 180
+    },
+    "facing=down,active=true": {
+      "model": "bcn:block/tesla_coil_on",
+      "x": 180
+    },
+    "facing=up,active=false": {
+      "model": "bcn:block/tesla_coil"
+    },
+    "facing=up,active=true": {
+      "model": "bcn:block/tesla_coil_on"
+    },
+    "facing=north,active=false": {
+      "model": "bcn:block/tesla_coil"
+    },
+    "facing=north,active=true": {
+      "model": "bcn:block/tesla_coil_on"
+    },
+    "facing=south,active=false": {
+      "model": "bcn:block/tesla_coil",
+      "y": 180
+    },
+    "facing=south,active=true": {
+      "model": "bcn:block/tesla_coil_on",
+      "y": 180
+    },
+    "facing=west,active=false": {
+      "model": "bcn:block/tesla_coil",
+      "y": 90
+    },
+    "facing=west,active=true": {
+      "model": "bcn:block/tesla_coil_on",
+      "y": 90
+    },
+    "facing=east,active=false": {
+      "model": "bcn:block/tesla_coil",
+      "y": 270
+    },
+    "facing=east,active=true": {
+      "model": "bcn:block/tesla_coil_on",
+      "y": 270
+    }
+  }
+}

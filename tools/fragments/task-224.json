@@ -1,0 +1,34 @@
+{
+  "lang_en": {
+    "item.bcn.industrial_credit": "Industrial Credit",
+    "item.bcn.mug_brew": "Brew",
+    "item.bcn.mug_watery": "Watery Beer",
+    "item.bcn.mug_lite": "Lite Beer",
+    "item.bcn.mug_strong": "Strong Beer",
+    "item.bcn.mug_thick": "Thick Beer",
+    "item.bcn.mug_stodge": "Stodge Beer",
+    "item.bcn.mug_dragonblood": "Dragonblood",
+    "item.bcn.mug_soup": "Soup",
+    "item.bcn.mug_alcfree": "Alcfree Beer",
+    "item.bcn.mug_white": "White Beer",
+    "item.bcn.mug_dark": "Dark Beer",
+    "item.bcn.mug_full": "Full Beer",
+    "item.bcn.mug_black": "Black Beer"
+  },
+  "lang_ja": {
+    "item.bcn.industrial_credit": "コイン",
+    "item.bcn.mug_brew": "仕込液",
+    "item.bcn.mug_watery": "水っぽいビール",
+    "item.bcn.mug_lite": "薄いビール",
+    "item.bcn.mug_strong": "強めのビール",
+    "item.bcn.mug_thick": "濃厚なビール",
+    "item.bcn.mug_stodge": "特濃のビール",
+    "item.bcn.mug_dragonblood": "竜血酒",
+    "item.bcn.mug_soup": "スープ",
+    "item.bcn.mug_alcfree": "ノンアルコールビール",
+    "item.bcn.mug_white": "ホワイトビール",
+    "item.bcn.mug_dark": "ダークビール",
+    "item.bcn.mug_full": "フルビール",
+    "item.bcn.mug_black": "ブラックビール"
+  }
+}

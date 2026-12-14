@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:module_item_sink"
+  ],
+  "result": {
+    "id": "bcn:module_item_sink",
+    "count": 1
+  }
+}

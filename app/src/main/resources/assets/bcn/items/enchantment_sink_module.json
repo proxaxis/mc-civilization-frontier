@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "bcn:item/enchantment_sink_module"
+  }
+}

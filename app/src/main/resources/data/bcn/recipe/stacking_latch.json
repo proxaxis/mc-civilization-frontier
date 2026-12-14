@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:stone_redwire",
+    "bcn:stone_redwire",
+    "bcn:stone_wafer",
+    "bcn:stone_wafer",
+    "bcn:stone_wafer",
+    "bcn:cathode",
+    "bcn:cathode",
+    "bcn:cathode",
+    "bcn:cathode"
+  ],
+  "result": {
+    "id": "bcn:stacking_latch",
+    "count": 1
+  }
+}

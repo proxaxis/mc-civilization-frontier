@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bcn:item/sneaky_combination_upgrade"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:anode",
+    "bcn:anode",
+    "bcn:anode",
+    "bcn:stone_wire",
+    "bcn:stone_wire",
+    "bcn:stone_wire",
+    "bcn:cathode",
+    "bcn:cathode",
+    "bcn:cathode"
+  ],
+  "result": {
+    "id": "bcn:xor_cell",
+    "count": 1
+  }
+}

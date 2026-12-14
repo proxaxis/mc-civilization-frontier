@@ -34,6 +34,9 @@ public class BoozeBarrelBlockEntity extends BlockEntity {
 	private int hops;
 	private int fermentTicks;
 	private int servings;
+	private int brewSugar;
+	private int brewWheat;
+	private int brewHops;
 
 	public BoozeBarrelBlockEntity(BlockPos pos, BlockState state) {
 		super(MachineBlockEntities.BOOZE_BARREL, pos, state);
@@ -79,7 +82,7 @@ public class BoozeBarrelBlockEntity extends BlockEntity {
 		return true;
 	}
 
-	/** 材料が揃った時点で仕込み確定し発酵を開始する. */
+	/** 材料が揃った時点で仕込み確定し発酵を開始する. 比率は汲み出し品質に使う. */
 	private void resolveBrew() {
 		if (!brew.isEmpty() || water <= 0) return;
 		if (sugar >= 3) {
@@ -91,18 +94,33 @@ public class BoozeBarrelBlockEntity extends BlockEntity {
 			servings = SERVINGS_PER_BREW;
 			fermentTicks = 0;
 		}
+		if (!brew.isEmpty()) {
+			brewSugar = sugar;
+			brewWheat = wheat;
+			brewHops = hops;
+		}
 	}
 
-	/** マグカップでの汲み出し. 発酵段階に応じた飲料アイテム ID を返す. */
+	/** マグカップでの汲み出し. 発酵段階と仕込み比率に応じた飲料アイテム ID を返す. */
 	public String serveDrink() {
 		if (servings <= 0 || brew.isEmpty()) return "";
 		String result;
 		if (BREW_RUM.equals(brew)) {
-			result = fermentTicks >= RUM_AGED_TICKS ? "mug_rum_aged" : "mug_rum";
+			if (brewSugar >= 5) {
+				result = fermentTicks >= RUM_AGED_TICKS ? "mug_dragonblood" : "mug_stodge";
+			} else {
+				result = fermentTicks >= RUM_AGED_TICKS ? "mug_rum_aged" : "mug_rum";
+			}
 		} else {
-			if (fermentTicks < BEER_YOUNG_TICKS) result = "mug_youngster";
-			else if (fermentTicks < BEER_MATURE_TICKS) result = "mug_beer";
-			else if (fermentTicks < BEER_OVER_TICKS) result = "mug_ale";
+			boolean weak = brewWheat <= 2 && brewHops <= 1;
+			boolean bitter = brewHops > brewWheat;
+			boolean thick = brewWheat >= brewHops * 3;
+			if (fermentTicks < BEER_YOUNG_TICKS / 2) result = "mug_brew";
+			else if (fermentTicks < BEER_YOUNG_TICKS) result = weak ? "mug_watery" : "mug_youngster";
+			else if (fermentTicks < BEER_MATURE_TICKS)
+				result = bitter ? "mug_dark" : thick ? "mug_strong" : weak ? "mug_lite" : "mug_beer";
+			else if (fermentTicks < BEER_OVER_TICKS)
+				result = bitter ? "mug_dark" : thick ? "mug_thick" : "mug_ale";
 			else result = "mug_black_stuff";
 		}
 		if (--servings <= 0) reset();
@@ -150,6 +168,9 @@ public class BoozeBarrelBlockEntity extends BlockEntity {
 		hops = 0;
 		fermentTicks = 0;
 		servings = 0;
+		brewSugar = 0;
+		brewWheat = 0;
+		brewHops = 0;
 	}
 
 	@Override
@@ -162,6 +183,9 @@ public class BoozeBarrelBlockEntity extends BlockEntity {
 		output.putInt("hops", hops);
 		output.putInt("ferment_ticks", fermentTicks);
 		output.putInt("servings", servings);
+		output.putInt("brew_sugar", brewSugar);
+		output.putInt("brew_wheat", brewWheat);
+		output.putInt("brew_hops", brewHops);
 	}
 
 	@Override
@@ -174,5 +198,8 @@ public class BoozeBarrelBlockEntity extends BlockEntity {
 		hops = input.getIntOr("hops", 0);
 		fermentTicks = input.getIntOr("ferment_ticks", 0);
 		servings = input.getIntOr("servings", 0);
+		brewSugar = input.getIntOr("brew_sugar", sugar);
+		brewWheat = input.getIntOr("brew_wheat", wheat);
+		brewHops = input.getIntOr("brew_hops", hops);
 	}
 }

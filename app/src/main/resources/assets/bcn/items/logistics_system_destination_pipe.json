@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "bcn:block/logistics_system_destination_pipe_core"
+  }
+}

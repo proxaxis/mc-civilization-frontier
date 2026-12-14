@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_nugget",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "bcn:reset_pipe",
+    "count": 1
+  }
+}

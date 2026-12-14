@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:electronic_circuit",
+    "bcn:cable_copper"
+  ],
+  "result": {
+    "id": "bcn:frequency_transmitter",
+    "count": 1
+  }
+}

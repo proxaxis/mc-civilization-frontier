@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    " P ",
+    "PPP",
+    "P  "
+  ],
+  "result": {
+    "id": "bcn:treetap",
+    "count": 1
+  }
+}

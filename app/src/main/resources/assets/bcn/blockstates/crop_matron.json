@@ -1,0 +1,48 @@
+{
+  "variants": {
+    "facing=down,active=false": {
+      "model": "bcn:block/crop_matron",
+      "x": 180
+    },
+    "facing=down,active=true": {
+      "model": "bcn:block/crop_matron_on",
+      "x": 180
+    },
+    "facing=up,active=false": {
+      "model": "bcn:block/crop_matron"
+    },
+    "facing=up,active=true": {
+      "model": "bcn:block/crop_matron_on"
+    },
+    "facing=north,active=false": {
+      "model": "bcn:block/crop_matron"
+    },
+    "facing=north,active=true": {
+      "model": "bcn:block/crop_matron_on"
+    },
+    "facing=south,active=false": {
+      "model": "bcn:block/crop_matron",
+      "y": 180
+    },
+    "facing=south,active=true": {
+      "model": "bcn:block/crop_matron_on",
+      "y": 180
+    },
+    "facing=west,active=false": {
+      "model": "bcn:block/crop_matron",
+      "y": 90
+    },
+    "facing=west,active=true": {
+      "model": "bcn:block/crop_matron_on",
+      "y": 90
+    },
+    "facing=east,active=false": {
+      "model": "bcn:block/crop_matron",
+      "y": 270
+    },
+    "facing=east,active=true": {
+      "model": "bcn:block/crop_matron_on",
+      "y": 270
+    }
+  }
+}

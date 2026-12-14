@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:empty_cell",
+    "bcn:h_coal"
+  ],
+  "result": {
+    "id": "bcn:h_coal_cell",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:red_dye",
+  "minecraft:redstone_torch"
+ ],
+ "result": {
+  "id": "bcn:construction_mark",
+  "count": 1
+ }
+}

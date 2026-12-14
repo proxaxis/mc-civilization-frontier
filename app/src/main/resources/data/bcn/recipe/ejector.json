@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:piston",
+    "minecraft:chest",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "bcn:ejector",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:transposer",
+    "minecraft:gold_ingot"
+  ],
+  "result": {
+    "id": "bcn:filter_machine",
+    "count": 1
+  }
+}

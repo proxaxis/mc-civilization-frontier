@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "bcn:cobblestone_structure_pipe"
+    }
+   ],
+   "rolls": 1
+  }
+ ]
+}

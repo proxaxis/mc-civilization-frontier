@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:stone_wire",
+    "bcn:stone_wire",
+    "bcn:stone_wire",
+    "bcn:stone_wire",
+    "bcn:stone_wire",
+    "bcn:cathode",
+    "bcn:silicon_chip",
+    "bcn:silicon_chip",
+    "bcn:anode"
+  ],
+  "result": {
+    "id": "bcn:synchronizer",
+    "count": 1
+  }
+}

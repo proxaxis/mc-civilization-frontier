@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:logistics_liquid_basic_pipe",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "bcn:logistics_liquid_insertion_pipe",
+    "count": 1
+  }
+}

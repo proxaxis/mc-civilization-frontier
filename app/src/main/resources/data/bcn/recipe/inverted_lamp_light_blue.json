@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "bcn:lamp_light_blue",
+    "minecraft:redstone_torch"
+  ],
+  "result": {
+    "id": "bcn:inverted_lamp_light_blue",
+    "count": 1
+  }
+}

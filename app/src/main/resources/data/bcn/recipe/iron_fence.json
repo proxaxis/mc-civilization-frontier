@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "bcn:steel_ingot"
+  },
+  "pattern": [
+    "III",
+    "III"
+  ],
+  "result": {
+    "id": "bcn:iron_fence",
+    "count": 12
+  }
+}

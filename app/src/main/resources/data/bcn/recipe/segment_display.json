@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:stone_wafer",
+    "bcn:stone_wafer",
+    "bcn:stone_wafer",
+    "bcn:stone_wafer",
+    "bcn:stone_wire",
+    "bcn:stone_wire",
+    "bcn:stone_bundle",
+    "minecraft:glowstone_dust"
+  ],
+  "result": {
+    "id": "bcn:segment_display",
+    "count": 1
+  }
+}

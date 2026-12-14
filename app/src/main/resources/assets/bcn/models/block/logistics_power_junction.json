@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "bcn:block/logistics_power_junction_top",
+    "side": "bcn:block/logistics_power_junction_side"
+  }
+}

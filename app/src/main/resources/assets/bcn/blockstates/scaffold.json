@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": {
+      "model": "bcn:block/scaffold"
+    }
+  },
+  "render_type": "cutout"
+}

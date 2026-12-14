@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB",
+  "RCD",
+  "BBB"
+ ],
+ "key": {
+  "B": "minecraft:bookshelf",
+  "R": "bcn:blueprint",
+  "C": "bcn:chipset_diamond",
+  "D": "minecraft:redstone"
+ },
+ "result": {
+  "id": "bcn:electronic_library",
+  "count": 1
+ }
+}

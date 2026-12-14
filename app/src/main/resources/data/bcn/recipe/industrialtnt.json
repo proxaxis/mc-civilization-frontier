@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FTF",
+    "TFT",
+    "FTF"
+  ],
+  "key": {
+    "F": "minecraft:flint",
+    "T": "minecraft:tnt"
+  },
+  "result": {
+    "id": "bcn:industrialtnt",
+    "count": 4
+  }
+}

@@ -1,6 +1,5 @@
 package com.civilizationfrontier.bcn;
 
-import com.civilizationfrontier.bcn.energy.BcnEfp;
 import com.civilizationfrontier.bcn.energy.MjReceiver;
 import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.arguments.LongArgumentType;
@@ -19,7 +18,6 @@ import net.minecraft.world.level.block.entity.BlockEntity;
  *
  * - `/bcn_mj <pos> <amount>`: 指定位置の {@link MjReceiver} へ MJ パケットを直接送る.
  *   発電機実装までの暫定給電経路としても使える.
- * - `/bcn_efp <amount>`: `cfb_efp` スコアボードへ直接加算する (EFP 連携の検証用).
  */
 public final class BcnCommands {
 
@@ -35,11 +33,6 @@ public final class BcnCommands {
 								.executes(ctx -> feedMj(ctx.getSource(),
 										BlockPosArgument.getLoadedBlockPos(ctx, "pos"),
 										LongArgumentType.getLong(ctx, "amount"))))));
-		d.register(Commands.literal("bcn_efp")
-				.requires(src -> src.permissions().hasPermission(Permissions.COMMANDS_GAMEMASTER))
-				.then(Commands.argument("amount", LongArgumentType.longArg())
-						.executes(ctx -> addEfp(ctx.getSource(),
-								LongArgumentType.getLong(ctx, "amount")))));
 		d.register(Commands.literal("bcn_wall")
 				.requires(src -> src.permissions().hasPermission(Permissions.COMMANDS_GAMEMASTER))
 				.executes(ctx -> spawnWall(ctx.getSource())));
@@ -139,9 +132,4 @@ public final class BcnCommands {
 		return (int) Math.min(fed, Integer.MAX_VALUE);
 	}
 
-	private static int addEfp(CommandSourceStack src, long amount) {
-		long total = BcnEfp.add(src.getServer(), amount);
-		src.sendSystemMessage(Component.literal("EFP +" + amount + " (total: " + total + ")"));
-		return 1;
-	}
 }

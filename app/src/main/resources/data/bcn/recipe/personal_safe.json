@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": "bcn:steel_ingot",
+    "C": "minecraft:chest",
+    "M": "bcn:machine"
+  },
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SMS"
+  ],
+  "result": {
+    "id": "bcn:personal_safe"
+  }
+}

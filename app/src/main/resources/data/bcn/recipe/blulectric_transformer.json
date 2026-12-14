@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "bcn:electrotine_ingot",
+    "bcn:electrotine_ingot",
+    "bcn:copper_coil",
+    "bcn:copper_coil"
+  ],
+  "result": {
+    "id": "bcn:blulectric_transformer",
+    "count": 1
+  }
+}

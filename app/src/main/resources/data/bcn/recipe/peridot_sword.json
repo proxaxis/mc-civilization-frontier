@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "bcn:peridot",
+    "bcn:peridot",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "bcn:peridot_sword",
+    "count": 1
+  }
+}

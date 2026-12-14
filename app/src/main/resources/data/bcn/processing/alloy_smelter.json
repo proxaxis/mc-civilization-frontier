@@ -79,6 +79,190 @@
       ],
       "ticks": 400,
       "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:red_iron_comp",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:red_ingot",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "minecraft:copper_ingot",
+          1
+        ],
+        [
+          "minecraft:redstone",
+          8
+        ]
+      ],
+      "out": [
+        "bcn:red_ingot",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:sand_coal_comp",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:boule",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:red_silicon_comp",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:infused_silicon",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:glow_silicon_comp",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:energized_silicon",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:electrotine_iron_comp",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:electrotine_ingot",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:electrotine_silicon_comp",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:electro_silicon",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:silver_ingot",
+          1
+        ],
+        [
+          "bcn:electrotine_dust",
+          4
+        ]
+      ],
+      "out": [
+        "bcn:electrotine_ingot",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:silicon",
+          1
+        ],
+        [
+          "minecraft:redstone",
+          4
+        ]
+      ],
+      "out": [
+        "bcn:red_doped_wafer",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:silicon",
+          1
+        ],
+        [
+          "bcn:electrotine_dust",
+          4
+        ]
+      ],
+      "out": [
+        "bcn:blue_doped_wafer",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:fine_copper_wire",
+          1
+        ]
+      ],
+      "out": [
+        "minecraft:copper_ingot",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:fine_iron_wire",
+          1
+        ]
+      ],
+      "out": [
+        "minecraft:iron_ingot",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
     }
   ]
 }

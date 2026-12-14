@@ -8,10 +8,9 @@
 #   quest/book.mcfunction    マスタークエストブック
 #   quest/route.mcfunction   cfb_qmenu trigger の振り分け
 #   quest/gen_load.mcfunction 追加 scoreboard
-#   quest/efpcheck.mcfunction EFP 確認用
 import re, os, glob
 
-BASE = "/ws/resources/datapacks/cfb_economy/data/cfb"
+BASE = os.environ.get("CFB_BASE", "/ws/resources/datapacks/cfb_economy/data/cfb")
 QDIR = f"{BASE}/function/quest"
 os.makedirs(QDIR, exist_ok=True)
 
@@ -30,7 +29,6 @@ def kobj(e):
 # ---- flag -> (種別, キー) ----
 FLAG_MAP = {
     "job_selected": ("score", "cfb_hasjob"),
-    "efp_checked": ("score", "cfb_efpseen"),
     "fee_paid": ("score", "cfb_feepaid"),
     "skill_learned": ("score", "cfb_skillok"),
     "spell_bound": ("score", "cfb_spellbound"),
@@ -85,7 +83,7 @@ NAME_JA = {
 }
 FLAG_JA = {
     "job_selected":"職業を選択する","spell_bound":"呪文書を結合する",
-    "skill_learned":"パッシブスキルを習得する","efp_checked":"環境負荷指数を確認する",
+    "skill_learned":"パッシブスキルを習得する",
     "fee_paid":"維持費を納付する",
     "boss_cornelia":"幽霊船団の主を討伐","boss_lich":"腐敗の司教を討伐",
     "boss_flagship":"天空の覇王を討伐","boss_eclipse":"蝕界の王を討伐",
@@ -115,7 +113,8 @@ def S(text, color=""):  # 小さめフォント component
 
 # ---- 章ファイルのパース ----
 chapters = []
-for path in sorted(glob.glob("/ws/quests/chapter_*.md")):
+QUESTS_DIR = os.environ.get("CFB_QUESTS_DIR", "/ws/quests")
+for path in sorted(glob.glob(f"{QUESTS_DIR}/chapter_*.md")):
     txt = open(path).read()
     title = re.search(r"# 第\s*(\d+)\s*章\s*-\s*(\S+)", txt)
     cnum = int(title.group(1))
@@ -237,15 +236,12 @@ open(f"{QDIR}/book.mcfunction", "w").write(book + '\ntellraw @s [{"text":"クエ
 
 # ---- gen_load: 追加 scoreboard ----
 load = ["# quest 生成スクリプトが追加する scoreboard",
-        "scoreboard objectives add cfb_efpcheck trigger",
-        "scoreboard objectives add cfb_efpseen dummy",
         "scoreboard objectives add cfb_feepaid dummy",
         "scoreboard objectives add cfb_skillok dummy",
-        "scoreboard objectives add cfb_spellbound dummy",
-        "scoreboard players enable @a cfb_efpcheck"]
+        "scoreboard objectives add cfb_spellbound dummy"]
 for e, (obj, base) in sorted(KILL_OBJ.items()):
     if obj.startswith("cfb_q_"): continue
-    load.append(f"scoreboard objectives add {obj} minecraft.killed:{e}")
+    load.append(f"scoreboard objectives add {obj} minecraft.killed:{e.replace(':', '.')}")
     load.append(f"scoreboard objectives add {base} dummy")
 load += ["scoreboard objectives add cfb_m_spawner minecraft.mined:minecraft.spawner",
          "scoreboard objectives add cfb_m_spawnerb dummy",
@@ -254,11 +250,6 @@ load += ["scoreboard objectives add cfb_m_spawner minecraft.mined:minecraft.spaw
          "scoreboard objectives add cfb_q_guardian minecraft.killed:minecraft.guardian",
          "scoreboard objectives add cfb_q_wither minecraft.killed:minecraft.wither_skeleton"]
 open(f"{QDIR}/gen_load.mcfunction", "w").write("\n".join(load) + "\n")
-
-# ---- EFP 確認関数 ----
-open(f"{QDIR}/efpcheck.mcfunction", "w").write(
-    'tellraw @s [{"text":"環境負荷指数 EFP: ","color":"gray"},{"score":{"name":"#efp","objective":"cfb_efp"}},{"text":" (12=黄昏 30=脅威 60=襲撃)","color":"gray"}]\n'
-    'scoreboard players set @s cfb_efpseen 1\n')
 
 nq = sum(len(c["quests"]) for c in chapters)
 print(f"chapters={len(chapters)} quests={nq} kill_obj={len(KILL_OBJ)}")

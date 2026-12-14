@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:logistics_liquid_basic_pipe",
+    "minecraft:gold_ingot",
+    "minecraft:glass"
+  ],
+  "result": {
+    "id": "bcn:logistics_liquid_connector_pipe",
+    "count": 1
+  }
+}

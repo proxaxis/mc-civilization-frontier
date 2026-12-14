@@ -176,7 +176,7 @@ YUNG's シリーズが `26.3` 非対応のため、同一作者の公式オー�
 | Incendium | ネザー全面改修、パイプライン城塞、大聖所 | `5.5.4+26.3` |
 | Nullscape | エンド地形の大規模改修、虚空遺跡 | `2.0.1+26.3` |
 | Hopo Better Underwater Ruins | 海底廃墟群の強化 | `1.2.9` |
-| Hopo Better Ruined Portals | 荒廃ポータルの強化 | `1.5.2` |
+| Hopo Better Ruined Portals | 荒廃ポータルの強化 | `1.5.2` (ネザー側 `piglin_ruin` は cfb_fixes で生成無効化済み — ポータル往復ループ障害のため) |
 
 ### 2.6. 集落・都市
 
@@ -195,6 +195,8 @@ YUNG's シリーズが `26.3` 非対応のため、同一作者の公式オー�
 | Remnants: The Eclipsed Realm | 蝕界の眷属ボス群、討伐構造物 | `3.1.0` |
 | Undead Nights | 周期的なアンデッド軍団の夜襲イベント | `2.2.6` |
 | Dragonkind Evolved | エンダードラゴン戦の全面改修 | `1.15` |
+
+Undead Nights は `resources/config/undeadnights*` で設定を上書き済み: 自然スポーン全無効 (horde/elite/demolition), ウェーブは horde_zombie のみ, 日照炎上有効, 明所スポーン抑止. 夜襲イベント自体とクエスト「周期夜襲の防衛線」は維持.
 
 ## 3. 工業・経済・生活系
 
@@ -220,13 +222,7 @@ YUNG's シリーズが `26.3` 非対応のため、同一作者の公式オー�
 
 - File (Modrinth): https://modrinth.com/mod/flan
 
-### 3.5. Pollution of the Realms (AdPother)
-
-環境汚染の蓄積と世界への影響を実装する EFP 基盤 MOD. 重工業稼働、兵器使用との連携は自作設計が前提. `26.3.0.1`
-
-- File (Modrinth): https://modrinth.com/mod/pollution-of-the-realms
-
-### 3.6. 生活ユーティリティ
+### 3.5. 生活ユーティリティ
 
 作業ルーチンを削減する一括採掘系 MOD 群.
 

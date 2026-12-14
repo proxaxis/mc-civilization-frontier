@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:illumar_button",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "bcn:illumar_feedback_button",
+    "count": 1
+  }
+}

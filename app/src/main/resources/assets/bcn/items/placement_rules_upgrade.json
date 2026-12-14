@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "bcn:item/placement_rules_upgrade"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " c ",
+    "g g",
+    " c "
+  ],
+  "key": {
+    "c": "minecraft:copper_ingot",
+    "g": "minecraft:glass"
+  },
+  "result": {
+    "id": "bcn:pneumatic_tube",
+    "count": 8
+  }
+}

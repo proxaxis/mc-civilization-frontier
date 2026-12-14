@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:conductive_plate"
+  ],
+  "result": {
+    "id": "bcn:stone_wire",
+    "count": 1
+  }
+}

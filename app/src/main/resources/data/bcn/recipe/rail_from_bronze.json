@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "bcn:bronze_ingot",
+    "s": "minecraft:stick"
+  },
+  "pattern": [
+    "B B",
+    "BsB",
+    "B B"
+  ],
+  "result": {
+    "id": "minecraft:rail",
+    "count": 8
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:glass",
+    "S": "bcn:steel_ingot"
+  },
+  "pattern": [
+    "GSG",
+    "GGG",
+    "GSG"
+  ],
+  "result": {
+    "id": "bcn:reinforced_glass",
+    "count": 7
+  }
+}

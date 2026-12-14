@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:logistics_liquid_basic_pipe",
+    "minecraft:iron_ingot"
+  ],
+  "result": {
+    "id": "bcn:logistics_liquid_extractor_pipe",
+    "count": 1
+  }
+}

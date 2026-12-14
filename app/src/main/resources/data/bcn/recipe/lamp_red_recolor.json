@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "#bcn:lamps",
+    "minecraft:red_dye"
+  ],
+  "result": {
+    "id": "bcn:lamp_red",
+    "count": 1
+  }
+}

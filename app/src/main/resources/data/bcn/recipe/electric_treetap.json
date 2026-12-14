@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:treetap",
+    "bcn:electronic_circuit",
+    "bcn:re_battery"
+  ],
+  "result": {
+    "id": "bcn:electric_treetap",
+    "count": 1
+  }
+}

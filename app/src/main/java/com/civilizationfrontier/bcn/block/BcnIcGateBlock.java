@@ -115,13 +115,17 @@ public class BcnIcGateBlock extends FaceAttachedHorizontalDirectionalBlock imple
 		if (!(level.getBlockEntity(pos) instanceof IcGateBlockEntity be)) {
 			return;
 		}
-		int out = be.evaluate(readInputs(level, pos, state));
+		int sky = level.getBrightness(net.minecraft.world.level.LightLayer.SKY, pos.above());
+		int out = be.evaluate(readInputs(level, pos, state), level.getGameTime(), sky, level.isRaining());
 		BlockState next = state;
 		for (int side : new int[]{SIDE_FRONT, SIDE_BACK, SIDE_LEFT, SIDE_RIGHT}) {
 			next = next.setValue(OUT_BY_DIR.get(worldDir(state, side)), (out & side) != 0);
 		}
 		if (next != state) {
 			level.setBlock(pos, next, Block.UPDATE_ALL);
+		}
+		if (be.hasPeriodicCell()) {
+			level.scheduleTick(pos, this, 10);
 		}
 	}
 

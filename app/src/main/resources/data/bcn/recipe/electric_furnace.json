@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "minecraft:redstone",
+    "F": "bcn:iron_furnace",
+    "M": "bcn:machine",
+    "S": "bcn:steel_ingot"
+  },
+  "pattern": [
+    " R ",
+    "RFR",
+    "SMS"
+  ],
+  "result": {
+    "id": "bcn:electric_furnace"
+  }
+}

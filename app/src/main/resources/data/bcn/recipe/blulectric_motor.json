@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:copper_coil",
+    "bcn:copper_coil",
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "bcn:electrotine_ingot"
+  ],
+  "result": {
+    "id": "bcn:blulectric_motor",
+    "count": 1
+  }
+}

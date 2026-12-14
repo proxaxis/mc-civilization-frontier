@@ -1,0 +1,99 @@
+{
+  "lang_en": {
+    "block.bcn.red_pipe_wire": "Red Pipe Wire",
+    "block.bcn.blue_pipe_wire": "Blue Pipe Wire",
+    "block.bcn.green_pipe_wire": "Green Pipe Wire",
+    "block.bcn.yellow_pipe_wire": "Yellow Pipe Wire",
+    "block.bcn.cobblestone_structure_pipe": "Cobblestone Structure Pipe",
+    "block.bcn.facade": "Facade",
+    "block.bcn.pipe_plug": "Pipe Plug",
+    "block.bcn.construction_mark": "Construction Mark",
+    "block.bcn.requester": "Requester",
+    "block.bcn.zone_planner": "Zone Planner",
+    "block.bcn.electronic_library": "Electronic Library",
+    "item.bcn.gate": "Gate",
+    "item.bcn.pipe_sealant": "Pipe Sealant",
+    "item.bcn.lens": "Lens",
+    "item.bcn.filter": "Filter"
+  },
+  "lang_ja": {
+    "block.bcn.red_pipe_wire": "赤パイプワイヤー",
+    "block.bcn.blue_pipe_wire": "青パイプワイヤー",
+    "block.bcn.green_pipe_wire": "緑パイプワイヤー",
+    "block.bcn.yellow_pipe_wire": "黄パイプワイヤー",
+    "block.bcn.cobblestone_structure_pipe": "丸石の構造パイプ",
+    "block.bcn.facade": "外装パネル",
+    "block.bcn.pipe_plug": "パイプ栓",
+    "block.bcn.construction_mark": "建築マーカー",
+    "block.bcn.requester": "アイテム要求機",
+    "block.bcn.zone_planner": "範囲指定機",
+    "block.bcn.electronic_library": "製図棚",
+    "item.bcn.gate": "赤石ゲート",
+    "item.bcn.pipe_sealant": "パイプの防水材",
+    "item.bcn.lens": "レンズ",
+    "item.bcn.filter": "フィルター"
+  },
+  "block_tags": {
+    "minecraft:mineable/pickaxe": [
+      "bcn:cobblestone_structure_pipe",
+      "bcn:facade",
+      "bcn:pipe_plug",
+      "bcn:requester",
+      "bcn:zone_planner",
+      "bcn:electronic_library",
+      "bcn:construction_mark"
+    ]
+  },
+  "item_tags": {
+    "c:dyes": [
+      "minecraft:white_dye",
+      "minecraft:orange_dye",
+      "minecraft:magenta_dye",
+      "minecraft:light_blue_dye",
+      "minecraft:yellow_dye",
+      "minecraft:lime_dye",
+      "minecraft:pink_dye",
+      "minecraft:gray_dye",
+      "minecraft:light_gray_dye",
+      "minecraft:cyan_dye",
+      "minecraft:purple_dye",
+      "minecraft:blue_dye",
+      "minecraft:brown_dye",
+      "minecraft:green_dye",
+      "minecraft:red_dye",
+      "minecraft:black_dye"
+    ]
+  },
+  "processing": {
+    "assembly_table": [
+      {"in": [["minecraft:redstone", 4]], "out": ["bcn:chipset_redstone", 1], "ticks": 200, "mj_per_tick": 4.0},
+      {"in": [["minecraft:iron_ingot", 2], ["minecraft:redstone", 4]], "out": ["bcn:chipset_iron", 1], "ticks": 400, "mj_per_tick": 4.0},
+      {"in": [["minecraft:gold_ingot", 2], ["minecraft:redstone", 4]], "out": ["bcn:chipset_gold", 1], "ticks": 400, "mj_per_tick": 4.0},
+      {"in": [["minecraft:quartz", 4], ["minecraft:redstone", 4]], "out": ["bcn:chipset_quartz", 1], "ticks": 400, "mj_per_tick": 4.0},
+      {"in": [["minecraft:diamond", 1], ["minecraft:redstone", 4]], "out": ["bcn:chipset_diamond", 1], "ticks": 600, "mj_per_tick": 4.0},
+      {"in": [["minecraft:ender_pearl", 2], ["minecraft:redstone", 4]], "out": ["bcn:chipset_pulsating", 1], "ticks": 400, "mj_per_tick": 4.0},
+      {"in": [["minecraft:redstone", 8], ["minecraft:iron_ingot", 1]], "out": ["bcn:chipset_comp", 1], "ticks": 400, "mj_per_tick": 4.0},
+      {"in": [["minecraft:emerald", 1], ["minecraft:redstone", 4]], "out": ["bcn:chipset_emerald", 1], "ticks": 600, "mj_per_tick": 4.0},
+      {"in": [["minecraft:redstone", 1], ["minecraft:iron_ingot", 1], ["minecraft:red_dye", 1]], "out": ["bcn:red_pipe_wire", 8], "ticks": 200, "mj_per_tick": 4.0},
+      {"in": [["minecraft:redstone", 1], ["minecraft:iron_ingot", 1], ["minecraft:blue_dye", 1]], "out": ["bcn:blue_pipe_wire", 8], "ticks": 200, "mj_per_tick": 4.0},
+      {"in": [["minecraft:redstone", 1], ["minecraft:iron_ingot", 1], ["minecraft:green_dye", 1]], "out": ["bcn:green_pipe_wire", 8], "ticks": 200, "mj_per_tick": 4.0},
+      {"in": [["minecraft:redstone", 1], ["minecraft:iron_ingot", 1], ["minecraft:yellow_dye", 1]], "out": ["bcn:yellow_pipe_wire", 8], "ticks": 200, "mj_per_tick": 4.0},
+      {"in": [["bcn:chipset_redstone", 1], ["bcn:red_pipe_wire", 1]], "out": ["bcn:gate", 1], "ticks": 400, "mj_per_tick": 4.0},
+      {"in": [["bcn:chipset_iron", 1], ["bcn:red_pipe_wire", 1], ["bcn:blue_pipe_wire", 1]], "out": ["bcn:gate_iron_and", 1], "ticks": 400, "mj_per_tick": 4.0},
+      {"in": [["bcn:chipset_iron", 1], ["bcn:red_pipe_wire", 1], ["bcn:blue_pipe_wire", 1]], "out": ["bcn:gate_iron_or", 1], "ticks": 400, "mj_per_tick": 4.0},
+      {"in": [["bcn:chipset_gold", 1], ["bcn:red_pipe_wire", 1], ["bcn:blue_pipe_wire", 1], ["bcn:green_pipe_wire", 1]], "out": ["bcn:gate_gold_and", 1], "ticks": 600, "mj_per_tick": 4.0},
+      {"in": [["bcn:chipset_gold", 1], ["bcn:red_pipe_wire", 1], ["bcn:blue_pipe_wire", 1], ["bcn:green_pipe_wire", 1]], "out": ["bcn:gate_gold_or", 1], "ticks": 600, "mj_per_tick": 4.0},
+      {"in": [["bcn:chipset_quartz", 1], ["bcn:red_pipe_wire", 1], ["bcn:blue_pipe_wire", 1], ["bcn:green_pipe_wire", 1]], "out": ["bcn:gate_quartz_and", 1], "ticks": 600, "mj_per_tick": 4.0},
+      {"in": [["bcn:chipset_quartz", 1], ["bcn:red_pipe_wire", 1], ["bcn:blue_pipe_wire", 1], ["bcn:green_pipe_wire", 1]], "out": ["bcn:gate_quartz_or", 1], "ticks": 600, "mj_per_tick": 4.0},
+      {"in": [["bcn:chipset_diamond", 1], ["bcn:red_pipe_wire", 1], ["bcn:blue_pipe_wire", 1], ["bcn:green_pipe_wire", 1], ["bcn:yellow_pipe_wire", 1]], "out": ["bcn:gate_diamond_and", 1], "ticks": 800, "mj_per_tick": 4.0},
+      {"in": [["bcn:chipset_diamond", 1], ["bcn:red_pipe_wire", 1], ["bcn:blue_pipe_wire", 1], ["bcn:green_pipe_wire", 1], ["bcn:yellow_pipe_wire", 1]], "out": ["bcn:gate_diamond_or", 1], "ticks": 800, "mj_per_tick": 4.0},
+      {"in": [["bcn:chipset_emerald", 1], ["bcn:red_pipe_wire", 1], ["bcn:blue_pipe_wire", 1], ["bcn:green_pipe_wire", 1], ["bcn:yellow_pipe_wire", 1]], "out": ["bcn:gate_emerald_and", 1], "ticks": 800, "mj_per_tick": 4.0},
+      {"in": [["bcn:chipset_emerald", 1], ["bcn:red_pipe_wire", 1], ["bcn:blue_pipe_wire", 1], ["bcn:green_pipe_wire", 1], ["bcn:yellow_pipe_wire", 1]], "out": ["bcn:gate_emerald_or", 1], "ticks": 800, "mj_per_tick": 4.0},
+      {"in": [["bcn:gate", 1], ["bcn:chipset_quartz", 1]], "out": ["bcn:gate_mod_clock_timer", 1], "ticks": 200, "mj_per_tick": 4.0},
+      {"in": [["bcn:gate", 1], ["minecraft:comparator", 1]], "out": ["bcn:gate_mod_redstone_fader", 1], "ticks": 200, "mj_per_tick": 4.0},
+      {"in": [["bcn:gate", 1], ["bcn:chipset_pulsating", 1]], "out": ["bcn:gate_mod_autarchic_pulsar", 1], "ticks": 200, "mj_per_tick": 4.0},
+      {"in": [["bcn:gate", 1], ["minecraft:daylight_detector", 1]], "out": ["bcn:gate_mod_light_sensor", 1], "ticks": 200, "mj_per_tick": 4.0},
+      {"in": [["bcn:cobblestone_structure_pipe", 3], ["minecraft:stone", 1]], "out": ["bcn:facade", 6], "ticks": 200, "mj_per_tick": 4.0}
+    ]
+  }
+}

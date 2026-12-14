@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "bcn:block/item_detector"
+    },
+    "facing=down": {
+      "model": "bcn:block/item_detector",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "bcn:block/item_detector",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "bcn:block/item_detector",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "bcn:block/item_detector",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east": {
+      "model": "bcn:block/item_detector",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

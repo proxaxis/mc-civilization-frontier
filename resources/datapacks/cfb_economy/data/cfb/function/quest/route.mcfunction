@@ -8,7 +8,6 @@ execute as @a[scores={cfb_qmenu=106}] run function cfb:quest/c1_magic
 execute as @a[scores={cfb_qmenu=201}] run function cfb:quest/c2_engine
 execute as @a[scores={cfb_qmenu=202}] run function cfb:quest/c2_logistics
 execute as @a[scores={cfb_qmenu=203}] run function cfb:quest/c2_quarry
-execute as @a[scores={cfb_qmenu=204}] run function cfb:quest/c2_efp
 execute as @a[scores={cfb_qmenu=301}] run function cfb:quest/c3_currency
 execute as @a[scores={cfb_qmenu=302}] run function cfb:quest/c3_trade
 execute as @a[scores={cfb_qmenu=303}] run function cfb:quest/c3_claim

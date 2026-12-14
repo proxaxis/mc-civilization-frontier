@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "bcn:peridot",
+    "bcn:bt_battery",
+    "minecraft:iron_ingot"
+  ],
+  "result": {
+    "id": "bcn:sonic_screwdriver",
+    "count": 1
+  }
+}

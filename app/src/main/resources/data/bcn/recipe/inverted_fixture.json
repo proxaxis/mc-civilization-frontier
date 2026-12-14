@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "bcn:fixture",
+    "minecraft:redstone_torch"
+  ],
+  "result": {
+    "id": "bcn:inverted_fixture",
+    "count": 1
+  }
+}

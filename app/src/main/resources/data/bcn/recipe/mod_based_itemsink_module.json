@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:module_item_sink",
+    "bcn:gear_gold"
+  ],
+  "result": {
+    "id": "bcn:mod_based_itemsink_module",
+    "count": 1
+  }
+}

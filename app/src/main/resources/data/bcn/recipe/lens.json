@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:glass",
+  "#c:dyes"
+ ],
+ "result": {
+  "id": "bcn:lens",
+  "count": 1
+ }
+}

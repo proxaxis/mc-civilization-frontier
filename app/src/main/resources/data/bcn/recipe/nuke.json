@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GUG",
+    "UGU",
+    "GUG"
+  ],
+  "key": {
+    "G": "minecraft:gunpowder",
+    "U": "bcn:uranium_ingot"
+  },
+  "result": {
+    "id": "bcn:nuke",
+    "count": 1
+  }
+}

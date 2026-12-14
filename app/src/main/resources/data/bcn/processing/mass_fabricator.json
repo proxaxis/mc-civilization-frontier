@@ -1,0 +1,46 @@
+{
+  "recipes": [
+    {
+      "in": [
+        [
+          "bcn:scrap",
+          8
+        ]
+      ],
+      "out": [
+        "bcn:matter",
+        1
+      ],
+      "ticks": 1200,
+      "mj_per_tick": 16.0
+    },
+    {
+      "in": [
+        [
+          "bcn:scrap_box",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:matter",
+        1
+      ],
+      "ticks": 1200,
+      "mj_per_tick": 16.0
+    },
+    {
+      "in": [
+        [
+          "bcn:scrap",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:matter",
+        1
+      ],
+      "ticks": 4000,
+      "mj_per_tick": 16.0
+    }
+  ]
+}

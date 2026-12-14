@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:tin_dust",
+    "bcn:copper_dust",
+    "bcn:copper_dust",
+    "bcn:copper_dust"
+  ],
+  "result": {
+    "id": "bcn:bronze_dust",
+    "count": 4
+  }
+}

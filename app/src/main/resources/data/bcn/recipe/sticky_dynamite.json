@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:dynamite",
+    "bcn:dynamite",
+    "bcn:dynamite",
+    "bcn:dynamite",
+    "bcn:dynamite",
+    "bcn:dynamite",
+    "bcn:dynamite",
+    "bcn:dynamite",
+    "bcn:rubber"
+  ],
+  "result": {
+    "id": "bcn:sticky_dynamite",
+    "count": 8
+  }
+}

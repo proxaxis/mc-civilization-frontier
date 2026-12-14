@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "bcn:block/logistics_rf_power_provider"
+    }
+  }
+}

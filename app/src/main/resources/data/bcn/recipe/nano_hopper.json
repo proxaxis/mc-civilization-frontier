@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:hopper",
+    "bcn:chipset_gold",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "bcn:nano_hopper",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "bcn:fine_iron_wire",
+    "#minecraft:planks",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "bcn:wool_card",
+    "count": 1
+  }
+}

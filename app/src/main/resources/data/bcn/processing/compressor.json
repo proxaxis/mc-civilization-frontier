@@ -55,6 +55,146 @@
       ],
       "ticks": 400,
       "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:mixed_metal_ingot",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:advanced_alloy",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:raw_carbon_mesh",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:carbon_plate",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:coal_ball",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:compressed_coal_ball",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:plantball",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:compressed_plants",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:hydrated_coal",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:h_coal",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "minecraft:copper_ingot",
+          8
+        ]
+      ],
+      "out": [
+        "bcn:dense_copper_plate",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:empty_cell",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:compressd_air_cell",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:raw_uranium",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:refined_uranium",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:uranium_ore",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:refined_uranium",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:clay_dust",
+          2
+        ]
+      ],
+      "out": [
+        "bcn:cf_pellet",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
     }
   ]
 }

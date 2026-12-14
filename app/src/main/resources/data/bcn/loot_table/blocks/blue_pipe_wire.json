@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "bcn:blue_pipe_wire"
+    }
+   ],
+   "rolls": 1
+  }
+ ]
+}

@@ -209,6 +209,118 @@
       ],
       "ticks": 400,
       "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "minecraft:clay",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:clay_dust",
+        2
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "minecraft:coal_ore",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:coal_dust",
+        2
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "minecraft:deepslate_coal_ore",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:coal_dust",
+        2
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "minecraft:coal_block",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:coal_dust",
+        9
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:bronze_ingot",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:bronze_dust",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:steel_ingot",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:iron_dust",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:plantball",
+          1
+        ]
+      ],
+      "out": [
+        "minecraft:dirt",
+        8
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "minecraft:glowstone",
+          1
+        ]
+      ],
+      "out": [
+        "minecraft:glowstone_dust",
+        4
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
     }
   ]
 }

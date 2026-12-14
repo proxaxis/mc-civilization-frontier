@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:steel_ingot",
+    "bcn:steel_ingot",
+    "bcn:electronic_circuit",
+    "bcn:re_battery"
+  ],
+  "result": {
+    "id": "bcn:electric_hoe",
+    "count": 1
+  }
+}

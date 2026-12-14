@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "bcn:block/lantern"
+    },
+    "lit=true": {
+      "model": "bcn:block/lantern_on"
+    }
+  }
+}

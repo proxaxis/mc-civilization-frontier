@@ -1,0 +1,34 @@
+{
+  // Horde Night イベント自体は残し、問題になった自然スポーンと明所スポーンだけを抑止する
+  "undeadNightsEnabled": true,
+  "gracePeriodBeforeFirstHordeNight": 0,
+  "sendHordeNightsCountdownMessage": true,
+  "hordeSpawnedMessageAndSound": true,
+  "distanceMin": 70,
+  "distanceMax": 75,
+  // 同時存在数を 80 -> 40 に削減
+  "hordeMobsSpawnCap": 40,
+  "ignoreDoMobSpawningGamerule": true,
+  "hordeWavesCanSpawnInWater": false,
+  "hordeWavesCanSpawnOnTrees": false,
+  "hordeWavesCanSpawnInCaves": false,
+  "caveSpawnDistance": 50,
+  // 光のある場所 (屋内・明所) に湧かないようにする
+  "blockLightLevelsInfluenceMonsterSpawns": true,
+  "maxBlockLightLevelForMonsterSpawns": 0,
+  "hordeNightsDisableSleeping": true,
+  "enableAutomaticDifficultyProgression": true,
+  "preventDespawnWhenInsideMaxTrackingRange": false,
+  "persistentMobs": false,
+  // 自然スポーンを全て無効化 — 日照無効ゾンビによる村人殺害・elite の強すぎ問題・
+  // demolition ゾンビの突発爆破を防ぐ. Horde Night 中のウェーブは HordeConfig 側で制御
+  "hordeZombiesSpawnNaturally": false,
+  "eliteZombiesSpawnNaturally": false,
+  "demolitionZombiesSpawnNaturally": false,
+  "noNaturalSpawningBeforeFirstHordeNight": true,
+  "maxHealthHordeZombies": 40.0,
+  "maxHealthEliteZombies": 40.0,
+  "maxHealthDemolitionZombies": 40.0,
+  "printDebugMessages": false,
+  "debugMakeHordeMobsGlow": false
+}

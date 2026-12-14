@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "bcn:uranium_ingot"
+    "bcn:uranium_ingot",
+    "bcn:refined_uranium"
   ]
 }

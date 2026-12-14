@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "bcn:block/logistics_fuzzy_crafting_table_top",
+    "side": "bcn:block/logistics_fuzzy_crafting_table_side"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:stone",
+    "minecraft:stone"
+  ],
+  "result": {
+    "id": "bcn:stone_rod",
+    "count": 4
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:re_enriched_uranium_cell",
+    "bcn:coal_dust"
+  ],
+  "result": {
+    "id": "bcn:uranium_cell",
+    "count": 1
+  }
+}

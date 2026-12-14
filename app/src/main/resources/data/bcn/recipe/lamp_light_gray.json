@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:glowstone_dust",
+    "minecraft:glowstone_dust",
+    "minecraft:iron_ingot",
+    "minecraft:light_gray_dye"
+  ],
+  "result": {
+    "id": "bcn:lamp_light_gray",
+    "count": 2
+  }
+}

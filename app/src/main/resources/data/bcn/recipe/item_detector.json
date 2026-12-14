@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:pneumatic_tube",
+    "minecraft:oak_pressure_plate",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "bcn:item_detector",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "bcn:steel_ingot",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "A A",
+    " A ",
+    "I I"
+  ],
+  "result": {
+    "id": "bcn:inslation_cutter",
+    "count": 1
+  }
+}

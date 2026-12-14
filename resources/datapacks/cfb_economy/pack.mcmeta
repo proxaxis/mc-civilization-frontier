@@ -2,7 +2,7 @@
   "pack": {
     "min_format": 81,
     "max_format": 121,
-    "description": "CFB economy (MD currency, quests, disasters)",
+    "description": "CFB economy (MD currency, quests)",
     "supported_formats": [
       81,
       121

@@ -13,6 +13,12 @@
     "bcn:deepslate_peridot_ore",
     "bcn:electrotine_ore",
     "bcn:deepslate_electrotine_ore",
-    "bcn:oil_spring"
+    "bcn:oil_spring",
+    "bcn:reinforced_stone",
+    "bcn:reinforced_glass",
+    "bcn:reinforced_door",
+    "bcn:advanced_machine_block",
+    "bcn:green_sapphire_ore",
+    "bcn:deepslate_green_sapphire_ore"
   ]
 }

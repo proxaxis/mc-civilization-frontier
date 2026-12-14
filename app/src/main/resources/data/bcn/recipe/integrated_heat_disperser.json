@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "bcn:steel_ingot",
+    "#": "minecraft:iron_bars"
+  },
+  "pattern": [
+    "I#I",
+    "# #",
+    "I#I"
+  ],
+  "result": {
+    "id": "bcn:integrated_heat_disperser",
+    "count": 1
+  }
+}

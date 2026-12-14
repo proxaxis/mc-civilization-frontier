@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:pipe_basic_logistics",
+    "minecraft:nether_brick",
+    "minecraft:nether_brick",
+    "minecraft:nether_brick",
+    "minecraft:nether_brick",
+    "bcn:gear_diamond"
+  ],
+  "result": {
+    "id": "bcn:logistics_firewall_pipe",
+    "count": 1
+  }
+}

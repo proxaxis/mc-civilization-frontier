@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:piston",
+    "minecraft:iron_pickaxe",
+    "minecraft:cobblestone",
+    "minecraft:cobblestone",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "bcn:block_breaker",
+    "count": 1
+  }
+}

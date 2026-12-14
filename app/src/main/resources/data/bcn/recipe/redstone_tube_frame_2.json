@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:redstone_tube_frame",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "bcn:redstone_tube_frame",
+    "count": 1
+  }
+}

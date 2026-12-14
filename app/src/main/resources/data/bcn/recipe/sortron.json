@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:sorting_machine",
+    "minecraft:diamond",
+    "minecraft:comparator"
+  ],
+  "result": {
+    "id": "bcn:sortron",
+    "count": 1
+  }
+}

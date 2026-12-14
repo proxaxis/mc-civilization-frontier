@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": "minecraft:cobblestone",
+    "s": "minecraft:stick"
+  },
+  "pattern": [
+    "SS ",
+    "Ss ",
+    "  S"
+  ],
+  "result": {
+    "id": "bcn:cf_sprayer",
+    "count": 1
+  }
+}

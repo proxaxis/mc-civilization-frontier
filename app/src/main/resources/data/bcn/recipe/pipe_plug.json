@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "bcn:cobblestone_structure_pipe"
+ ],
+ "result": {
+  "id": "bcn:pipe_plug",
+  "count": 4
+ }
+}

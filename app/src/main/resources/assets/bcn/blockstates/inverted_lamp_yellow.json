@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "bcn:block/lamp_yellow"
+    },
+    "lit=true": {
+      "model": "bcn:block/lamp_yellow_on"
+    }
+  }
+}

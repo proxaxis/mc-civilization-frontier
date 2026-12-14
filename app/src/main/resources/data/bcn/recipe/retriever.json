@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:filter_machine",
+    "minecraft:ender_pearl",
+    "bcn:electrotine_ingot"
+  ],
+  "result": {
+    "id": "bcn:retriever",
+    "count": 1
+  }
+}

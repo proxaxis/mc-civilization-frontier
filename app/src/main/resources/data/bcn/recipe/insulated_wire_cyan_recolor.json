@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "#bcn:insulated_wires",
+    "minecraft:cyan_dye"
+  ],
+  "result": {
+    "id": "bcn:insulated_wire_cyan",
+    "count": 1
+  }
+}

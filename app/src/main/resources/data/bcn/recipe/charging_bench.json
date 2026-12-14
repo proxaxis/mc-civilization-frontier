@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:obsidian",
+    "minecraft:obsidian",
+    "bcn:bt_battery",
+    "bcn:bt_battery",
+    "bcn:copper_coil",
+    "minecraft:chest",
+    "bcn:electrotine_ingot"
+  ],
+  "result": {
+    "id": "bcn:charging_bench",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:deployer",
+    "minecraft:flint_and_steel",
+    "minecraft:netherrack"
+  ],
+  "result": {
+    "id": "bcn:igniter",
+    "count": 1
+  }
+}

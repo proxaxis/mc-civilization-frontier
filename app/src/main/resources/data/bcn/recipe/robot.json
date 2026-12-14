@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "I I",
+  "DCD",
+  " I "
+ ],
+ "key": {
+  "I": "minecraft:iron_ingot",
+  "C": "bcn:redstone_crystal",
+  "D": "bcn:chipset_diamond"
+ },
+ "result": {
+  "id": "bcn:robot",
+  "count": 1
+ }
+}

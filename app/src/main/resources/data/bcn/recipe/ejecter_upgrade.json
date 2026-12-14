@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:piston",
+    "minecraft:piston",
+    "bcn:electronic_circuit",
+    "bcn:cable_copper",
+    "bcn:cable_copper",
+    "minecraft:hopper"
+  ],
+  "result": {
+    "id": "bcn:ejecter_upgrade",
+    "count": 1
+  }
+}

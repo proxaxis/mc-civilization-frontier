@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:plate",
+    "bcn:bundled_plate",
+    "bcn:silicon_chip"
+  ],
+  "result": {
+    "id": "bcn:bus_transceiver_cell",
+    "count": 1
+  }
+}

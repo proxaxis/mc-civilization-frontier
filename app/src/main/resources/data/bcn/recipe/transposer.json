@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:piston",
+    "minecraft:cobblestone",
+    "#minecraft:planks"
+  ],
+  "result": {
+    "id": "bcn:transposer",
+    "count": 1
+  }
+}

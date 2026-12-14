@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:empty_cell",
+    "bcn:compressed_plants"
+  ],
+  "result": {
+    "id": "bcn:bio_cell",
+    "count": 1
+  }
+}

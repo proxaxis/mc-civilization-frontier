@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:redwire"
+  ],
+  "result": {
+    "id": "bcn:red_alloy_wire",
+    "count": 1
+  }
+}

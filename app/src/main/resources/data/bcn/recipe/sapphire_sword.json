@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "bcn:sapphire",
+    "bcn:sapphire",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "bcn:sapphire_sword",
+    "count": 1
+  }
+}

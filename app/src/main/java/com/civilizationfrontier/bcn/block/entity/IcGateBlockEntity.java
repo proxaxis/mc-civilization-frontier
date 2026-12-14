@@ -86,12 +86,33 @@ public class IcGateBlockEntity extends BlockEntity {
 		};
 	}
 
+	/** 定期的に再評価が必要なセル種別 (タイマー/センサー系). */
+	public static final java.util.Set<String> PERIODIC_TYPES = java.util.Set.of("redstone_timer",
+			"redstone_sequencer", "light_sensor", "rain_sensor", "pulse_former", "repeater", "counter");
+
+	public boolean hasPeriodicCell() {
+		for (Cell c : cells) {
+			if (PERIODIC_TYPES.contains(c.type())) {
+				return true;
+			}
+		}
+		return false;
+	}
+
 	/**
 	 * ブロックのローカル側入力 (4bit) を受けて、駆動すべきローカル側のビットを返す.
 	 * セルは記憶順に評価され、src 参照は先行セルのみ有効.
 	 */
 	public int evaluate(int in) {
+		return evaluate(in, 0L, 0, false);
+	}
+
+	/**
+	 * {@link #evaluate(int)} の環境付き版. タイマー/センサー系セルに gameTime・空照度・雨天を渡す.
+	 */
+	public int evaluate(int in, long gameTime, int skyLight, boolean raining) {
 		int outs = 0;
+		boolean dirty = false;
 		for (int i = 0; i < cells.size(); i++) {
 			Cell c = cells.get(i);
 			boolean srcBit = false;
@@ -100,19 +121,23 @@ public class IcGateBlockEntity extends BlockEntity {
 			}
 			int eff = c.src() >= 0 ? (srcBit ? c.inMask() : 0) : (in & c.inMask());
 			int[] memRef = {mem[i]};
-			boolean bit = truth(c.type(), eff, c.inMask(), memRef);
+			boolean bit = truth(c.type(), eff, c.inMask(), memRef, gameTime, skyLight, raining);
+			dirty |= memRef[0] != mem[i];
 			mem[i] = memRef[0];
 			lastOut[i] = bit ? 1 : 0;
 			if (bit) {
 				outs |= c.outMask();
 			}
 		}
+		if (dirty) {
+			setChanged();
+		}
 		return outs;
 	}
 
 	private final int[] lastOut = new int[MAX_CELLS];
 
-	private static boolean truth(String type, int in, int inMask, int[] mem) {
+	private static boolean truth(String type, int in, int inMask, int[] mem, long time, int sky, boolean rain) {
 		return switch (type) {
 			case "not" -> in == 0;
 			case "buffer" -> in != 0;
@@ -144,6 +169,63 @@ public class IcGateBlockEntity extends BlockEntity {
 				mem[0] = state | (inAny ? 2 : 0);
 				yield state != 0;
 			}
+			// ---- 拡張素子 (task-225 cell アイテム向け) ----
+			case "null_cell" -> in != 0; // 交差素子: 入力をそのまま通す
+			case "stacking_latch", "transparent_latch", "state_cell" -> {
+				// D ラッチ近似: 最下位ビットを enable, それ以外を data とみなす
+				boolean en = (in & lowestBit(inMask)) != 0;
+				boolean data = (in & (inMask & ~lowestBit(inMask))) != 0;
+				if (en) {
+					mem[0] = data ? 1 : 0;
+				}
+				yield mem[0] != 0;
+			}
+			case "pulse_former" -> {
+				boolean rising = in != 0 && mem[0] == 0;
+				mem[0] = in != 0 ? 1 : 0;
+				yield rising;
+			}
+			case "repeater" -> {
+				int prev = mem[0];
+				mem[0] = in != 0 ? 1 : 0;
+				yield prev != 0;
+			}
+			case "randomizer", "bus_randomizer" ->
+					in != 0 && java.util.concurrent.ThreadLocalRandom.current().nextBoolean();
+			case "comparator" -> {
+				boolean a = (in & lowestBit(inMask)) != 0;
+				boolean b = (in & (inMask & ~lowestBit(inMask))) != 0;
+				yield a == b;
+			}
+			case "counter" -> {
+				boolean rising = in != 0 && (mem[0] & 8) == 0;
+				int cnt = mem[0] & 7;
+				mem[0] = cnt | (in != 0 ? 8 : 0);
+				if (rising) {
+					cnt++;
+					mem[0] = cnt | 8;
+				}
+				if (cnt >= 4) {
+					mem[0] &= ~7;
+					yield true;
+				}
+				yield false;
+			}
+			case "multiplexer" -> {
+				// 最下位ビットを select, 中位を A, 最上位を B として選択
+				int low = lowestBit(inMask);
+				int rest = inMask & ~low;
+				int mid = lowestBit(rest);
+				int high = rest & ~mid;
+				boolean sel = (in & low) != 0;
+				yield sel ? (in & mid) != 0 : (in & high) != 0;
+			}
+			case "redstone_timer" -> (time % 20) < 2;
+			case "redstone_sequencer" -> (time % 40) < 2;
+			case "synchronizer" -> inMask != 0 && in == inMask;
+			case "light_sensor" -> sky >= 8;
+			case "rain_sensor" -> rain;
+			case "bus_transceiver", "bus_converter", "bus_input_panel" -> in != 0;
 			default -> false;
 		};
 	}

@@ -6,13 +6,9 @@
 
 * 太字 `**` は基本使わない
 * 中黒 `・` は `、` や `または` で代用する
-* 句点 `。` は使用せず `. ` を使う
-* 鉤括弧 `「」` は使用せず `""` を使う
-* 閉じ括弧 `）` の後に `.` は使わない
-
-## Minecraft クライアントの MCP 操作
-
-ユーザーの Windows マシンで動作する Minecraft クライアントを、MCP ツール `mcp__minecraft__*` 経由で遠隔操作できる.
+* 句点 `。` は使用せず `. ` を使う(後ろに空白)
+* 鉤括弧 `「」` は使用せず ` "" ` を使う(前後に空白)
+* 括弧は `()`、句読点は `、` で統一する
 
 ### 構成
 
@@ -45,3 +41,10 @@
 * 巻物を右クリすると直接発動するのではなく, 専用スペルスロットに登録される
 * 発動は武器 (杖など) を持った状態でキー `2` を押す
 * 検証時に「右クリしても何も起きない」のは正常動作で, スロット登録完了を意味する
+
+## ビルド・検証環境 (このホスト)
+
+* BCN mod のビルド: `cd app && JAVA_HOME=/home/ubuntu/jdk25 /home/ubuntu/gradle-9.8.0/bin/gradle build` (Loom 1.19.3 は Gradle 9.8+ と JVM 25 必須. 出力は `app/build/libs/bcn-0.1.0.jar` → `resources/mods/bcn-0.1.0.jar` へコピーして反映)
+* テストサーバ: `docker compose -f docker-compose.development.yml up -d testserver` (itzg/minecraft-server, RCON `docker exec mc_civilization_frontier_testserver rcon-cli ...` パスワード devpassword, MC ポート 25566)
+* `resources/config/` は `/config` (COPY_CONFIG_SRC) へ、`resources/datapacks/` は `/dp` へ ro マウントし entrypoint で `/data` 配下へコピーする構成 (`/data` 直下への bind mount は中間 dir が root 所有になり起動失敗するため禁止)
+* リソース共有ファイルへの追記は `tools/fragments/task-*.json` に書き `python3 tools/merge_fragments.py` で本体へ merge (lang/tags/processing)

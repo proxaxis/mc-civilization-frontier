@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:filter_machine",
+    "minecraft:iron_ingot",
+    "minecraft:comparator"
+  ],
+  "result": {
+    "id": "bcn:sorting_machine",
+    "count": 1
+  }
+}

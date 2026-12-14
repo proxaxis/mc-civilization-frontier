@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:glowstone_dust",
+    "minecraft:glowstone_dust",
+    "minecraft:iron_ingot",
+    "minecraft:cyan_dye"
+  ],
+  "result": {
+    "id": "bcn:lamp_cyan",
+    "count": 2
+  }
+}

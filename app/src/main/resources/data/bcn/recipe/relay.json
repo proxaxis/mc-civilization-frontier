@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:ejector",
+    "bcn:buffer",
+    "bcn:infused_silicon"
+  ],
+  "result": {
+    "id": "bcn:relay",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "bcn:iridium_ore",
+    "A": "bcn:advanced_alloy",
+    "D": "minecraft:diamond"
+  },
+  "pattern": [
+    "IAI",
+    "ADA",
+    "IAI"
+  ],
+  "result": {
+    "id": "bcn:iridium_plate",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:module_blank",
+    "minecraft:redstone",
+    "minecraft:redstone",
+    "minecraft:redstone",
+    "bcn:bt_battery",
+    "bcn:gear_iron"
+  ],
+  "result": {
+    "id": "bcn:electric_buffer_module",
+    "count": 1
+  }
+}

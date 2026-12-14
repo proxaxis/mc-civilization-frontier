@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:pointer",
+    "bcn:cathode",
+    "bcn:anode",
+    "bcn:anode",
+    "bcn:stone_wire",
+    "bcn:stone_wire",
+    "bcn:stone_wire",
+    "bcn:stone_wafer",
+    "bcn:stone_wafer"
+  ],
+  "result": {
+    "id": "bcn:redstone_timer",
+    "count": 1
+  }
+}

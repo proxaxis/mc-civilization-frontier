@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:electric_buffer_module"
+  ],
+  "result": {
+    "id": "bcn:electric_buffer_module",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+ "variants": {
+  "": {
+   "model": "bcn:block/zone_planner"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:dirt",
+    "S": "bcn:steel_ingot",
+    "C": "bcn:compressor",
+    "G": "minecraft:glowstone_dust",
+    "M": "bcn:machine"
+  },
+  "pattern": [
+    " D ",
+    "SCS",
+    "GMG"
+  ],
+  "result": {
+    "id": "bcn:recycler"
+  }
+}

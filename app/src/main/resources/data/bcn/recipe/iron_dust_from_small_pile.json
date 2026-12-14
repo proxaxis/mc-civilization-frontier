@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:small_pile_of_iron_dust",
+    "bcn:small_pile_of_iron_dust"
+  ],
+  "result": {
+    "id": "bcn:iron_dust",
+    "count": 1
+  }
+}

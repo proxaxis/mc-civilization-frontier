@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "w": "#minecraft:planks",
+    "W": "bcn:cable_copper",
+    "B": "bcn:re_battery",
+    "E": "bcn:electronic_circuit"
+  },
+  "pattern": [
+    "www",
+    "WBW",
+    "wEw"
+  ],
+  "result": {
+    "id": "bcn:energy_storage_upgrade",
+    "count": 1
+  }
+}

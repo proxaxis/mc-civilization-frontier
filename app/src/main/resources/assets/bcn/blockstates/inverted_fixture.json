@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "bcn:block/fixture"
+    },
+    "lit=true": {
+      "model": "bcn:block/fixture_on"
+    }
+  }
+}

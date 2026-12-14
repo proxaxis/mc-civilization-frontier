@@ -1,0 +1,18 @@
+{
+  "recipes": [
+    {
+      "in": [
+        [
+          "bcn:water_cell",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:electrolyzed_water_cell",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 8.0
+    }
+  ]
+}

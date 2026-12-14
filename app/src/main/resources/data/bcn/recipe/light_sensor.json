@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:stone_wafer",
+    "bcn:stone_wafer",
+    "bcn:stone_wafer",
+    "bcn:stone_wafer",
+    "bcn:stone_wafer",
+    "minecraft:blue_dye",
+    "minecraft:blue_dye",
+    "minecraft:blue_dye",
+    "bcn:stone_wire"
+  ],
+  "result": {
+    "id": "bcn:light_sensor",
+    "count": 1
+  }
+}

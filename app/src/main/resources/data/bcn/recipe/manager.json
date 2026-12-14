@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:regulator",
+    "bcn:sorting_machine",
+    "bcn:electrotine_ingot"
+  ],
+  "result": {
+    "id": "bcn:manager",
+    "count": 1
+  }
+}

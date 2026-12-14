@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:microblock",
+    "bcn:microblock",
+    "bcn:microblock",
+    "bcn:microblock",
+    "bcn:microblock",
+    "bcn:microblock",
+    "bcn:microblock",
+    "bcn:microblock"
+  ],
+  "result": {
+    "id": "bcn:hollow_cover",
+    "count": 8
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:stick",
+    "minecraft:stick",
+    "bcn:stone_rod",
+    "bcn:stone_rod",
+    "bcn:stone_rod",
+    "minecraft:flint"
+  ],
+  "result": {
+    "id": "bcn:stone_saw",
+    "count": 1
+  }
+}

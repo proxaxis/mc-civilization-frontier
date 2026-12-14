@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "bcn:block/transposer"
+    },
+    "facing=down": {
+      "model": "bcn:block/transposer",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "bcn:block/transposer",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "bcn:block/transposer",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "bcn:block/transposer",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east": {
+      "model": "bcn:block/transposer",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

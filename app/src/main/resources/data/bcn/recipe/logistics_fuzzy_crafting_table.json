@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:logistics_crafting_table",
+    "minecraft:quartz"
+  ],
+  "result": {
+    "id": "bcn:logistics_fuzzy_crafting_table",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:stone_button",
+    "minecraft:glowstone_dust"
+  ],
+  "result": {
+    "id": "bcn:illumar_button",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:raw_carbon_fible",
+    "bcn:raw_carbon_fible"
+  ],
+  "result": {
+    "id": "bcn:raw_carbon_mesh",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "configVariant": 1,
+  "maxWaveSize": 15,
+  "dimension": "minecraft:overworld",
+  "defaultMobId": "undeadnights:horde_zombie",
+  "extraSpawnInfo": "none",
+  "hordeMobs": [],
+  "internalConfigVersion": 1
+}

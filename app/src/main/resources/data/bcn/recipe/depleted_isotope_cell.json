@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:near_depleted_uranium_cell",
+    "bcn:coal_dust"
+  ],
+  "result": {
+    "id": "bcn:depleted_isotope_cell",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "bcn:block/item_pipe_cap",
+  "textures": {
+    "0": "bcn:block/pipe_body_logistics_liquid_extractor_pipe",
+    "particle": "bcn:block/pipe_body_logistics_liquid_extractor_pipe"
+  }
+}

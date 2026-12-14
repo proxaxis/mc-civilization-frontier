@@ -35,10 +35,12 @@ services:
       - "5005:5005"
     stdin_open: true
     tty: true
+    entrypoint: ["/bin/bash","-c","mkdir -p /data/world/datapacks && cp -rf /dp/cfb_fixes /data/world/datapacks/ && (chown -R 1000:1000 /data/world 2>/dev/null || true) && exec /image/scripts/start"]
     volumes:
       - nv_testserver_data:/data
       - ${WORKSPACE_HOST_PATH:-.}/resources/mods:/data/mods:ro
-      - ${WORKSPACE_HOST_PATH:-.}/resources/datapacks/cfb_fixes:/data/world/datapacks/cfb_fixes:ro
+      - ${WORKSPACE_HOST_PATH:-.}/resources/config:/config:ro
+      - ${WORKSPACE_HOST_PATH:-.}/resources/datapacks:/dp:ro
 
   # Production Minecraft Fabric Server
   productionserver:
@@ -59,13 +61,12 @@ services:
       - "25575:25575"
     stdin_open: true
     tty: true
+    entrypoint: ["/bin/bash","-c","mkdir -p /data/world/datapacks && cp -rf /dp/. /data/world/datapacks/ && (chown -R 1000:1000 /data/world 2>/dev/null || true) && exec /image/scripts/start"]
     volumes:
       - nv_production_data:/data
       - ${WORKSPACE_HOST_PATH:-.}/resources/mods:/data/mods:ro
-      - ${WORKSPACE_HOST_PATH:-.}/resources/datapacks/cfb_fixes:/data/world/datapacks/cfb_fixes:ro
-      - ${WORKSPACE_HOST_PATH:-.}/resources/datapacks/cfb_economy:/data/world/datapacks/cfb_economy:ro
-      - ${WORKSPACE_HOST_PATH:-.}/resources/datapacks/cfb_enemies:/data/world/datapacks/cfb_enemies:ro
-      - ${WORKSPACE_HOST_PATH:-.}/resources/datapacks/cfb_skills:/data/world/datapacks/cfb_skills:ro
+      - ${WORKSPACE_HOST_PATH:-.}/resources/config:/config:ro
+      - ${WORKSPACE_HOST_PATH:-.}/resources/datapacks:/dp:ro
 
   # Operation Agent
   orchestrator:

@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "bcn:block/logistics_inventory_system_connector_core"
+  }
+}

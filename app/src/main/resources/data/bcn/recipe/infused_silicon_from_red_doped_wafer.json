@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:red_doped_wafer"
+  ],
+  "result": {
+    "id": "bcn:infused_silicon",
+    "count": 1
+  }
+}

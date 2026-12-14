@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:silicon"
+  ],
+  "result": {
+    "id": "bcn:silicon_wafer",
+    "count": 1
+  }
+}

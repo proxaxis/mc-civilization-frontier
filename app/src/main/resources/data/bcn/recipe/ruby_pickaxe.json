@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "bcn:ruby",
+    "bcn:ruby",
+    "bcn:ruby",
+    "minecraft:stick",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "bcn:ruby_pickaxe",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": "minecraft:stone",
+    "S": "bcn:steel_ingot"
+  },
+  "pattern": [
+    "TTT",
+    "TST",
+    "TTT"
+  ],
+  "result": {
+    "id": "bcn:reinforced_stone",
+    "count": 8
+  }
+}

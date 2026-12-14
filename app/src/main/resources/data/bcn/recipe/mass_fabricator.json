@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:glowstone_dust",
+    "A": "bcn:advanced_machine",
+    "E": "bcn:energized_silicon_chip",
+    "L": "bcn:lapotron_crystal"
+  },
+  "pattern": [
+    "GAG",
+    "ELE",
+    "GAG"
+  ],
+  "result": {
+    "id": "bcn:mass_fabricator"
+  }
+}

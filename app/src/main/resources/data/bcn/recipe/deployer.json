@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:piston",
+    "minecraft:chest",
+    "minecraft:cobblestone",
+    "minecraft:cobblestone",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "bcn:deployer",
+    "count": 1
+  }
+}

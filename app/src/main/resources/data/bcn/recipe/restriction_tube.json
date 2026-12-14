@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:pneumatic_tube",
+    "minecraft:iron_ingot"
+  ],
+  "result": {
+    "id": "bcn:restriction_tube",
+    "count": 1
+  }
+}

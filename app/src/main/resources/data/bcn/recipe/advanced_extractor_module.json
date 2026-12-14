@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:module_extractor",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "bcn:advanced_extractor_module",
+    "count": 1
+  }
+}

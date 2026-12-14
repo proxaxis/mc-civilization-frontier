@@ -1,0 +1,148 @@
+{
+  "variants": {
+    "face=floor,facing=north,lit=false,powered=false": {
+      "model": "bcn:block/illumar_button_down"
+    },
+    "face=floor,facing=north,lit=true,powered=false": {
+      "model": "bcn:block/illumar_button_down_lit"
+    },
+    "face=floor,facing=north,lit=false,powered=true": {
+      "model": "bcn:block/illumar_button_down"
+    },
+    "face=floor,facing=north,lit=true,powered=true": {
+      "model": "bcn:block/illumar_button_down_lit"
+    },
+    "face=floor,facing=south,lit=false,powered=false": {
+      "model": "bcn:block/illumar_button_down"
+    },
+    "face=floor,facing=south,lit=true,powered=false": {
+      "model": "bcn:block/illumar_button_down_lit"
+    },
+    "face=floor,facing=south,lit=false,powered=true": {
+      "model": "bcn:block/illumar_button_down"
+    },
+    "face=floor,facing=south,lit=true,powered=true": {
+      "model": "bcn:block/illumar_button_down_lit"
+    },
+    "face=floor,facing=east,lit=false,powered=false": {
+      "model": "bcn:block/illumar_button_down"
+    },
+    "face=floor,facing=east,lit=true,powered=false": {
+      "model": "bcn:block/illumar_button_down_lit"
+    },
+    "face=floor,facing=east,lit=false,powered=true": {
+      "model": "bcn:block/illumar_button_down"
+    },
+    "face=floor,facing=east,lit=true,powered=true": {
+      "model": "bcn:block/illumar_button_down_lit"
+    },
+    "face=floor,facing=west,lit=false,powered=false": {
+      "model": "bcn:block/illumar_button_down"
+    },
+    "face=floor,facing=west,lit=true,powered=false": {
+      "model": "bcn:block/illumar_button_down_lit"
+    },
+    "face=floor,facing=west,lit=false,powered=true": {
+      "model": "bcn:block/illumar_button_down"
+    },
+    "face=floor,facing=west,lit=true,powered=true": {
+      "model": "bcn:block/illumar_button_down_lit"
+    },
+    "face=ceiling,facing=north,lit=false,powered=false": {
+      "model": "bcn:block/illumar_button_up"
+    },
+    "face=ceiling,facing=north,lit=true,powered=false": {
+      "model": "bcn:block/illumar_button_up_lit"
+    },
+    "face=ceiling,facing=north,lit=false,powered=true": {
+      "model": "bcn:block/illumar_button_up"
+    },
+    "face=ceiling,facing=north,lit=true,powered=true": {
+      "model": "bcn:block/illumar_button_up_lit"
+    },
+    "face=ceiling,facing=south,lit=false,powered=false": {
+      "model": "bcn:block/illumar_button_up"
+    },
+    "face=ceiling,facing=south,lit=true,powered=false": {
+      "model": "bcn:block/illumar_button_up_lit"
+    },
+    "face=ceiling,facing=south,lit=false,powered=true": {
+      "model": "bcn:block/illumar_button_up"
+    },
+    "face=ceiling,facing=south,lit=true,powered=true": {
+      "model": "bcn:block/illumar_button_up_lit"
+    },
+    "face=ceiling,facing=east,lit=false,powered=false": {
+      "model": "bcn:block/illumar_button_up"
+    },
+    "face=ceiling,facing=east,lit=true,powered=false": {
+      "model": "bcn:block/illumar_button_up_lit"
+    },
+    "face=ceiling,facing=east,lit=false,powered=true": {
+      "model": "bcn:block/illumar_button_up"
+    },
+    "face=ceiling,facing=east,lit=true,powered=true": {
+      "model": "bcn:block/illumar_button_up_lit"
+    },
+    "face=ceiling,facing=west,lit=false,powered=false": {
+      "model": "bcn:block/illumar_button_up"
+    },
+    "face=ceiling,facing=west,lit=true,powered=false": {
+      "model": "bcn:block/illumar_button_up_lit"
+    },
+    "face=ceiling,facing=west,lit=false,powered=true": {
+      "model": "bcn:block/illumar_button_up"
+    },
+    "face=ceiling,facing=west,lit=true,powered=true": {
+      "model": "bcn:block/illumar_button_up_lit"
+    },
+    "face=wall,facing=north,lit=false,powered=false": {
+      "model": "bcn:block/illumar_button_north"
+    },
+    "face=wall,facing=north,lit=true,powered=false": {
+      "model": "bcn:block/illumar_button_north_lit"
+    },
+    "face=wall,facing=north,lit=false,powered=true": {
+      "model": "bcn:block/illumar_button_north"
+    },
+    "face=wall,facing=north,lit=true,powered=true": {
+      "model": "bcn:block/illumar_button_north_lit"
+    },
+    "face=wall,facing=south,lit=false,powered=false": {
+      "model": "bcn:block/illumar_button_south"
+    },
+    "face=wall,facing=south,lit=true,powered=false": {
+      "model": "bcn:block/illumar_button_south_lit"
+    },
+    "face=wall,facing=south,lit=false,powered=true": {
+      "model": "bcn:block/illumar_button_south"
+    },
+    "face=wall,facing=south,lit=true,powered=true": {
+      "model": "bcn:block/illumar_button_south_lit"
+    },
+    "face=wall,facing=east,lit=false,powered=false": {
+      "model": "bcn:block/illumar_button_east"
+    },
+    "face=wall,facing=east,lit=true,powered=false": {
+      "model": "bcn:block/illumar_button_east_lit"
+    },
+    "face=wall,facing=east,lit=false,powered=true": {
+      "model": "bcn:block/illumar_button_east"
+    },
+    "face=wall,facing=east,lit=true,powered=true": {
+      "model": "bcn:block/illumar_button_east_lit"
+    },
+    "face=wall,facing=west,lit=false,powered=false": {
+      "model": "bcn:block/illumar_button_west"
+    },
+    "face=wall,facing=west,lit=true,powered=false": {
+      "model": "bcn:block/illumar_button_west_lit"
+    },
+    "face=wall,facing=west,lit=false,powered=true": {
+      "model": "bcn:block/illumar_button_west"
+    },
+    "face=wall,facing=west,lit=true,powered=true": {
+      "model": "bcn:block/illumar_button_west_lit"
+    }
+  }
+}

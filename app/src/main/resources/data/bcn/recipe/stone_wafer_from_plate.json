@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:plate"
+  ],
+  "result": {
+    "id": "bcn:stone_wafer",
+    "count": 1
+  }
+}

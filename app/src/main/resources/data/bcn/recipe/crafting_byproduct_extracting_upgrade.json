@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:gear_iron",
+    "minecraft:redstone",
+    "minecraft:redstone",
+    "minecraft:redstone",
+    "minecraft:redstone",
+    "bcn:gear_wood",
+    "bcn:gear_wood",
+    "bcn:gear_wood",
+    "bcn:gear_wood"
+  ],
+  "result": {
+    "id": "bcn:crafting_byproduct_extracting_upgrade",
+    "count": 1
+  }
+}

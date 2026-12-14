@@ -1,0 +1,32 @@
+name: mc_civilization_frontier_production
+
+services:
+  # Production Minecraft Fabric Server
+  productionserver:
+    image: itzg/minecraft-server:latest
+    container_name: mc_civilization_frontier_productionserver
+    environment:
+      EULA: "TRUE"
+      TYPE: "FABRIC"
+      VERSION: "26.3"
+      ONLINE_MODE: "TRUE"
+      DIFFICULTY: "hard"
+      ALLOW_CHEATS: "false"
+      ENABLE_RCON: "true"
+      RCON_PASSWORD: "devpassword"
+      MEMORY: "6G"
+    ports:
+      - "25565:25565"
+      - "25575:25575"
+    stdin_open: true
+    tty: true
+    entrypoint: ["/bin/bash","-c","mkdir -p /data/world/datapacks && cp -rf /dp/. /data/world/datapacks/ && (chown -R 1000:1000 /data/world 2>/dev/null || true) && exec /image/scripts/start"]
+    volumes:
+      - mc_civilization_frontier_nv_production_data:/data
+      - ${WORKSPACE_HOST_PATH:-.}/resources/mods:/data/mods:ro
+      - ${WORKSPACE_HOST_PATH:-.}/resources/config:/config:ro
+      - ${WORKSPACE_HOST_PATH:-.}/resources/datapacks:/dp:ro
+
+volumes:
+  mc_civilization_frontier_nv_production_data:
+    name: mc_civilization_frontier_nv_production_data

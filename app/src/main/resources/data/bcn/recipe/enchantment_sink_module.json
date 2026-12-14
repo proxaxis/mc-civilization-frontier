@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:module_item_sink",
+    "minecraft:enchanted_book"
+  ],
+  "result": {
+    "id": "bcn:enchantment_sink_module",
+    "count": 1
+  }
+}

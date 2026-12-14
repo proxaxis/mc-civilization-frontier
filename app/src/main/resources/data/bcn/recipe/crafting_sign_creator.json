@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:oak_sign",
+    "bcn:gear_gold",
+    "bcn:gear_gold",
+    "bcn:gear_diamond"
+  ],
+  "result": {
+    "id": "bcn:crafting_sign_creator",
+    "count": 1
+  }
+}

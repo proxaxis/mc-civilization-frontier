@@ -53,6 +53,96 @@
       ],
       "ticks": 400,
       "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:empty_cell",
+          1
+        ],
+        [
+          "minecraft:water_bucket",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:water_cell",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:empty_cell",
+          1
+        ],
+        [
+          "minecraft:lava_bucket",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:lava_cell",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:empty_cell",
+          1
+        ],
+        [
+          "bcn:compressed_plants",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:bio_cell",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:empty_cell",
+          1
+        ],
+        [
+          "bcn:h_coal",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:h_coal_cell",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:water_cell",
+          1
+        ],
+        [
+          "bcn:su_battery",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:electrolyzed_water_cell",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
     }
   ]
 }

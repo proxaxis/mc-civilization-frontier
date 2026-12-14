@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BBB",
+    "B B",
+    "B B"
+  ],
+  "key": {
+    "B": "bcn:bronze_ingot"
+  },
+  "result": {
+    "id": "bcn:bronze_leggings",
+    "count": 1
+  }
+}

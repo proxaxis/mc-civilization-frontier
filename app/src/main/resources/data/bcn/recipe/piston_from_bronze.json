@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": "#minecraft:planks",
+    "Y": "minecraft:cobblestone",
+    "C": "bcn:bronze_ingot",
+    "V": "minecraft:redstone"
+  },
+  "pattern": [
+    "XXX",
+    "YCY",
+    "YVY"
+  ],
+  "result": {
+    "id": "minecraft:piston",
+    "count": 1
+  }
+}

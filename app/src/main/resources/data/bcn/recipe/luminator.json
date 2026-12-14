@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:glass",
+    "T": "bcn:cable_tin",
+    "C": "bcn:cable_copper",
+    "S": "bcn:steel_ingot",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "GGG",
+    "TCT",
+    "SRS"
+  ],
+  "result": {
+    "id": "bcn:luminator",
+    "count": 8
+  }
+}

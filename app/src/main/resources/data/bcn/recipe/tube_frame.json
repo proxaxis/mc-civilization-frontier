@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:pneumatic_tube",
+    "bcn:frame"
+  ],
+  "result": {
+    "id": "bcn:tube_frame",
+    "count": 1
+  }
+}

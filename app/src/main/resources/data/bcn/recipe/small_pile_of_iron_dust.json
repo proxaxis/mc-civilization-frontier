@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "bcn:copper_dust",
+    "T": "bcn:tin_dust"
+  },
+  "pattern": [
+    "CTC",
+    "TCT",
+    "CTC"
+  ],
+  "result": {
+    "id": "bcn:small_pile_of_iron_dust",
+    "count": 2
+  }
+}

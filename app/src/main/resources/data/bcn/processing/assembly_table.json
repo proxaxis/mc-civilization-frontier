@@ -139,6 +139,470 @@
       ],
       "ticks": 600,
       "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "minecraft:redstone",
+          1
+        ],
+        [
+          "minecraft:iron_ingot",
+          1
+        ],
+        [
+          "minecraft:red_dye",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:red_pipe_wire",
+        8
+      ],
+      "ticks": 200,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "minecraft:redstone",
+          1
+        ],
+        [
+          "minecraft:iron_ingot",
+          1
+        ],
+        [
+          "minecraft:blue_dye",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:blue_pipe_wire",
+        8
+      ],
+      "ticks": 200,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "minecraft:redstone",
+          1
+        ],
+        [
+          "minecraft:iron_ingot",
+          1
+        ],
+        [
+          "minecraft:green_dye",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:green_pipe_wire",
+        8
+      ],
+      "ticks": 200,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "minecraft:redstone",
+          1
+        ],
+        [
+          "minecraft:iron_ingot",
+          1
+        ],
+        [
+          "minecraft:yellow_dye",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:yellow_pipe_wire",
+        8
+      ],
+      "ticks": 200,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:chipset_redstone",
+          1
+        ],
+        [
+          "bcn:red_pipe_wire",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:gate",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:chipset_iron",
+          1
+        ],
+        [
+          "bcn:red_pipe_wire",
+          1
+        ],
+        [
+          "bcn:blue_pipe_wire",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:gate_iron_and",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:chipset_iron",
+          1
+        ],
+        [
+          "bcn:red_pipe_wire",
+          1
+        ],
+        [
+          "bcn:blue_pipe_wire",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:gate_iron_or",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:chipset_gold",
+          1
+        ],
+        [
+          "bcn:red_pipe_wire",
+          1
+        ],
+        [
+          "bcn:blue_pipe_wire",
+          1
+        ],
+        [
+          "bcn:green_pipe_wire",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:gate_gold_and",
+        1
+      ],
+      "ticks": 600,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:chipset_gold",
+          1
+        ],
+        [
+          "bcn:red_pipe_wire",
+          1
+        ],
+        [
+          "bcn:blue_pipe_wire",
+          1
+        ],
+        [
+          "bcn:green_pipe_wire",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:gate_gold_or",
+        1
+      ],
+      "ticks": 600,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:chipset_quartz",
+          1
+        ],
+        [
+          "bcn:red_pipe_wire",
+          1
+        ],
+        [
+          "bcn:blue_pipe_wire",
+          1
+        ],
+        [
+          "bcn:green_pipe_wire",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:gate_quartz_and",
+        1
+      ],
+      "ticks": 600,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:chipset_quartz",
+          1
+        ],
+        [
+          "bcn:red_pipe_wire",
+          1
+        ],
+        [
+          "bcn:blue_pipe_wire",
+          1
+        ],
+        [
+          "bcn:green_pipe_wire",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:gate_quartz_or",
+        1
+      ],
+      "ticks": 600,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:chipset_diamond",
+          1
+        ],
+        [
+          "bcn:red_pipe_wire",
+          1
+        ],
+        [
+          "bcn:blue_pipe_wire",
+          1
+        ],
+        [
+          "bcn:green_pipe_wire",
+          1
+        ],
+        [
+          "bcn:yellow_pipe_wire",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:gate_diamond_and",
+        1
+      ],
+      "ticks": 800,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:chipset_diamond",
+          1
+        ],
+        [
+          "bcn:red_pipe_wire",
+          1
+        ],
+        [
+          "bcn:blue_pipe_wire",
+          1
+        ],
+        [
+          "bcn:green_pipe_wire",
+          1
+        ],
+        [
+          "bcn:yellow_pipe_wire",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:gate_diamond_or",
+        1
+      ],
+      "ticks": 800,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:chipset_emerald",
+          1
+        ],
+        [
+          "bcn:red_pipe_wire",
+          1
+        ],
+        [
+          "bcn:blue_pipe_wire",
+          1
+        ],
+        [
+          "bcn:green_pipe_wire",
+          1
+        ],
+        [
+          "bcn:yellow_pipe_wire",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:gate_emerald_and",
+        1
+      ],
+      "ticks": 800,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:chipset_emerald",
+          1
+        ],
+        [
+          "bcn:red_pipe_wire",
+          1
+        ],
+        [
+          "bcn:blue_pipe_wire",
+          1
+        ],
+        [
+          "bcn:green_pipe_wire",
+          1
+        ],
+        [
+          "bcn:yellow_pipe_wire",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:gate_emerald_or",
+        1
+      ],
+      "ticks": 800,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:gate",
+          1
+        ],
+        [
+          "bcn:chipset_quartz",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:gate_mod_clock_timer",
+        1
+      ],
+      "ticks": 200,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:gate",
+          1
+        ],
+        [
+          "minecraft:comparator",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:gate_mod_redstone_fader",
+        1
+      ],
+      "ticks": 200,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:gate",
+          1
+        ],
+        [
+          "bcn:chipset_pulsating",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:gate_mod_autarchic_pulsar",
+        1
+      ],
+      "ticks": 200,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:gate",
+          1
+        ],
+        [
+          "minecraft:daylight_detector",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:gate_mod_light_sensor",
+        1
+      ],
+      "ticks": 200,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:cobblestone_structure_pipe",
+          3
+        ],
+        [
+          "minecraft:stone",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:facade",
+        6
+      ],
+      "ticks": 200,
+      "mj_per_tick": 4.0
     }
   ]
 }

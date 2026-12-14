@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:drone_terminus_module"
+  ],
+  "result": {
+    "id": "bcn:drone_terminus_module",
+    "count": 1
+  }
+}

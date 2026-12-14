@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:wrench",
+    "bcn:electronic_circuit",
+    "bcn:re_battery"
+  ],
+  "result": {
+    "id": "bcn:electric_wrench",
+    "count": 1
+  }
+}

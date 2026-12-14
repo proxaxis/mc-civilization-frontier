@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": {
+      "model": "bcn:block/reinforced_glass"
+    }
+  },
+  "render_type": "translucent"
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:oredict_itemsink_module"
+  ],
+  "result": {
+    "id": "bcn:oredict_itemsink_module",
+    "count": 1
+  }
+}

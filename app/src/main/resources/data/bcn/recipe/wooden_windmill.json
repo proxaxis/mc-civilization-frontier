@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:sail",
+    "bcn:sail",
+    "bcn:sail",
+    "bcn:sail",
+    "minecraft:iron_ingot"
+  ],
+  "result": {
+    "id": "bcn:wooden_windmill",
+    "count": 1
+  }
+}

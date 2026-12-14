@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:stone_wafer",
+    "bcn:stone_wafer",
+    "bcn:stone_wafer",
+    "bcn:anode",
+    "bcn:cathode",
+    "bcn:stone_wire",
+    "bcn:stone_wire",
+    "bcn:silicon_chip",
+    "bcn:pointer"
+  ],
+  "result": {
+    "id": "bcn:state_cell",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "bcn:ruby",
+    "minecraft:stick",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "bcn:ruby_shovel",
+    "count": 1
+  }
+}

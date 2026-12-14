@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "bcn:energized_silicon_chip",
+    "A": "bcn:advanced_machine",
+    "C": "bcn:cable_glass_fiber",
+    "M": "bcn:machine",
+    "G": "minecraft:glass",
+    "D": "minecraft:diamond"
+  },
+  "pattern": [
+    "EAE",
+    "CMC",
+    "GDG"
+  ],
+  "result": {
+    "id": "bcn:teleporter"
+  }
+}

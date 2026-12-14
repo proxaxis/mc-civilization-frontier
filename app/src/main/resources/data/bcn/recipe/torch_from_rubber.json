@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "bcn:rubber",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "R",
+    "S"
+  ],
+  "result": {
+    "id": "minecraft:torch",
+    "count": 4
+  }
+}

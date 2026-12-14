@@ -39,6 +39,16 @@ public enum BcnCropType {
 			List.of(drop(() -> Items.COCOA_BEANS, 1, 2))),
 	NETHER_WART("nether_wart", 5, 5, () -> Items.NETHER_WART,
 			List.of(drop(() -> Items.NETHER_WART, 1, 2))),
+	// task-224 追加分: IC2 農業節の花卉・キノコ作物とゴム樹液作物
+	ROSE("rose", 2, 4, () -> Items.POPPY,
+			List.of(drop(() -> Items.DYE.pick(net.minecraft.world.item.DyeColor.RED), 1, 4))),
+	FLOWER("flower", 2, 4, () -> Items.DANDELION,
+			List.of(drop(() -> Items.DYE.pick(net.minecraft.world.item.DyeColor.YELLOW), 1, 4))),
+	MUSHROOM("mushroom", 2, 4, () -> Items.BROWN_MUSHROOM,
+			List.of(drop(() -> Items.BROWN_MUSHROOM, 1, 3), drop(() -> Items.RED_MUSHROOM, 0, 2))),
+	// ゴムの木由来の品種. 苗木アイテムが無いため交差育種・種袋経由のみで入手する
+	RUBBERTREE("rubbertree", 4, 7, null,
+			List.of(drop(() -> BcnItems.RUBBER, 1, 2))),
 	COFFEE("coffee", 5, 7, () -> BcnItems.COFFEE_BEANS,
 			List.of(drop(() -> BcnItems.COFFEE_BEANS, 1, 2))),
 	HOPS("hops", 6, 7, () -> BcnItems.HOPS,

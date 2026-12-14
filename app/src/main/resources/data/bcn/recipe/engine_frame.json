@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "I I",
+  " R ",
+  "IGI"
+ ],
+ "key": {
+  "I": "minecraft:iron_ingot",
+  "R": "minecraft:redstone",
+  "G": "bcn:gear_stone"
+ },
+ "result": {
+  "id": "bcn:engine_frame",
+  "count": 1
+ }
+}

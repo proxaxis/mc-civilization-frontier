@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "bcn:item/dynamite_o_mote"
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:cobblestone",
+  "minecraft:cobblestone",
+  "minecraft:gravel"
+ ],
+ "result": {
+  "id": "bcn:cobblestone_structure_pipe",
+  "count": 1
+ }
+}

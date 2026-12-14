@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:wired_plate"
+  ],
+  "result": {
+    "id": "bcn:stone_redwire",
+    "count": 1
+  }
+}

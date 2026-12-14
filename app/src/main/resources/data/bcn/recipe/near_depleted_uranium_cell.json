@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": "bcn:empty_cell",
+    "Y": "bcn:refined_uranium"
+  },
+  "pattern": [
+    "XXX",
+    "XYX",
+    "XXX"
+  ],
+  "result": {
+    "id": "bcn:near_depleted_uranium_cell",
+    "count": 8
+  }
+}

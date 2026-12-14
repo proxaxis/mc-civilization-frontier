@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "bcn:lamp_white",
+    "minecraft:iron_bars"
+  ],
+  "result": {
+    "id": "bcn:fallout_light",
+    "count": 1
+  }
+}

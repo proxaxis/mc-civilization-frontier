@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:pipe_provider",
+    "minecraft:red_dye"
+  ],
+  "result": {
+    "id": "bcn:logistics_system_destination_pipe",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "minecraft:redstone",
+    "F": "minecraft:iron_bars",
+    "M": "bcn:machine"
+  },
+  "pattern": [
+    "RFR",
+    "RFR",
+    "RMR"
+  ],
+  "result": {
+    "id": "bcn:magnetizer"
+  }
+}

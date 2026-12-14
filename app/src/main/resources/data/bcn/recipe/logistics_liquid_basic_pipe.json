@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:waterproof_pipe",
+    "minecraft:bucket",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "bcn:logistics_liquid_basic_pipe",
+    "count": 1
+  }
+}

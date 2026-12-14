@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "bcn:block/mass_fabricator_top",
+    "front": "bcn:block/mass_fabricator_front_on",
+    "side": "bcn:block/mass_fabricator_side"
+  }
+}

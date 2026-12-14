@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:stone_wire",
+    "bcn:stone_wire",
+    "bcn:stone_wire",
+    "bcn:stone_wire",
+    "bcn:cathode",
+    "minecraft:quartz",
+    "minecraft:quartz",
+    "bcn:stone_wafer",
+    "bcn:stone_wafer"
+  ],
+  "result": {
+    "id": "bcn:comparator",
+    "count": 1
+  }
+}

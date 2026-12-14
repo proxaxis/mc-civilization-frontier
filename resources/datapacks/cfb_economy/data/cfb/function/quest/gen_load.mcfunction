@@ -1,10 +1,7 @@
 # quest 生成スクリプトが追加する scoreboard
-scoreboard objectives add cfb_efpcheck trigger
-scoreboard objectives add cfb_efpseen dummy
 scoreboard objectives add cfb_feepaid dummy
 scoreboard objectives add cfb_skillok dummy
 scoreboard objectives add cfb_spellbound dummy
-scoreboard players enable @a cfb_efpcheck
 scoreboard objectives add cfb_k_acolyte minecraft.killed:graveyard.acolyte
 scoreboard objectives add cfb_k_acolyteb dummy
 scoreboard objectives add cfb_k_ghoul minecraft.killed:graveyard.ghoul

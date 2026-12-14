@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": "bcn:steel_ingot",
+    "B": "minecraft:iron_bars"
+  },
+  "pattern": [
+    "SBS",
+    "B B",
+    "B B"
+  ],
+  "result": {
+    "id": "bcn:iron_scaffold",
+    "count": 16
+  }
+}

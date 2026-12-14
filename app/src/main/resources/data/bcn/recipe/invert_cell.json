@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:stone_wafer",
+    "bcn:stone_wafer",
+    "bcn:stone_wafer",
+    "bcn:stone_wafer",
+    "bcn:stone_redwire",
+    "bcn:stone_redwire",
+    "bcn:stone_redwire",
+    "bcn:plate_assembly",
+    "bcn:cathode"
+  ],
+  "result": {
+    "id": "bcn:invert_cell",
+    "count": 1
+  }
+}

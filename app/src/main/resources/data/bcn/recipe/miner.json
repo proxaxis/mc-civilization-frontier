@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "bcn:mining_pipe",
+    "H": "minecraft:iron_pickaxe",
+    "C": "bcn:copper_coil",
+    "M": "bcn:machine"
+  },
+  "pattern": [
+    "PHP",
+    "CMC",
+    "P P"
+  ],
+  "result": {
+    "id": "bcn:miner"
+  }
+}

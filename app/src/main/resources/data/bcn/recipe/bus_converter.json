@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:bus_converter_cell",
+    "bcn:plate"
+  ],
+  "result": {
+    "id": "bcn:bus_converter",
+    "count": 1
+  }
+}

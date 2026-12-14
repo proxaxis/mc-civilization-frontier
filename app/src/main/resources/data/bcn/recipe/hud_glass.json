@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_pane",
+    "bcn:silicon_chip",
+    "bcn:reinforced_glass"
+  ],
+  "result": {
+    "id": "bcn:hud_glass",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:creative_tab_based_itemsink_module"
+  ],
+  "result": {
+    "id": "bcn:creative_tab_based_itemsink_module",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:item_detector",
+    "bcn:buffer",
+    "bcn:buffer",
+    "minecraft:comparator"
+  ],
+  "result": {
+    "id": "bcn:regulator",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "bcn:block/logistics_liquid_basic_pipe_core"
+  }
+}

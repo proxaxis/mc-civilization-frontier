@@ -41,6 +41,76 @@
       ],
       "ticks": 400,
       "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:bio_cell",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:biofuel_cell",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:h_coal_cell",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:coalfuel_cell",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:water_cell",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:hydration_cell",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "bcn:hydration_cell",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:water_cell",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
+    },
+    {
+      "in": [
+        [
+          "minecraft:cobblestone",
+          1
+        ]
+      ],
+      "out": [
+        "bcn:scrap",
+        1
+      ],
+      "ticks": 400,
+      "mj_per_tick": 4.0
     }
   ]
 }

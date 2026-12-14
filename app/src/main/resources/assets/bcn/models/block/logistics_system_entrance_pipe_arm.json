@@ -1,0 +1,7 @@
+{
+  "parent": "bcn:block/item_pipe_arm",
+  "textures": {
+    "0": "bcn:block/pipe_body_logistics_system_entrance_pipe",
+    "particle": "bcn:block/pipe_body_logistics_system_entrance_pipe"
+  }
+}

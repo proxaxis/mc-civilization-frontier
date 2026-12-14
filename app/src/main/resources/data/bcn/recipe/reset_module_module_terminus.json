@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:module_terminus"
+  ],
+  "result": {
+    "id": "bcn:module_terminus",
+    "count": 1
+  }
+}

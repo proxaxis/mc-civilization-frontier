@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:crafting_table",
+    "minecraft:hopper",
+    "minecraft:chest",
+    "bcn:pipe_crafting",
+    "bcn:pipe_request",
+    "bcn:gear_diamond"
+  ],
+  "result": {
+    "id": "bcn:logistics_request_table",
+    "count": 1
+  }
+}

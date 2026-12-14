@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "bcn:cooling_cell",
+    "W": "bcn:cable_copper",
+    "E": "bcn:electronic_circuit"
+  },
+  "pattern": [
+    "CCC",
+    "WEW"
+  ],
+  "result": {
+    "id": "bcn:overclocker_upgrade",
+    "count": 1
+  }
+}

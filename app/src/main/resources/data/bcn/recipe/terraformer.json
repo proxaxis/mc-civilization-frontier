@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:glowstone_dust",
+    "D": "minecraft:dirt",
+    "M": "bcn:advanced_machine"
+  },
+  "pattern": [
+    "GDG",
+    "DMD",
+    "GDG"
+  ],
+  "result": {
+    "id": "bcn:terraformer"
+  }
+}

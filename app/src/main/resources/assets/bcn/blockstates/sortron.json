@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "bcn:block/sortron"
+    },
+    "facing=down": {
+      "model": "bcn:block/sortron",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "bcn:block/sortron",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "bcn:block/sortron",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "bcn:block/sortron",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east": {
+      "model": "bcn:block/sortron",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

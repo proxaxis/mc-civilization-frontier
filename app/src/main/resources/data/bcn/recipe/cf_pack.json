@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": "bcn:cf_sprayer",
+    "C": "bcn:electronic_circuit",
+    "F": "bcn:fuel_can",
+    "T": "bcn:tin_ingot"
+  },
+  "pattern": [
+    "SCS",
+    "FTF",
+    "F F"
+  ],
+  "result": {
+    "id": "bcn:cf_pack",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:logistics_system_destination_pipe"
+  ],
+  "result": {
+    "id": "bcn:pipe_basic_logistics",
+    "count": 1
+  }
+}

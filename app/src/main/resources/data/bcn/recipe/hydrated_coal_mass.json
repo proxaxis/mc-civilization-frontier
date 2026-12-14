@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "bcn:coal_dust",
+    "W": "minecraft:water_bucket"
+  },
+  "pattern": [
+    "CCC",
+    "CWC",
+    "CCC"
+  ],
+  "result": {
+    "id": "bcn:hydrated_coal",
+    "count": 8
+  }
+}

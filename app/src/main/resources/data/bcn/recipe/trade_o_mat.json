@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": "bcn:steel_ingot",
+    "C": "minecraft:chest",
+    "R": "minecraft:redstone",
+    "E": "minecraft:emerald",
+    "M": "bcn:machine"
+  },
+  "pattern": [
+    "SCS",
+    "RER",
+    "SMS"
+  ],
+  "result": {
+    "id": "bcn:trade_o_mat"
+  }
+}

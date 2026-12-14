@@ -1,0 +1,48 @@
+{
+  "variants": {
+    "facing=down,active=false": {
+      "model": "bcn:block/electric_furnace",
+      "x": 180
+    },
+    "facing=down,active=true": {
+      "model": "bcn:block/electric_furnace_on",
+      "x": 180
+    },
+    "facing=up,active=false": {
+      "model": "bcn:block/electric_furnace"
+    },
+    "facing=up,active=true": {
+      "model": "bcn:block/electric_furnace_on"
+    },
+    "facing=north,active=false": {
+      "model": "bcn:block/electric_furnace"
+    },
+    "facing=north,active=true": {
+      "model": "bcn:block/electric_furnace_on"
+    },
+    "facing=south,active=false": {
+      "model": "bcn:block/electric_furnace",
+      "y": 180
+    },
+    "facing=south,active=true": {
+      "model": "bcn:block/electric_furnace_on",
+      "y": 180
+    },
+    "facing=west,active=false": {
+      "model": "bcn:block/electric_furnace",
+      "y": 90
+    },
+    "facing=west,active=true": {
+      "model": "bcn:block/electric_furnace_on",
+      "y": 90
+    },
+    "facing=east,active=false": {
+      "model": "bcn:block/electric_furnace",
+      "y": 270
+    },
+    "facing=east,active=true": {
+      "model": "bcn:block/electric_furnace_on",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": "bcn:carbon_plate",
+    "Y": "bcn:advanced_alloy",
+    "C": "bcn:machine"
+  },
+  "pattern": [
+    " X ",
+    "YCY",
+    " X "
+  ],
+  "result": {
+    "id": "bcn:advanced_machine",
+    "count": 1
+  }
+}

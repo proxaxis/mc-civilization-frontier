@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bcn:item/crafting_byproduct_extracting_upgrade"
+  }
+}

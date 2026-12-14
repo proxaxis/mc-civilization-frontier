@@ -1,0 +1,61 @@
+{
+ "variants": {
+  "face=floor,facing=north": {
+   "model": "bcn:block/facade"
+  },
+  "face=floor,facing=east": {
+   "model": "bcn:block/facade",
+   "y": 90
+  },
+  "face=floor,facing=south": {
+   "model": "bcn:block/facade",
+   "y": 180
+  },
+  "face=floor,facing=west": {
+   "model": "bcn:block/facade",
+   "y": 270
+  },
+  "face=ceiling,facing=north": {
+   "model": "bcn:block/facade",
+   "x": 180
+  },
+  "face=ceiling,facing=east": {
+   "model": "bcn:block/facade",
+   "x": 180,
+   "y": 270
+  },
+  "face=ceiling,facing=south": {
+   "model": "bcn:block/facade",
+   "x": 180,
+   "y": 180
+  },
+  "face=ceiling,facing=west": {
+   "model": "bcn:block/facade",
+   "x": 180,
+   "y": 90
+  },
+  "face=wall,facing=north": {
+   "model": "bcn:block/facade",
+   "x": 90,
+   "uvlock": true
+  },
+  "face=wall,facing=east": {
+   "model": "bcn:block/facade",
+   "x": 90,
+   "y": 90,
+   "uvlock": true
+  },
+  "face=wall,facing=south": {
+   "model": "bcn:block/facade",
+   "x": 90,
+   "y": 180,
+   "uvlock": true
+  },
+  "face=wall,facing=west": {
+   "model": "bcn:block/facade",
+   "x": 90,
+   "y": 270,
+   "uvlock": true
+  }
+ }
+}

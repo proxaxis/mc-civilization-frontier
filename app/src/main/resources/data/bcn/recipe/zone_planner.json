@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:map",
+  "minecraft:paper",
+  "minecraft:paper",
+  "minecraft:redstone"
+ ],
+ "result": {
+  "id": "bcn:zone_planner",
+  "count": 1
+ }
+}

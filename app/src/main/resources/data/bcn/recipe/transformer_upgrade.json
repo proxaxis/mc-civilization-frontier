@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:glass",
+    "W": "bcn:cable_gold_2x",
+    "T": "bcn:transformer_mv",
+    "E": "bcn:electronic_circuit"
+  },
+  "pattern": [
+    "GGG",
+    "WTW",
+    "GEG"
+  ],
+  "result": {
+    "id": "bcn:transformer_upgrade",
+    "count": 1
+  }
+}

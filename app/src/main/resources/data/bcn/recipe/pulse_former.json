@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:anode",
+    "bcn:anode",
+    "bcn:anode",
+    "bcn:cathode",
+    "bcn:cathode",
+    "bcn:cathode",
+    "bcn:stone_wire",
+    "bcn:stone_wire",
+    "bcn:stone_wafer"
+  ],
+  "result": {
+    "id": "bcn:pulse_former",
+    "count": 1
+  }
+}

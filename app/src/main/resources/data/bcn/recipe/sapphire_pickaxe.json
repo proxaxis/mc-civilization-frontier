@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "bcn:sapphire",
+    "bcn:sapphire",
+    "bcn:sapphire",
+    "minecraft:stick",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "bcn:sapphire_pickaxe",
+    "count": 1
+  }
+}

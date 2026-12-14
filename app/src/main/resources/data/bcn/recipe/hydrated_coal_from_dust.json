@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:coal_dust",
+    "minecraft:water_bucket"
+  ],
+  "result": {
+    "id": "bcn:hydrated_coal",
+    "count": 1
+  }
+}

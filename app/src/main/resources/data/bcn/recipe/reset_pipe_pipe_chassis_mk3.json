@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:pipe_chassis_mk3"
+  ],
+  "result": {
+    "id": "bcn:pipe_basic_logistics",
+    "count": 1
+  }
+}

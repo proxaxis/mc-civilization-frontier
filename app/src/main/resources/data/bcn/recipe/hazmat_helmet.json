@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "RRR",
+    "RWR"
+  ],
+  "key": {
+    "R": "bcn:rubber",
+    "W": "minecraft:orange_wool"
+  },
+  "result": {
+    "id": "bcn:hazmat_helmet",
+    "count": 1
+  }
+}

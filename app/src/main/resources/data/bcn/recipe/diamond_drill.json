@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " D ",
+    "DND",
+    " D "
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "N": "bcn:mining_drill"
+  },
+  "result": {
+    "id": "bcn:diamond_drill",
+    "count": 1
+  }
+}

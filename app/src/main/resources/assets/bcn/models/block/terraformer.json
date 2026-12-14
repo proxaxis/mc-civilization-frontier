@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "bcn:block/terraformer_top",
+    "front": "bcn:block/terraformer_front",
+    "side": "bcn:block/terraformer_side"
+  }
+}

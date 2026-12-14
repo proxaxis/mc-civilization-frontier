@@ -1,0 +1,431 @@
+{
+  "lang_en": {
+    "item.bcn.stone_wafer": "Stone Wafer",
+    "item.bcn.stone_wire": "Stone Wire",
+    "item.bcn.stone_redwire": "Stone Redwire",
+    "item.bcn.stone_bundle": "Stone Bundle",
+    "item.bcn.silicon_wafer": "Silicon Wafer",
+    "item.bcn.red_doped_wafer": "Red-Doped Wafer",
+    "item.bcn.blue_doped_wafer": "Blue-Doped Wafer",
+    "item.bcn.red_alloy_wire": "Red Alloy Wire",
+    "item.bcn.green_sapphire": "Green Sapphire",
+    "item.bcn.stone_rod": "Stone Rod",
+    "item.bcn.stone_saw": "Stone Saw",
+    "item.bcn.wool_card": "Wool Card",
+    "item.bcn.fine_copper_wire": "Fine Copper Wire",
+    "item.bcn.fine_iron_wire": "Fine Iron Wire",
+    "item.bcn.hollow_cover": "Hollow Cover",
+    "item.bcn.sickcle": "Sickle",
+    "item.bcn.athame": "Athame",
+    "item.bcn.ruby_sword": "Ruby Sword",
+    "item.bcn.ruby_pickaxe": "Ruby Pickaxe",
+    "item.bcn.ruby_axe": "Ruby Axe",
+    "item.bcn.ruby_shovel": "Ruby Shovel",
+    "item.bcn.ruby_hoe": "Ruby Hoe",
+    "item.bcn.sapphire_sword": "Sapphire Sword",
+    "item.bcn.sapphire_pickaxe": "Sapphire Pickaxe",
+    "item.bcn.sapphire_axe": "Sapphire Axe",
+    "item.bcn.sapphire_shovel": "Sapphire Shovel",
+    "item.bcn.sapphire_hoe": "Sapphire Hoe",
+    "item.bcn.green_sapphire_sword": "Green Sapphire Sword",
+    "item.bcn.green_sapphire_pickaxe": "Green Sapphire Pickaxe",
+    "item.bcn.green_sapphire_axe": "Green Sapphire Axe",
+    "item.bcn.green_sapphire_shovel": "Green Sapphire Shovel",
+    "item.bcn.green_sapphire_hoe": "Green Sapphire Hoe",
+    "item.bcn.peridot_sword": "Peridot Sword",
+    "item.bcn.peridot_pickaxe": "Peridot Pickaxe",
+    "item.bcn.peridot_axe": "Peridot Axe",
+    "item.bcn.peridot_shovel": "Peridot Shovel",
+    "item.bcn.peridot_hoe": "Peridot Hoe",
+    "item.bcn.not_cell": "NOT Cell",
+    "item.bcn.or_cell": "OR Cell",
+    "item.bcn.nor_cell": "NOR Cell",
+    "item.bcn.and_cell": "AND Cell",
+    "item.bcn.nand_cell": "NAND Cell",
+    "item.bcn.xor_cell": "XOR Cell",
+    "item.bcn.xnor_cell": "XNOR Cell",
+    "item.bcn.buffer_cell": "Buffer Cell",
+    "item.bcn.invert_cell": "Invert Cell",
+    "item.bcn.null_cell": "Null Cell",
+    "item.bcn.rs_latch_cell": "RS Latch Cell",
+    "item.bcn.toggle_latch": "Toggle Latch",
+    "item.bcn.stacking_latch": "Stacking Latch",
+    "item.bcn.transparent_latch": "Transparent Latch",
+    "item.bcn.multiplexer": "Multiplexer",
+    "item.bcn.pulse_former": "Pulse Former",
+    "item.bcn.repeater": "Repeater",
+    "item.bcn.randomizer": "Randomizer",
+    "item.bcn.comparator": "Comparator",
+    "item.bcn.counter": "Counter",
+    "item.bcn.redstone_sequencer": "Redstone Sequencer",
+    "item.bcn.redstone_timer": "Redstone Timer",
+    "item.bcn.state_cell": "State Cell",
+    "item.bcn.synchronizer": "Synchronizer",
+    "item.bcn.light_sensor": "Light Sensor",
+    "item.bcn.rain_sensor": "Rain Sensor",
+    "item.bcn.segment_display": "Segment Display",
+    "item.bcn.bus_transceiver_cell": "Bus Transceiver",
+    "item.bcn.bus_randomizer_cell": "Bus Randomizer",
+    "item.bcn.bus_converter_cell": "Bus Converter",
+    "item.bcn.bus_input_panel_cell": "Bus Input Panel",
+    "block.bcn.green_sapphire_ore": "Green Sapphire Ore",
+    "block.bcn.deepslate_green_sapphire_ore": "Deepslate Green Sapphire Ore",
+    "block.bcn.blue_alloy_wire": "Blue Alloy Wire",
+    "block.bcn.framed_red_alloy_wire": "Framed Red Alloy Wire",
+    "block.bcn.framed_bundled_cable": "Framed Bundled Cable",
+    "block.bcn.jacketed_bluewire": "Jacketed Bluewire",
+    "block.bcn.framed_insulated_wire_white": "White Framed Insulated Wire",
+    "block.bcn.framed_insulated_wire_orange": "Orange Framed Insulated Wire",
+    "block.bcn.framed_insulated_wire_magenta": "Magenta Framed Insulated Wire",
+    "block.bcn.framed_insulated_wire_light_blue": "Light Blue Framed Insulated Wire",
+    "block.bcn.framed_insulated_wire_yellow": "Yellow Framed Insulated Wire",
+    "block.bcn.framed_insulated_wire_lime": "Lime Framed Insulated Wire",
+    "block.bcn.framed_insulated_wire_pink": "Pink Framed Insulated Wire",
+    "block.bcn.framed_insulated_wire_gray": "Gray Framed Insulated Wire",
+    "block.bcn.framed_insulated_wire_light_gray": "Light Gray Framed Insulated Wire",
+    "block.bcn.framed_insulated_wire_cyan": "Cyan Framed Insulated Wire",
+    "block.bcn.framed_insulated_wire_purple": "Purple Framed Insulated Wire",
+    "block.bcn.framed_insulated_wire_blue": "Blue Framed Insulated Wire",
+    "block.bcn.framed_insulated_wire_brown": "Brown Framed Insulated Wire",
+    "block.bcn.framed_insulated_wire_green": "Green Framed Insulated Wire",
+    "block.bcn.framed_insulated_wire_red": "Red Framed Insulated Wire",
+    "block.bcn.framed_insulated_wire_black": "Black Framed Insulated Wire",
+    "block.bcn.tube_frame": "Tube Frame",
+    "block.bcn.redstone_tube_frame": "Redstone Tube Frame"
+  },
+  "lang_ja": {
+    "item.bcn.stone_wafer": "ストーンウェハー",
+    "item.bcn.stone_wire": "導線基板",
+    "item.bcn.stone_redwire": "ワイヤー基板",
+    "item.bcn.stone_bundle": "ケーブル束基板",
+    "item.bcn.silicon_wafer": "シリコンウェハー",
+    "item.bcn.red_doped_wafer": "レッドウェハー",
+    "item.bcn.blue_doped_wafer": "ブルーウェハー",
+    "item.bcn.red_alloy_wire": "赤合金ワイヤー",
+    "item.bcn.green_sapphire": "グリーンサファイア",
+    "item.bcn.stone_rod": "石の棒",
+    "item.bcn.stone_saw": "石ノコ",
+    "item.bcn.wool_card": "紡毛カード",
+    "item.bcn.fine_copper_wire": "銅細線",
+    "item.bcn.fine_iron_wire": "鉄細線",
+    "item.bcn.hollow_cover": "穴空き板",
+    "item.bcn.sickcle": "草刈り鎌",
+    "item.bcn.athame": "アサメ",
+    "item.bcn.ruby_sword": "ルビーの剣",
+    "item.bcn.ruby_pickaxe": "ルビーのツルハシ",
+    "item.bcn.ruby_axe": "ルビーの斧",
+    "item.bcn.ruby_shovel": "ルビーのショベル",
+    "item.bcn.ruby_hoe": "ルビーのクワ",
+    "item.bcn.sapphire_sword": "サファイアの剣",
+    "item.bcn.sapphire_pickaxe": "サファイアのツルハシ",
+    "item.bcn.sapphire_axe": "サファイアの斧",
+    "item.bcn.sapphire_shovel": "サファイアのショベル",
+    "item.bcn.sapphire_hoe": "サファイアのクワ",
+    "item.bcn.green_sapphire_sword": "グリーンサファイアの剣",
+    "item.bcn.green_sapphire_pickaxe": "グリーンサファイアのツルハシ",
+    "item.bcn.green_sapphire_axe": "グリーンサファイアの斧",
+    "item.bcn.green_sapphire_shovel": "グリーンサファイアのショベル",
+    "item.bcn.green_sapphire_hoe": "グリーンサファイアのクワ",
+    "item.bcn.peridot_sword": "ペリドットの剣",
+    "item.bcn.peridot_pickaxe": "ペリドットのツルハシ",
+    "item.bcn.peridot_axe": "ペリドットの斧",
+    "item.bcn.peridot_shovel": "ペリドットのショベル",
+    "item.bcn.peridot_hoe": "ペリドットのクワ",
+    "item.bcn.not_cell": "NOT素子",
+    "item.bcn.or_cell": "OR素子",
+    "item.bcn.nor_cell": "NOR素子",
+    "item.bcn.and_cell": "AND素子",
+    "item.bcn.nand_cell": "NAND素子",
+    "item.bcn.xor_cell": "XOR素子",
+    "item.bcn.xnor_cell": "XNOR素子",
+    "item.bcn.buffer_cell": "連動交差素子",
+    "item.bcn.invert_cell": "反転交差素子",
+    "item.bcn.null_cell": "交差素子",
+    "item.bcn.rs_latch_cell": "RSラッチ素子",
+    "item.bcn.toggle_latch": "トグルラッチ回路",
+    "item.bcn.stacking_latch": "データ素子",
+    "item.bcn.transparent_latch": "Dラッチ回路",
+    "item.bcn.multiplexer": "マルチプレクサ回路",
+    "item.bcn.pulse_former": "パルス回路",
+    "item.bcn.repeater": "リピーター回路",
+    "item.bcn.randomizer": "乱数回路",
+    "item.bcn.comparator": "コンパレータ回路",
+    "item.bcn.counter": "カウンタ回路",
+    "item.bcn.redstone_sequencer": "シーケンス回路",
+    "item.bcn.redstone_timer": "タイマー回路",
+    "item.bcn.state_cell": "State Cell回路",
+    "item.bcn.synchronizer": "同期回路",
+    "item.bcn.light_sensor": "光センサー",
+    "item.bcn.rain_sensor": "雨センサー",
+    "item.bcn.segment_display": "セグメント表示器",
+    "item.bcn.bus_transceiver_cell": "トランシーババス",
+    "item.bcn.bus_randomizer_cell": "乱数バス",
+    "item.bcn.bus_converter_cell": "コンバータバス",
+    "item.bcn.bus_input_panel_cell": "挿入パネルバス",
+    "block.bcn.green_sapphire_ore": "グリーンサファイア鉱石",
+    "block.bcn.deepslate_green_sapphire_ore": "深層グリーンサファイア鉱石",
+    "block.bcn.blue_alloy_wire": "青合金ワイヤー",
+    "block.bcn.framed_red_alloy_wire": "ジャケットワイヤー",
+    "block.bcn.framed_bundled_cable": "ジャケットケーブル",
+    "block.bcn.jacketed_bluewire": "ジャケット青合金ワイヤー",
+    "block.bcn.framed_insulated_wire_white": "white色のジャケット絶縁ワイヤー",
+    "block.bcn.framed_insulated_wire_orange": "orange色のジャケット絶縁ワイヤー",
+    "block.bcn.framed_insulated_wire_magenta": "magenta色のジャケット絶縁ワイヤー",
+    "block.bcn.framed_insulated_wire_light_blue": "light blue色のジャケット絶縁ワイヤー",
+    "block.bcn.framed_insulated_wire_yellow": "yellow色のジャケット絶縁ワイヤー",
+    "block.bcn.framed_insulated_wire_lime": "lime色のジャケット絶縁ワイヤー",
+    "block.bcn.framed_insulated_wire_pink": "pink色のジャケット絶縁ワイヤー",
+    "block.bcn.framed_insulated_wire_gray": "gray色のジャケット絶縁ワイヤー",
+    "block.bcn.framed_insulated_wire_light_gray": "light gray色のジャケット絶縁ワイヤー",
+    "block.bcn.framed_insulated_wire_cyan": "cyan色のジャケット絶縁ワイヤー",
+    "block.bcn.framed_insulated_wire_purple": "purple色のジャケット絶縁ワイヤー",
+    "block.bcn.framed_insulated_wire_blue": "blue色のジャケット絶縁ワイヤー",
+    "block.bcn.framed_insulated_wire_brown": "brown色のジャケット絶縁ワイヤー",
+    "block.bcn.framed_insulated_wire_green": "green色のジャケット絶縁ワイヤー",
+    "block.bcn.framed_insulated_wire_red": "red色のジャケット絶縁ワイヤー",
+    "block.bcn.framed_insulated_wire_black": "black色のジャケット絶縁ワイヤー",
+    "block.bcn.tube_frame": "チューブ内蔵フレーム",
+    "block.bcn.redstone_tube_frame": "RSチューブ内蔵フレーム"
+  },
+  "block_tags": {
+    "minecraft:mineable/pickaxe": [
+      "bcn:green_sapphire_ore",
+      "bcn:deepslate_green_sapphire_ore",
+      "bcn:blue_alloy_wire",
+      "bcn:framed_red_alloy_wire",
+      "bcn:framed_bundled_cable",
+      "bcn:jacketed_bluewire",
+      "bcn:tube_frame",
+      "bcn:redstone_tube_frame",
+      "bcn:framed_insulated_wire_white",
+      "bcn:framed_insulated_wire_orange",
+      "bcn:framed_insulated_wire_magenta",
+      "bcn:framed_insulated_wire_light_blue",
+      "bcn:framed_insulated_wire_yellow",
+      "bcn:framed_insulated_wire_lime",
+      "bcn:framed_insulated_wire_pink",
+      "bcn:framed_insulated_wire_gray",
+      "bcn:framed_insulated_wire_light_gray",
+      "bcn:framed_insulated_wire_cyan",
+      "bcn:framed_insulated_wire_purple",
+      "bcn:framed_insulated_wire_blue",
+      "bcn:framed_insulated_wire_brown",
+      "bcn:framed_insulated_wire_green",
+      "bcn:framed_insulated_wire_red",
+      "bcn:framed_insulated_wire_black"
+    ],
+    "minecraft:needs_iron_tool": [
+      "bcn:green_sapphire_ore",
+      "bcn:deepslate_green_sapphire_ore"
+    ],
+    "c:ores/green_sapphire": [
+      "bcn:green_sapphire_ore",
+      "bcn:deepslate_green_sapphire_ore"
+    ],
+    "c:ores": [
+      "#c:ores/green_sapphire"
+    ]
+  },
+  "item_tags": {
+    "c:gems/green_sapphire": [
+      "bcn:green_sapphire"
+    ],
+    "c:ingots/red_alloy": [
+      "bcn:red_ingot"
+    ],
+    "c:ingots/electrotine_alloy": [
+      "bcn:electrotine_ingot"
+    ],
+    "c:dusts/redstone": [
+      "minecraft:redstone"
+    ]
+  },
+  "processing": {
+    "alloy_smelter": [
+      {
+        "in": [
+          [
+            "bcn:red_iron_comp",
+            1
+          ]
+        ],
+        "out": [
+          "bcn:red_ingot",
+          1
+        ],
+        "ticks": 400,
+        "mj_per_tick": 4.0
+      },
+      {
+        "in": [
+          [
+            "minecraft:copper_ingot",
+            1
+          ],
+          [
+            "minecraft:redstone",
+            8
+          ]
+        ],
+        "out": [
+          "bcn:red_ingot",
+          1
+        ],
+        "ticks": 400,
+        "mj_per_tick": 4.0
+      },
+      {
+        "in": [
+          [
+            "bcn:sand_coal_comp",
+            1
+          ]
+        ],
+        "out": [
+          "bcn:boule",
+          1
+        ],
+        "ticks": 400,
+        "mj_per_tick": 4.0
+      },
+      {
+        "in": [
+          [
+            "bcn:red_silicon_comp",
+            1
+          ]
+        ],
+        "out": [
+          "bcn:infused_silicon",
+          1
+        ],
+        "ticks": 400,
+        "mj_per_tick": 4.0
+      },
+      {
+        "in": [
+          [
+            "bcn:glow_silicon_comp",
+            1
+          ]
+        ],
+        "out": [
+          "bcn:energized_silicon",
+          1
+        ],
+        "ticks": 400,
+        "mj_per_tick": 4.0
+      },
+      {
+        "in": [
+          [
+            "bcn:electrotine_iron_comp",
+            1
+          ]
+        ],
+        "out": [
+          "bcn:electrotine_ingot",
+          1
+        ],
+        "ticks": 400,
+        "mj_per_tick": 4.0
+      },
+      {
+        "in": [
+          [
+            "bcn:electrotine_silicon_comp",
+            1
+          ]
+        ],
+        "out": [
+          "bcn:electro_silicon",
+          1
+        ],
+        "ticks": 400,
+        "mj_per_tick": 4.0
+      },
+      {
+        "in": [
+          [
+            "bcn:silver_ingot",
+            1
+          ],
+          [
+            "bcn:electrotine_dust",
+            4
+          ]
+        ],
+        "out": [
+          "bcn:electrotine_ingot",
+          1
+        ],
+        "ticks": 400,
+        "mj_per_tick": 4.0
+      },
+      {
+        "in": [
+          [
+            "bcn:silicon",
+            1
+          ],
+          [
+            "minecraft:redstone",
+            4
+          ]
+        ],
+        "out": [
+          "bcn:red_doped_wafer",
+          1
+        ],
+        "ticks": 400,
+        "mj_per_tick": 4.0
+      },
+      {
+        "in": [
+          [
+            "bcn:silicon",
+            1
+          ],
+          [
+            "bcn:electrotine_dust",
+            4
+          ]
+        ],
+        "out": [
+          "bcn:blue_doped_wafer",
+          1
+        ],
+        "ticks": 400,
+        "mj_per_tick": 4.0
+      },
+      {
+        "in": [
+          [
+            "bcn:fine_copper_wire",
+            1
+          ]
+        ],
+        "out": [
+          "minecraft:copper_ingot",
+          1
+        ],
+        "ticks": 400,
+        "mj_per_tick": 4.0
+      },
+      {
+        "in": [
+          [
+            "bcn:fine_iron_wire",
+            1
+          ]
+        ],
+        "out": [
+          "minecraft:iron_ingot",
+          1
+        ],
+        "ticks": 400,
+        "mj_per_tick": 4.0
+      }
+    ]
+  }
+}

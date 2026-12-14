@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "bcn:block/ejector"
+    },
+    "facing=down": {
+      "model": "bcn:block/ejector",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "bcn:block/ejector",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "bcn:block/ejector",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "bcn:block/ejector",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east": {
+      "model": "bcn:block/ejector",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

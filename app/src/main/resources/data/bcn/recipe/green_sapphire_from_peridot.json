@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:peridot"
+  ],
+  "result": {
+    "id": "bcn:green_sapphire",
+    "count": 1
+  }
+}

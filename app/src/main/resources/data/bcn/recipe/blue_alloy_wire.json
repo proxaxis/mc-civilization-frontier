@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "bcn:electrotine_ingot",
+    "bcn:electrotine_ingot",
+    "bcn:electrotine_ingot",
+    "#minecraft:wool",
+    "#minecraft:wool",
+    "#minecraft:wool",
+    "#minecraft:wool",
+    "#minecraft:wool",
+    "#minecraft:wool"
+  ],
+  "result": {
+    "id": "bcn:blue_alloy_wire",
+    "count": 12
+  }
+}

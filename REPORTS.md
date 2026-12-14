@@ -1254,3 +1254,23 @@
 * `bcn:processing/compressor.json` — `in` 配列に素の数値が混ざっていた構文エラーを修正(個数を `[item, count]` に統合). 石炭片 8 個→ダイヤ等の意図を保持
 * pack.mcmeta 4 pack に `supported_formats: [81,121]` を追加(26.3 の必須化に対応)
 * 残る起動ノイズは他 mod 内蔵 pack のもの(flan 任意連携, 他 mod pack.mcmeta)で、うちの管理外
+
+## 工業 (TECH) フェーズ 2 統合・実機検証 (task-221〜228)
+
+* サブエージェント 8 本で doc 記載アイテム 559 件のうち残 `[ ]`/`[~]` を一括実装. 最終集計 `[x]` 541 / `[ ]` 5 / `[!]` 13
+* 残 `[ ]` 5 件: bronze_tools, construction_foam, basalt_brick, deviating_lily_seeds, marble_brick
+* `[!]` 13 件: 廃止 kinesis パイプ 7 件, Forestry/Thaumcraft 依存 LP モジュール 6 件
+* 統合時の ID 衝突解決 (IMPLEMENTATION_TECH.md 0.1 節に追記):
+  * `bcn:filter` — BC フィルターアイテム (task-228) vs PR Filter 機械 (task-226) → 機械側を `bcn:filter_machine` に改名
+  * `bcn:bus_converter` 等 4 件 — PR バスブロック (task-226) vs ic_gate セルアイテム (task-225) → セル側を `bcn:bus_*_cell` に改名 (セル種別文字列は不変で truth() 互換維持)
+  * `bcn:tube_frame` / `redstone_tube_frame` — 素ブロック (task-225) vs 機能チューブ (task-226) → 機能ブロック版に統一
+* 26.3 対応のバグ修正:
+  * `BcnCoverBlock` — `FaceAttachedHorizontalDirectionalBlock` は 26.3 では FACE/FACING を自動登録しないため `createBlockStateDefinition` + `registerDefaultState` を追加 (登録時クラッシュ)
+  * レシピ `category` の廃止値 "tools"→"equipment", "decorations"→"building" を一括修正
+  * loot_table 条件 `minecraft:block_state_property` 廃止 → `match_block` + 単数 `condition` 形式へ (reinforced_door)
+  * `mineable/pickaxe` タグの `bcn:machine`/`bcn:advanced_machine` → 既存 `*_block` 重複除去, `bcn:filter` → `filter_machine`, `needs_iron_tool` の `advanced_machine` → `advanced_machine_block`
+* 実機検証 (testserver, RCON):
+  * サーバ起動, datapack 65 件ロード, bcn 登録エラーなし
+  * 代表 16 件の設置/付与確認 (machine_block, filter_machine, lamp_white, bus_converter, pneumatic_tube, advanced_machine_block, electronic_circuit, gate_diamond_or, mug_dragonblood 等)
+  * undeadnights の config 上書き (コピー機構経由) 読込確認, hopo:piglin_ruin は structure_set 空化により locate 不能 = 無効化確認
+* 既知の縮退: PR 機械 14 種は赤石立上りの簡易動作, ic_gate 拡張セル 20 種は truth() 拡張+周期 tick で対応済みだが挙動は簡易近似

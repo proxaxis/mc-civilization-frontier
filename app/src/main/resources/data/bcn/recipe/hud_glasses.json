@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:hud_bow",
+    "bcn:hud_glass",
+    "bcn:hud_nose"
+  ],
+  "result": {
+    "id": "bcn:hud_glasses",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": "bcn:tin_ingot",
+    "W": "bcn:water_cell"
+  },
+  "pattern": [
+    " T ",
+    "TWT",
+    " T "
+  ],
+  "result": {
+    "id": "bcn:cooling_cell",
+    "count": 1
+  }
+}

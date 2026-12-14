@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "I I",
+    "IWI",
+    "CCC"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "W": "minecraft:white_wool",
+    "C": "bcn:cable_copper"
+  },
+  "result": {
+    "id": "bcn:static_boots",
+    "count": 1
+  }
+}

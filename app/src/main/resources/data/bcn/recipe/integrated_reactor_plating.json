@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:dense_copper_plate",
+    "bcn:advanced_alloy"
+  ],
+  "result": {
+    "id": "bcn:integrated_reactor_plating",
+    "count": 1
+  }
+}

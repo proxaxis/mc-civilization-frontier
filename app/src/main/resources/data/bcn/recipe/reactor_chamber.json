@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": "bcn:dense_copper_plate",
+    "Y": "bcn:machine"
+  },
+  "pattern": [
+    " X ",
+    "XYX",
+    " X "
+  ],
+  "result": {
+    "id": "bcn:reactor_chamber",
+    "count": 1
+  }
+}

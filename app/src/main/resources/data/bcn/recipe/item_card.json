@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:ender_pearl",
+    "bcn:chipset_gold"
+  ],
+  "result": {
+    "id": "bcn:item_card",
+    "count": 1
+  }
+}

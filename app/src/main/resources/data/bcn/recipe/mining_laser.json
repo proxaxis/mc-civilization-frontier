@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AEA",
+    "AEA",
+    " R "
+  ],
+  "key": {
+    "A": "bcn:advanced_alloy",
+    "E": "bcn:energy_crystal",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "bcn:mining_laser",
+    "count": 1
+  }
+}

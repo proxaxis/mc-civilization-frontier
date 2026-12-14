@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S S",
+    "SCS",
+    "S S"
+  ],
+  "key": {
+    "S": "bcn:steel_ingot",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "bcn:toolbox",
+    "count": 1
+  }
+}

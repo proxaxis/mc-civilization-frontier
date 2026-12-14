@@ -7,11 +7,13 @@ import java.util.Optional;
 import com.civilizationfrontier.bcn.block.entity.ItemPipeBlockEntity;
 import com.civilizationfrontier.bcn.block.entity.MachineBlockEntities;
 import com.civilizationfrontier.bcn.energy.MjReceiver;
+import com.civilizationfrontier.bcn.item.MjBatteryItem;
 import com.civilizationfrontier.bcn.lp.LogisticsNetwork.FaceContainer;
 import com.civilizationfrontier.bcn.lp.LogisticsNetwork.Sink;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.NonNullList;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.Container;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.CraftingInput;
@@ -20,6 +22,7 @@ import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.RecipeHolder;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.entity.CrafterBlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.storage.ValueInput;
@@ -65,7 +68,12 @@ public class LogisticsPipeBlockEntity extends ItemPipeBlockEntity implements MjR
 	private int craftCd;
 
 	public LogisticsPipeBlockEntity(BlockPos pos, BlockState state) {
-		super(MachineBlockEntities.LOGISTICS_PIPE, pos, state);
+		this(MachineBlockEntities.LOGISTICS_PIPE, pos, state);
+	}
+
+	/** task-227: 追加パイプが独自の BlockEntityType を使えるようにする ctor. */
+	protected LogisticsPipeBlockEntity(BlockEntityType<?> type, BlockPos pos, BlockState state) {
+		super(type, pos, state);
 		modules = NonNullList.withSize(kind().moduleSlots(), ItemStack.EMPTY);
 	}
 
@@ -116,6 +124,12 @@ public class LogisticsPipeBlockEntity extends ItemPipeBlockEntity implements MjR
 	@Override
 	public void tick(Level level, BlockPos pos) {
 		super.tick(level, pos);
+		// task-227: 速度加速チップは通過アイテムを加速する
+		if (kind().isChassis() && hasModule(LpModule.UPG_ITEM_SPEED)) {
+			for (Transit t : transit()) {
+				t.progress += SPEED * 0.5F;
+			}
+		}
 		if (--requestCd <= 0) {
 			requestCd = REQUEST_INTERVAL;
 			if (kind() == LpKind.REQUEST) {
@@ -181,18 +195,26 @@ public class LogisticsPipeBlockEntity extends ItemPipeBlockEntity implements MjR
 
 	private int chassisSinkPriority(ItemStack stack, Container container) {
 		int best = 0;
+		boolean fuzzy = hasModule(LpModule.UPG_FUZZY);
 		for (ItemStack m : modules) {
 			LpModule mod = LpModuleItem.kindOf(m);
 			if (mod == null) {
 				continue;
 			}
 			ItemStack f = LpModuleItem.filterOf(m);
+			boolean match = !f.isEmpty() && (fuzzy ? ItemStack.isSameItem(f, stack)
+					: ItemStack.isSameItemSameComponents(f, stack));
 			int pri = switch (mod) {
-			case ITEM_SINK -> !f.isEmpty() && ItemStack.isSameItemSameComponents(f, stack) ? 30 : 0;
+			case ITEM_SINK -> match ? 30 : 0;
 			case POLYMORPHIC_SINK -> containsItem(container, stack) ? 25 : 0;
-			case TERMINUS_SINK -> !f.isEmpty() && ItemStack.isSameItemSameComponents(f, stack) ? 10 : 0;
-			case PASSIVE_SUPPLIER -> !f.isEmpty() && ItemStack.isSameItemSameComponents(f, stack)
-					&& countIn(container, f) < f.getCount() ? 35 : 0;
+			case TERMINUS_SINK -> match ? 10 : 0;
+			case PASSIVE_SUPPLIER -> match && countIn(container, f) < f.getCount() ? 35 : 0;
+			case MOD_SINK -> !f.isEmpty() && sameNamespace(f, stack) ? 28 : 0;
+			case OREDICT_SINK -> !f.isEmpty() && sharesTag(f, stack, false) ? 28 : 0;
+			case CREATIVE_TAB_SINK -> !f.isEmpty() && sharesTag(f, stack, true) ? 24 : 0;
+			case ENCHANTMENT_SINK -> stack.isEnchanted() ? 32 : 0;
+			case ELECTRIC_BUFFER -> stack.getItem() instanceof MjBatteryItem ? 20 : 0;
+			case DRONE_TERMINUS -> 8;
 			default -> 0;
 			};
 			best = Math.max(best, pri);
@@ -200,12 +222,31 @@ public class LogisticsPipeBlockEntity extends ItemPipeBlockEntity implements MjR
 		return best;
 	}
 
+	/** task-227: MOD 指定回収用の namespace 一致判定. */
+	private static boolean sameNamespace(ItemStack a, ItemStack b) {
+		var ka = BuiltInRegistries.ITEM.getKey(a.getItem());
+		var kb = BuiltInRegistries.ITEM.getKey(b.getItem());
+		return ka != null && kb != null && ka.getNamespace().equals(kb.getNamespace());
+	}
+
+	/**
+	 * task-227: 両アイテムが何らかのタグを共有するか. vanillaOnly=true なら
+	 * minecraft 系タグのみを対象にする (クリエイティブタブ近似).
+	 */
+	private static boolean sharesTag(ItemStack a, ItemStack b, boolean vanillaOnly) {
+		var hb = b.typeHolder();
+		return a.typeHolder().tags().anyMatch(
+				tag -> (!vanillaOnly || tag.location().getNamespace().equals("minecraft"))
+						&& hb.is(tag));
+	}
+
 	// ---- 供給側 (プロバイダー) ----
 
 	/** プロバイダーとして扱う隣接コンテナ. 非プロバイダーなら null. */
 	public FaceContainer providerSource() {
 		boolean provider = kind() == LpKind.PROVIDER
-				|| kind().isChassis() && hasModule(LpModule.PROVIDER);
+				|| kind().isChassis() && (hasModule(LpModule.PROVIDER)
+						|| hasModule(LpModule.ELECTRIC_BUFFER));
 		return provider ? LogisticsNetwork.attachedContainer(level, worldPosition) : null;
 	}
 
@@ -442,6 +483,8 @@ public class LogisticsPipeBlockEntity extends ItemPipeBlockEntity implements MjR
 			case EXTRACTOR -> extractOne(level, pos, inv);
 			case QUICK_SORT -> quickSort(level, pos, inv);
 			case ACTIVE_SUPPLIER -> tickSupply(level, pos, LpModuleItem.filterOf(m));
+			case ADVANCED_EXTRACTOR -> extractFiltered(level, pos, inv, LpModuleItem.filterOf(m));
+			case ELECTRIC_MANAGER -> extractElectric(level, pos, inv, LpModuleItem.filterOf(m));
 			default -> {
 			}
 			}
@@ -453,6 +496,52 @@ public class LogisticsPipeBlockEntity extends ItemPipeBlockEntity implements MjR
 		for (int slot = 0; slot < container.getContainerSize(); slot++) {
 			ItemStack in = container.getItem(slot);
 			if (in.isEmpty()) {
+				continue;
+			}
+			ItemStack taken = in.copyWithCount(1);
+			if (!addTransit(taken, inv.face())) {
+				return;
+			}
+			in.shrink(1);
+			container.setItem(slot, in);
+			spend(COST_PER_ITEM);
+			setChanged();
+			return;
+		}
+	}
+
+	/** task-227: 抽出モジュール改. フィルタがあれば一致品のみを吸い出す. */
+	private void extractFiltered(Level level, BlockPos pos, FaceContainer inv, ItemStack filter) {
+		Container container = inv.container();
+		for (int slot = 0; slot < container.getContainerSize(); slot++) {
+			ItemStack in = container.getItem(slot);
+			if (in.isEmpty()) {
+				continue;
+			}
+			if (!filter.isEmpty() && !ItemStack.isSameItemSameComponents(filter, in)) {
+				continue;
+			}
+			ItemStack taken = in.copyWithCount(1);
+			if (!addTransit(taken, inv.face())) {
+				return;
+			}
+			in.shrink(1);
+			container.setItem(slot, in);
+			spend(COST_PER_ITEM);
+			setChanged();
+			return;
+		}
+	}
+
+	/** task-227: 充電管理モジュール. 充電可能アイテム (フィルタ指定時は一致品) を吸い出す. */
+	private void extractElectric(Level level, BlockPos pos, FaceContainer inv, ItemStack filter) {
+		Container container = inv.container();
+		for (int slot = 0; slot < container.getContainerSize(); slot++) {
+			ItemStack in = container.getItem(slot);
+			if (in.isEmpty() || !(in.getItem() instanceof MjBatteryItem)) {
+				continue;
+			}
+			if (!filter.isEmpty() && !ItemStack.isSameItemSameComponents(filter, in)) {
 				continue;
 			}
 			ItemStack taken = in.copyWithCount(1);

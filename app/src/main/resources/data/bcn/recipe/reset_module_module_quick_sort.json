@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:module_quick_sort"
+  ],
+  "result": {
+    "id": "bcn:module_quick_sort",
+    "count": 1
+  }
+}

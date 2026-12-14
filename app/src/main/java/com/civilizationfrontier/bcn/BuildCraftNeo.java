@@ -25,6 +25,15 @@ public class BuildCraftNeo implements ModInitializer {
 		MachineBlockEntities.init();
 		com.civilizationfrontier.bcn.item.BcnComponents.init();
 		BcnItems.init();
+		com.civilizationfrontier.bcn.item.BcnIc2Mats.init();
+		com.civilizationfrontier.bcn.item.BcnIc2Gear.init();
+		com.civilizationfrontier.bcn.item.BcnIc2Extra.init();
+		com.civilizationfrontier.bcn.item.BcnPrParts.init();
+		com.civilizationfrontier.bcn.item.BcnBcExtraItems.init();
+		com.civilizationfrontier.bcn.block.BcnIc2Machines.init();
+		com.civilizationfrontier.bcn.block.BcnPrDevices.init();
+		com.civilizationfrontier.bcn.block.BcnBcExtraBlocks.init();
+		com.civilizationfrontier.bcn.lp.BcnLpExtras.init();
 		BcnEntities.init();
 		BcnItemGroup.init();
 		BcnFeatures.init();

@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "active=false": {
+   "model": "bcn:block/construction_mark"
+  },
+  "active=true": {
+   "model": "bcn:block/construction_mark_on"
+  }
+ }
+}

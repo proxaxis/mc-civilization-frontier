@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "bcn:nano_helmet",
+    "bcn:iridium_plate",
+    "bcn:iridium_plate"
+  ],
+  "result": {
+    "id": "bcn:quantum_helmet",
+    "count": 1
+  }
+}

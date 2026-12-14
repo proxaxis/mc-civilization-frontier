@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:network_monitor",
+    "bcn:wrench"
+  ],
+  "result": {
+    "id": "bcn:upgrade_manager",
+    "count": 1
+  }
+}

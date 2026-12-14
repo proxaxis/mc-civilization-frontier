@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " G ",
+  "PCP",
+  "OEO"
+ ],
+ "key": {
+  "G": "minecraft:glass",
+  "P": "minecraft:cobblestone",
+  "O": "bcn:gear_stone",
+  "E": "minecraft:piston",
+  "C": "minecraft:cobblestone"
+ },
+ "result": {
+  "id": "bcn:engine_stone",
+  "count": 1
+ }
+}
