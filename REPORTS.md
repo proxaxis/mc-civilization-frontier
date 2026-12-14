@@ -1283,3 +1283,14 @@
 * `bcn:deviating_lily_seeds` — アイテム登録 + wheat_seeds+lily_of_the_valley の仮レシピ (doc に仕様記述なし)
 * IMPLEMENTATION_TECH.md 最終集計: `[x]` 546 / `[~]` 1 / `[!]` 13 / `[ ]` 0
 * 実機検証 (testserver RCON): setblock/summon 7 件すべて成功
+
+## 実機検証 (testserver, RCON) — TECH フェーズ 2 最終
+
+* 全 654 items + 281 blocks を summon/setblock で一括プローブ → 欠落 0 件
+* data 888 ファイルの bcn: 参照静的チェック → 未解決参照 0 件
+* loot: marble_brick→自身, construction_foam→ドロップなし (仕様通り), filter_machine, green_sapphire_ore→gem 確認
+* worldgen: `place feature` で marble/green_sapphire_ore/copper_ore 配置成功 (deepslate 鉱石は ore feature targets 内)
+* undeadnights config 反映確認: 3 種自然スポーン停止, 明所スポーン抑制 (blockLight 上限 0), 日中燃焼 ON
+* hopo:piglin_ruin は locate 不能 (structure_set 空化で無効化済み)
+* 検証で発見・修正: processing レシピ 3 ファイルの `raw_beef` 等 26.3 廃止名 → `beef`/`porkchop`/`chicken`/`mutton`/`rabbit`/`cod`/`salmon` へ置換 (raw_iron/gold/copper は有効なまま)
+* 未検証 (要クライアント): foam の random tick 硬化と砂右クリック (ランダム tick はプレイヤー近傍限定のため無人サーバでは観測不能), ic_gate セル実動作, 機械の MJ 加工

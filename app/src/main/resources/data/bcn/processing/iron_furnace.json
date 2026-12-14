@@ -395,7 +395,7 @@
     {
       "in": [
         [
-          "minecraft:raw_beef",
+          "minecraft:beef",
           1
         ]
       ],
@@ -409,7 +409,7 @@
     {
       "in": [
         [
-          "minecraft:raw_porkchop",
+          "minecraft:porkchop",
           1
         ]
       ],
@@ -423,7 +423,7 @@
     {
       "in": [
         [
-          "minecraft:raw_chicken",
+          "minecraft:chicken",
           1
         ]
       ],
@@ -437,7 +437,7 @@
     {
       "in": [
         [
-          "minecraft:raw_mutton",
+          "minecraft:mutton",
           1
         ]
       ],
@@ -451,7 +451,7 @@
     {
       "in": [
         [
-          "minecraft:raw_rabbit",
+          "minecraft:rabbit",
           1
         ]
       ],
@@ -465,7 +465,7 @@
     {
       "in": [
         [
-          "minecraft:raw_cod",
+          "minecraft:cod",
           1
         ]
       ],
@@ -479,7 +479,7 @@
     {
       "in": [
         [
-          "minecraft:raw_salmon",
+          "minecraft:salmon",
           1
         ]
       ],
