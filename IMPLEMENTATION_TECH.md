@@ -8,7 +8,7 @@ docs/TECH_*.md に定義された科学技術アイテム、機械、パイプ�
 
 ## 0. サマリ
 
-* doc 記載アイテム (名称+MOD 基準で重複排除): 559 件 — `[x]` 178 / `[~]` 58 / `[ ]` 316 / `[!]` 7
+* doc 記載アイテム (名称+MOD 基準で重複排除): 559 件 — `[x]` 178 / `[~]` 57 / `[ ]` 317 / `[!]` 7
 * 実装済みだが doc 未記載: 62 件 (セクション 6)
 * 同一 ID への統合実装: 輸送パイプ 16 種 -> `item_pipe`、防水パイプ 11 種 -> `waterproof_pipe`、伝導パイプ 7 種 -> MJ ケーブル網 (廃止)
 
@@ -39,7 +39,7 @@ MJ に統一 (GUIDE_TECH 準拠). doc 内の旧 EU/RF/LP 表記は以下で読�
 | 原子炉メルトダウン | 一括加算 (MELTDOWN_EFP) | ReactorBlockEntity |
 | 自動栽培機 (planter) | +2.8e-6 | Generator と同率 |
 
-## 1. BuildCraft (109 件)
+## 1. BuildCraft (108 件)
 
 - [ ] Blue Pipe Wire / 青ワイヤー — doc `bcn:blue_pipe_wire`
 - [ ] Cobblestone Structure Pipe / 丸石の構造パイプ — doc `bcn:cobblestone_structure_pipe`
@@ -149,7 +149,6 @@ MJ に統一 (GUIDE_TECH 準拠). doc 内の旧 EU/RF/LP 表記は以下で読�
 - [~] Redstone Fader / レッドストーンフェーダー — doc `bcn:gate_mod_redstone_fader` (登録済み・レシピ/ルート未整備)
 - [~] Robot / ロボット — doc `bcn:robot` (登録済み・レシピ/ルート未整備)
 - [~] Stirling Engine / 石エンジン — doc `bcn:engine_stone` (登録済み・レシピ/ルート未整備)
-- [~] `Oil Bucket` / `黒オイルバケツ` — doc `bcn:oil_bucket` (登録済み・レシピ/ルート未整備)
 
 ## 2. IndustrialCraft 2 (212 件)
 
@@ -366,7 +365,7 @@ MJ に統一 (GUIDE_TECH 準拠). doc 内の旧 EU/RF/LP 表記は以下で読�
 - [~] Tin Dust / 錫の粉 — doc `bcn:tin_dust` (登録済み・レシピ/ルート未整備)
 - [~] Uranium Ingot / ウランインゴット — doc `bcn:uranium_ingot` (登録済み・レシピ/ルート未整備)
 
-## 3. Project:Red / RedPower 系 (160 件)
+## 3. Project:Red / RedPower 系 (161 件)
 
 - [ ] AND Cell / AND素子 — doc `bcn:and_cell`
 - [ ] Athame / アサメ — doc `bcn:athame`
@@ -388,6 +387,7 @@ MJ に統一 (GUIDE_TECH 準拠). doc 内の旧 EU/RF/LP 表記は以下で読�
 - [ ] Comparator / コンパレータ回路 — doc `bcn:comparator`
 - [ ] Copper Ingot / 銅インゴット — doc `bcn:copper_ingot`
 - [ ] Counter / カウンタ回路 — doc `bcn:counter`
+- [ ] Deepslate Ores / 深層鉱石各種 — doc `bcn:deepslate_*_ore`
 - [ ] Deployer / アイテム差配器、デプロイヤー — doc `bcn:deployer`
 - [ ] Deviating Lily Seeds / 百合の花の種 — doc `bcn:deviating_lily_seeds`
 - [ ] Ejector / 排出器、イジェクター — doc `bcn:ejector`
@@ -682,7 +682,6 @@ MJ に統一 (GUIDE_TECH 準拠). doc 内の旧 EU/RF/LP 表記は以下で読�
 
 ## 7. doc 内で New ID が未記載・不正なエントリ
 
-- TECH_ORES.md:1343 Deepslate Ores / 深層鉱石各種 / PR
 - `bcn:item` / `bcn:lite` / `bcn:dark` / `bcn:full` — ワイヤー太さ・再染色の記述が ID として混入 (doc 側の記入ミス)
 
 ## 8. 設計上の未決・既知ギャップ

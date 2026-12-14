@@ -1,0 +1,341 @@
+---- Minecraft Crash Report ----
+// I let you down. Sorry :(
+
+Time: 2026-11-14 21:53:09
+Description: Unexpected error
+
+net.minecraft.IdentifierException: Non [a-z0-9_.-] character in namespace of identifier: #cfb:sigil_or_scroll
+	at knot//net.minecraft.resources.Identifier.assertValidNamespace(Identifier.java:267)
+	at knot//net.minecraft.resources.Identifier.createUntrusted(Identifier.java:42)
+	at knot//net.minecraft.resources.Identifier.bySeparator(Identifier.java:74)
+	at knot//net.minecraft.resources.Identifier.parse(Identifier.java:50)
+	at knot//net.spell_engine.internals.cost.Ammo.ammoForSpell(Ammo.java:72)
+	at knot//net.spell_engine.internals.casting.SpellCasting.attempt(SpellCasting.java:44)
+	at knot//net.spell_engine.internals.casting.SpellCasting.attempt(SpellCasting.java:20)
+	at knot//net.spell_engine.client.casting.ClientCastController.startSpellCast(ClientCastController.java:98)
+	at knot//net.spell_engine.client.casting.ClientCastController.keyHeld(ClientCastController.java:357)
+	at knot//net.spell_engine.client.input.SpellHotbar.handleSlotsInternal(SpellHotbar.java:203)
+	at knot//net.spell_engine.client.input.SpellHotbar.handleOther(SpellHotbar.java:146)
+	at knot//net.minecraft.client.Minecraft.handler$efh000$spell_engine$handleInputEvents_HEAD_SpellHotbar(Minecraft.java:3743)
+	at knot//net.minecraft.client.Minecraft.handleKeybinds(Minecraft.java)
+	at knot//net.minecraft.client.Minecraft.tick(Minecraft.java:1908)
+	at knot//net.minecraft.client.Minecraft.runTick(Minecraft.java:1255)
+	at knot//net.minecraft.client.Minecraft.run(Minecraft.java:967)
+	at knot//net.minecraft.client.main.Main.main(Main.java:292)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at knot//net.minecraft.resources.Identifier.assertValidNamespace(Identifier.java:267)
+	at knot//net.minecraft.resources.Identifier.createUntrusted(Identifier.java:42)
+	at knot//net.minecraft.resources.Identifier.bySeparator(Identifier.java:74)
+	at knot//net.minecraft.resources.Identifier.parse(Identifier.java:50)
+	at knot//net.spell_engine.internals.cost.Ammo.ammoForSpell(Ammo.java:72)
+	at knot//net.spell_engine.internals.casting.SpellCasting.attempt(SpellCasting.java:44)
+	at knot//net.spell_engine.internals.casting.SpellCasting.attempt(SpellCasting.java:20)
+	at knot//net.spell_engine.client.casting.ClientCastController.startSpellCast(ClientCastController.java:98)
+	at knot//net.spell_engine.client.casting.ClientCastController.keyHeld(ClientCastController.java:357)
+	at knot//net.spell_engine.client.input.SpellHotbar.handleSlotsInternal(SpellHotbar.java:203)
+	at knot//net.spell_engine.client.input.SpellHotbar.handleOther(SpellHotbar.java:146)
+	at knot//net.minecraft.client.Minecraft.handler$efh000$spell_engine$handleInputEvents_HEAD_SpellHotbar(Minecraft.java:3743)
+	at knot//net.minecraft.client.Minecraft.handleKeybinds(Minecraft.java)
+
+-- Uptime --
+Details:
+	JVM uptime: 59.095s
+	Wall uptime: 42.531s
+	High-res time: 33.160s
+	Client ticks: 522 ticks / 26.100s
+Stacktrace:
+	at knot//net.minecraft.client.Minecraft.fillReport(Minecraft.java:2540)
+	at knot//net.minecraft.client.Minecraft.emergencySaveAndCrash(Minecraft.java:1011)
+	at knot//net.minecraft.client.Minecraft.run(Minecraft.java:991)
+	at knot//net.minecraft.client.main.Main.main(Main.java:292)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+
+-- Window --
+Details:
+	Error section: Pre render
+
+-- Affected level --
+Details:
+	All players: 2 total; LocalPlayer{name=kyopiopi, id=32714, pos=(-861.4089159653969, 63.0, -265.13063320217657), mode=SURVIVAL, permission=none}, RemotePlayer{name=YSK357, id=1535, pos=(-863.3000000119209, 62.0, -270.2653923034513), mode=SURVIVAL, permission=none}
+	Chunk stats: 729, 473
+	Level dimension: minecraft:overworld
+	Level time: 255567 game time, 293868 day time
+	Level spawn location: World: (-592,76,-32), Section: (at 0,12,0 in -37,4,-2; chunk contains blocks -592,-64,-32 to -577,319,-17), Region: (-2,-1; contains chunks -64,-32 to -33,-1, blocks -1024,-64,-512 to -513,319,-1)
+	Server brand: fabric
+	Server type: Non-integrated multiplayer server
+	Tracked entity count: 115
+	Client weather: Raining: false, thundering: false
+
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: Yes
+	Packs: serilum_mod_translations, vanilla, vanilla, adorabuild_structures, adpother, appleskin, armor_model_api, arsenal, bcn, bettercombat, bookshelf, carpet, cloth-config, coinsje, collective, cristellib, fabric-advancement-api-v1, fabric-api, fabric-api-base, fabric-api-lookup-api-v1, fabric-biome-api-v1, fabric-block-api-v1, fabric-block-getter-api-v2, fabric-command-api-v2, fabric-content-registries-v0, fabric-convention-tags-v2, fabric-crash-report-info-v1, fabric-creative-tab-api-v1, fabric-data-attachment-api-v1, fabric-data-generation-api-v1, fabric-debug-api-v1, fabric-dimensions-v1, fabric-entity-events-v1, fabric-events-interaction-v0, fabric-game-rule-api-v1, fabric-item-api-v1, fabric-key-mapping-api-v1, fabric-language-kotlin, fabric-lifecycle-events-v1, fabric-loot-api-v3, fabric-menu-api-v1, fabric-message-api-v1, fabric-model-loading-api-v1, fabric-networking-api-v1, fabric-object-builder-api-v1, fabric-particles-v1, fabric-permission-api-v1, fabric-recipe-api-v1, fabric-registry-sync-v0, fabric-renderer-api-v1, fabric-renderer-indigo, fabric-rendering-fluids-v1, fabric-rendering-v1, fabric-resource-conditions-api-v1, fabric-resource-loader-v0, fabric-resource-loader-v1, fabric-screen-api-v1, fabric-serialization-api-v1, fabric-sound-api-v1, fabric-tag-api-v1, fabric-transfer-api-v1, fabric-transitive-access-wideners-v1, fabricloader, farmersdelight, forgeconfigapiport, forgeendertech, graveyard, justquests, lootr, mes, midnightlib, mmv, moogs_structures, mr_deadly_deadlydungeon, mr_dragonkind_evolved, mr_dungeons_andtaverns, mr_dungeons_andtavernsancientcityoverhaul, mr_dungeons_andtavernswoodlandmansionoverhaul, mr_katters_structures_dungeons, mss, mvs, paladins, placeholder-api, player_animation_library, polymer-blocks, polymer-core, polymer-resource-pack, puffish_skills, ranged_weapon_api, remnant_bosses, repurposed_structures, resourcefulconfig, roguelike, rogues, runes, spell_engine, spell_power, trinkets_updated, undeadnights, universal_shops, veinminer, villagertradingplus, wizards
+
+-- System Details --
+Details:
+	Minecraft Version: 26.3
+	Minecraft Version ID: 26.3
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 25.0.1, Microsoft
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Microsoft
+	Memory: 1384120320 bytes (1320 MiB) / 3189768192 bytes (3042 MiB) up to 4294967296 bytes (4096 MiB)
+	Memory (heap): init: 2048MiB, used: 1722MiB, committed: 3042MiB, max: 4096MiB
+	Memory (non-heap): init: 007MiB, used: 308MiB, committed: 326MiB, max: 000MiB
+	CPUs: 6
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD Ryzen 5 3500 6-Core Processor              
+	Identifier: AuthenticAMD Family 23 Model 113 Stepping 0
+	Microarchitecture: Zen 2
+	Frequency (GHz): 3.95
+	Number of physical packages: 1
+	Number of physical CPUs: 6
+	Number of logical CPUs: 6
+	Graphics card #0 name: NVIDIA GeForce GTX 1660 SUPER
+	Graphics card #0 vendor: NVIDIA
+	Graphics card #0 VRAM (MiB): 6144.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 32.0.16.1742
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 3.20
+	Memory slot #0 type: DDR4
+	Memory slot #1 capacity (MiB): 8192.00
+	Memory slot #1 clockSpeed (GHz): 3.20
+	Memory slot #1 type: DDR4
+	Virtual memory max (MiB): 25022.20
+	Virtual memory used (MiB): 17532.22
+	Swap memory total (MiB): 8704.00
+	Swap memory used (MiB): 501.68
+	Space in storage for jna.tmpdir (MiB): available: 177827.09, total: 475876.75
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): available: 177827.09, total: 475876.75
+	Space in storage for io.netty.native.workdir (MiB): available: 177827.09, total: 475876.75
+	Space in storage for java.io.tmpdir (MiB): available: 177827.09, total: 475876.75
+	Space in storage for workdir (MiB): available: 177827.09, total: 475876.75
+	Operating System Version: Microsoft Windows 11 build 26200
+	Process Elevated: false
+	Process Loads: Uptime: 56s, user: 90s (161.41%), kernel: 45s (80.36%), total: 135s (241.76%)
+	Process Virtual Size (MiB): 1807.96
+	Process Resident Size (MiB): 853.32
+	JVM Flags: 9 total; -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Xss1M -XX:StackShadowPages=32 -Xms2G -Xmx4G -XX:+UseCompactObjectHeaders -XX:+AlwaysPreTouch -XX:+UseStringDeduplication -XX:+UseZGC
+	Debug Flags: 0 total; 
+	Fabric Mods: 
+		adorabuild_structures: AdoraBuild: Structures 2.12.0-fabric-26.3
+		adpother: Pollution of the Realms 26.3.0.1
+		appleskin: AppleSkin 3.0.10+mc26.3
+		armor_model_api: Armor Model API 1.1.2+26.3
+		arsenal: Arsenal (RPG Series) 1.5.1+26.3
+		bcn: Build Craft Neo 0.1.0
+		bettercombat: Better Combat 3.2.2
+			tiny_config: Tiny Config 4.0.1
+		bookshelf: Bookshelf 26.3.0.4
+		carpet: Carpet Mod 26.3+v260915
+		cloth-config: Cloth Config v26.3 26.3.159
+			cloth-basic-math: cloth-basic-math 0.6.1
+		coinsje: Coins 26.3.0.2
+		collective: Collective 8.68
+		cristellib: Cristel Lib 3.1.13
+			blue_endless_jankson: jankson 1.2.3
+		dailyquests: Daily Quests 4.0
+		fabric-api: Fabric API 0.165.0+26.3
+			fabric-advancement-api-v1: Fabric Advancement API (v1) 1.0.1+38c7a2d55d
+			fabric-api-base: Fabric API Base 2.0.6+fcdff87f5d
+			fabric-api-lookup-api-v1: Fabric API Lookup API (v1) 2.0.24+3434d6d95d
+			fabric-biome-api-v1: Fabric Biome API (v1) 20.1.1+85210bca5d
+			fabric-block-api-v1: Fabric Block API (v1) 3.1.0+0ae6f9115d
+			fabric-block-getter-api-v2: Fabric BlockGetter API (v2) 2.0.9+3434d6d95d
+			fabric-command-api-v2: Fabric Command API (v2) 3.1.2+fcdff87f5d
+			fabric-content-registries-v0: Fabric Content Registries (v0) 15.0.6+74ed1ea55d
+			fabric-convention-tags-v2: Fabric Convention Tags (v2) 4.10.5+187b64905d
+			fabric-crash-report-info-v1: Fabric Crash Report Info (v1) 1.0.7+fcdff87f5d
+			fabric-creative-tab-api-v1: Fabric Creative Tab API (v1) 5.0.22+fcdff87f5d
+			fabric-data-attachment-api-v1: Fabric Data Attachment API (v1) 2.2.33+b9b88df45d
+			fabric-data-generation-api-v1: Fabric Data Generation API (v1) 27.4.2+187b64905d
+			fabric-debug-api-v1: Fabric Debug API (v1) 1.0.5+5af7744b5d
+			fabric-dimensions-v1: Fabric Dimensions API (v1) 5.1.20+5af7744b5d
+			fabric-entity-events-v1: Fabric Entity Events (v1) 6.0.4+3434d6d95d
+			fabric-events-interaction-v0: Fabric Events Interaction (v0) 5.3.9+b9b88df45d
+			fabric-game-rule-api-v1: Fabric Game Rule API (v1) 4.0.10+3434d6d95d
+			fabric-item-api-v1: Fabric Item API (v1) 14.8.0+d1c0d72b5d
+			fabric-key-mapping-api-v1: Fabric Key Mapping API (v1) 2.0.8+3434d6d95d
+			fabric-lifecycle-events-v1: Fabric Lifecycle Events (v1) 4.1.9+ffef5f675d
+			fabric-loot-api-v3: Fabric Loot API (v3) 4.0.9+4068fd645d
+			fabric-menu-api-v1: Fabric Menu API (v1) 2.0.30+ed66f0a35d
+			fabric-message-api-v1: Fabric Message API (v1) 7.0.10+3434d6d95d
+			fabric-model-loading-api-v1: Fabric Model Loading API (v1) 8.0.37+fcdff87f5d
+			fabric-networking-api-v1: Fabric Networking API (v1) 6.4.0+a21c9eb65d
+			fabric-object-builder-api-v1: Fabric Object Builder API (v1) 24.1.12+e2f63d3e5d
+			fabric-particles-v1: Fabric Particles (v1) 5.0.27+3434d6d95d
+			fabric-permission-api-v1: Fabric Permission API (v1) 1.0.8+fcdff87f5d
+			fabric-recipe-api-v1: Fabric Recipe API (v1) 10.0.11+b9b88df45d
+			fabric-registry-sync-v0: Fabric Registry Sync (v0) 8.0.4+1ca9f6365d
+			fabric-renderer-api-v1: Fabric Renderer API (v1) 17.0.17+79385d0b5d
+			fabric-renderer-indigo: Fabric Renderer - Indigo 9.1.25+b9d63e335d
+			fabric-rendering-fluids-v1: Fabric Rendering Fluids (v1) 6.0.6+3434d6d95d
+			fabric-rendering-v1: Fabric Rendering (v1) 27.2.0+eb9fe70b5d
+			fabric-resource-conditions-api-v1: Fabric Resource Conditions API (v1) 6.2.0+0d124ae85d
+			fabric-resource-loader-v0: Fabric Resource Loader (v0) 3.3.27+4fc5413f5d
+			fabric-resource-loader-v1: Fabric Resource Loader (v1) 3.1.0+5af7744b5d
+			fabric-screen-api-v1: Fabric Screen API (v1) 5.2.4+48607d035d
+			fabric-serialization-api-v1: Fabric Serialization API (v1) 2.0.7+74ed1ea55d
+			fabric-sound-api-v1: Fabric Sound API (v1) 2.0.7+3434d6d95d
+			fabric-tag-api-v1: Fabric Tag API (v1) 2.1.11+fcdff87f5d
+			fabric-transfer-api-v1: Fabric Transfer API (v1) 8.0.25+fcdff87f5d
+			fabric-transitive-access-wideners-v1: Fabric Transitive Access Wideners (v1) 8.1.17+e2f63d3e5d
+		fabric-language-kotlin: Fabric Language Kotlin 1.14.2+kotlin.2.4.21
+			org_jetbrains_kotlin_kotlin-reflect: kotlin-reflect 2.4.21
+			org_jetbrains_kotlin_kotlin-stdlib: kotlin-stdlib 2.4.21
+			org_jetbrains_kotlin_kotlin-stdlib-jdk7: kotlin-stdlib-jdk7 2.4.21
+			org_jetbrains_kotlin_kotlin-stdlib-jdk8: kotlin-stdlib-jdk8 2.4.21
+			org_jetbrains_kotlinx_atomicfu-jvm: atomicfu-jvm 0.33.0
+			org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm: kotlinx-coroutines-core-jvm 1.11.0
+			org_jetbrains_kotlinx_kotlinx-coroutines-jdk8: kotlinx-coroutines-jdk8 1.11.0
+			org_jetbrains_kotlinx_kotlinx-datetime-jvm: kotlinx-datetime-jvm 0.8.0
+			org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm: kotlinx-io-bytestring-jvm 0.9.1
+			org_jetbrains_kotlinx_kotlinx-io-core-jvm: kotlinx-io-core-jvm 0.9.1
+			org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm: kotlinx-serialization-cbor-jvm 1.11.0
+			org_jetbrains_kotlinx_kotlinx-serialization-core-jvm: kotlinx-serialization-core-jvm 1.11.0
+			org_jetbrains_kotlinx_kotlinx-serialization-json-jvm: kotlinx-serialization-json-jvm 1.11.0
+		fabricloader: Fabric Loader 0.20.1
+			mixinextras: MixinExtras 0.5.5
+		farmersdelight: Farmer's Delight 26.3-3.6.30+refabricated
+		flan: Flan 26.3-1.12.8.b-fabric
+			lingua_bib: Lingua Bibliotheca 26.3-1.0.6-fabric
+			org_yaml_snakeyaml: snakeyaml 2.4
+		forgeconfigapiport: Forge Config API Port 26.3.1
+			com_electronwill_night-config_core: core 3.8.4
+			com_electronwill_night-config_toml: toml 3.8.4
+		forgeendertech: ForgeEndertech 26.3.0.1
+		geckolib: GeckoLib 5 5.5.7
+		graveyard: The Graveyard 4.0.0+mc26.3
+		hopobetterruinedportal: Hopo Better Ruined Portal 1.5.2
+		hopobetterunderwaterruins: Hopo Better Underwater Ruins 1.2.9
+		improvement_minecarts: Improvement-Minecarts-1.3.0-MC-26.3 1.3.0
+		incendium: Incendium 5.5.4+26.3
+		jauml: Jauml 3.0.0
+		java: OpenJDK 64-Bit Server VM 25
+		justquests: JustQuests 0.4.2
+			fabric-permissions-api-v0: fabric-permissions-api 0.7.0
+		leavesbegone: Leaves Be Gone 26.3.0
+		lios_overhauled_villages: Lio's Overhauled Villages 0.1.2
+		lootr: Lootr 1.25.42.124
+			resourcefulconfig: Resourcefulconfig 6.0.1
+		mes: MoogsEndStructures 2.1.1
+		midnightlib: MidnightLib 1.10.0
+		minecraft: Minecraft 26.3
+		mmv: MoogsMissingVillages 2.2.0
+		moogs_structures: Moog's Structure Lib 3.4.2+fabric
+		mr_ati_structuresfabricforge: ATi Structures 1.4.5
+		mr_deadly_deadlydungeon: Deadly Deadly Dungeon 1.0.6
+		mr_dragonkind_evolved: Dragonkind Evolved | End Battle Reborn 1.15
+		mr_dungeons: DeCubed Dungeons (Formerly Dungeons+) 1.13.1
+		mr_dungeons_andtaverns: Dungeons and Taverns 6.0.2
+		mr_dungeons_andtavernsancientcityoverhaul: Dungeons and Taverns Ancient City Overhaul 3.5.1
+		mr_dungeons_andtavernsjungletempleoverhaul: Dungeons and Taverns Jungle Temple Overhaul 2.2
+		mr_dungeons_andtavernsnetherfortressoverhaul: Dungeons and Taverns Nether Fortress Overhaul 3.2.1
+		mr_dungeons_andtavernsoceanmonumentoverhaul: Dungeons and Taverns Ocean Monument Overhaul 2.3
+		mr_dungeons_andtavernspillageroutpostoverhaul: Dungeons and Taverns Pillager Outpost Overhaul 3.4.2
+		mr_dungeons_andtavernsstrongholdoverhaul: Dungeons and Taverns Stronghold Overhaul 3.0.1
+		mr_dungeons_andtavernsswamphutoverhaul: Dungeons and Taverns Swamp Hut Overhaul 2.4
+		mr_dungeons_andtavernswoodlandmansionoverhaul: Dungeons and Taverns Woodland Mansion Overhaul 2.2.1
+		mr_grim_kingdomsloststructuresruins: Grim kingdoms: structures & ruins 2.0.3
+		mr_katters_structures_dungeons: Katters Structures Only Dungeons v2.9 2.9
+		mr_tidal_towns: Tidal Towns 2.0
+		mss: MoogsSoaringStructures 2.2.0
+		mvs: MoogsVoyagerStructures 5.1.3
+		nullscape: Nullscape 2.0.1+26.3
+		paladins: Paladins & Priests (RPG Series) 3.1.4.1+26.3
+		player_animation_library: Player Animation Library 1.2.8+mc.26.3
+			org_redlance_common-utils_services: services 1.3.10
+			org_redlance_mochafloats_lexer: lexer 6.1.0
+			org_redlance_mochafloats_parser: parser 6.1.0
+			org_redlance_mochafloats_runtime: runtime 6.1.0
+		polymer-bundled: Polymer 0.18.5+26.3
+			polymer-autohost: Polymer (Auto Host) 0.18.5+26.3
+			polymer-blocks: Polymer (Textured Blocks) 0.18.5+26.3
+			polymer-common: Polymer (Common) 0.18.5+26.3
+			polymer-core: Polymer (Core) 0.18.5+26.3
+				polymer-networking: Polymer (Networking) 0.18.5+26.3
+				polymer-registry-sync-manipulator: Polymer (Registry Sync Manipulator) 0.18.5+26.3
+			polymer-resource-pack: Polymer (Resource Pack) 0.18.5+26.3
+			polymer-resource-pack-extras: Polymer (Resource Pack Extras) 0.18.5+26.3
+			polymer-sound-patcher: Polymer (Sound Patcher) 0.18.5+26.3
+			polymer-virtual-entity: Polymer (Virtual Entity) 0.18.5+26.3
+		puffish_skills: Pufferfish's Skills 0.19.2
+		puzzleslib: Puzzles Lib 26.3.17
+		ranged_weapon_api: RangedWeaponAPI 4.0.0+26.3
+		remnant_bosses: Remnant Bosses 3.1.0
+		repurposed_structures: Repurposed Structures 7.8.4+26.3-fabric
+		resourcefullib: Resourceful Lib 6.0.1
+			com_teamresourceful_bytecodecs: bytecodecs 1.1.3
+			com_teamresourceful_yabn: yabn 1.0.3
+		roguelike: Roguelike Dungeons fabric-2.1.2+mc26.3
+		rogues: Rogues & Warriors (RPG Series) 3.1.4.1+26.3
+		runes: Runes 1.3.2+26.3
+			bundleapi: Bundle API 5.0.0+26.3
+		spell_engine: Spell Engine 1.10.9+26.3
+		spell_power: Spell Power Attribute 1.6.2+26.3
+		structory: Structory 1.3.18+26.3
+		structory_towers: Structory: Towers 1.0.19+26.3
+		structure_pool_api: Structure Pool API 1.3.0+26.3
+		t_and_t: Towns and Towers 1.13.13
+		treeharvester: Tree Harvester 10.3
+		trinkets_updated: Trinkets Updated 4.2.1+26.3
+			yumi_mc_core: Yumi Minecraft Libraries: Foundation 1.1.3+26.2
+				yumi_commons_collections: Yumi Commons: Collections 2.0.0
+				yumi_commons_core: Yumi Commons: Core 2.0.0
+				yumi_commons_event: Yumi Commons: Event 2.0.0
+		undeadnights: UndeadNights 2.2.6-Fabric-mc26.3
+		universal_shops: Universal Shops 1.16.0+26.3
+			common-economy-api: Common Economy API 2.0.0
+			common-protection-api: Common Protection API 2.0.0
+			placeholder-api: Placeholder API 3.1.0-beta.1+26.2
+			server_translations_api: Server Translations API 3.2.0+26.3
+			sgui: sgui 2.2.0+26.3
+		veinminer: Veinminer 2.13.0
+			de_miraculixx_core: core 2.13.0
+			de_miraculixx_veinminer-common: veinminer-common 2.13.0
+		villagertradingplus: VillagersTradingPlus 1.1.0+mc26.3
+		villagesandpillages: Villages&Pillages 2.0.0
+		wizards: Wizards (RPG Series) 3.1.4+26.3
+	Yumi MC Core: 1.1.3+26.2
+	Launched Version: fabric-loader-0.20.1-26.3
+	Launcher name: minecraft-launcher
+	Backend library: LWJGL version 3.4.3-snapshot
+	Window size: 1920x1009
+	Surface Info: FIFO, 1920 x 1009
+	SDL Platform: Windows
+	Graphics Device: NVIDIA GeForce GTX 1660 SUPER/PCIe/SSE2
+	Graphics Backend: OpenGL
+	Graphics Vendor: NVIDIA Corporation
+	Graphics Drivers: 3.3.0 NVIDIA 617.42
+	Graphics Device Extensions: GL_ARB_multi_draw_indirect, GL_ARB_shader_draw_parameters, GL_ARB_base_instance, GL_KHR_debug, GL_ARB_draw_indirect, GL_ARB_clip_control, GL_ARB_vertex_attrib_binding, GL_ARB_direct_state_access, GL_EXT_texture_filter_anisotropic
+	Graphics Device Type: OTHER
+	Graphics Device Features: DeviceFeatures[wireframeFillMode=true, shaderDrawParameters=true, multiDrawDirectInterleaved=false, multiDrawDirectSeparate=true, multiDrawIndirect=true, drawIndirect=true, nonZeroFirstInstance=true, persistentMapping=false]
+	GL debug messages: 
+	Is Modded: Definitely; Client brand changed to 'fabric'
+	Universe: 400921fb54442d18
+	Type: Client
+	Transparency: regular
+	Render Distance: 10/32 chunks
+	Narrator config: OFF
+	Narrator status: true
+	Resource Packs: serilum_mod_translations, vanilla, adorabuild_structures, adpother, appleskin (incompatible), armor_model_api, arsenal, bcn, bettercombat, bookshelf, carpet, cloth-config, coinsje, collective (incompatible), cristellib, fabric-advancement-api-v1, fabric-api, fabric-api-base, fabric-api-lookup-api-v1, fabric-biome-api-v1, fabric-block-api-v1, fabric-block-getter-api-v2, fabric-command-api-v2, fabric-content-registries-v0, fabric-convention-tags-v2, fabric-crash-report-info-v1, fabric-creative-tab-api-v1, fabric-data-attachment-api-v1, fabric-data-generation-api-v1, fabric-debug-api-v1, fabric-dimensions-v1, fabric-entity-events-v1, fabric-events-interaction-v0, fabric-game-rule-api-v1, fabric-item-api-v1, fabric-key-mapping-api-v1, fabric-language-kotlin, fabric-lifecycle-events-v1, fabric-loot-api-v3, fabric-menu-api-v1, fabric-message-api-v1, fabric-model-loading-api-v1, fabric-networking-api-v1, fabric-object-builder-api-v1, fabric-particles-v1, fabric-permission-api-v1, fabric-recipe-api-v1, fabric-registry-sync-v0, fabric-renderer-api-v1, fabric-renderer-indigo, fabric-rendering-fluids-v1, fabric-rendering-v1, fabric-resource-conditions-api-v1, fabric-resource-loader-v0, fabric-resource-loader-v1, fabric-screen-api-v1, fabric-serialization-api-v1, fabric-sound-api-v1, fabric-tag-api-v1, fabric-transfer-api-v1, fabric-transitive-access-wideners-v1, fabricloader, farmersdelight, forgeconfigapiport (incompatible), forgeendertech, graveyard, justquests (incompatible), lootr, mes, midnightlib, mmv, moogs_structures (incompatible), mr_deadly_deadlydungeon (incompatible), mr_dragonkind_evolved (incompatible), mr_dungeons_andtaverns (incompatible), mr_dungeons_andtavernsancientcityoverhaul (incompatible), mr_dungeons_andtavernswoodlandmansionoverhaul (incompatible), mr_katters_structures_dungeons (incompatible), mss, mvs, paladins, placeholder-api, player_animation_library, polymer-blocks, polymer-core, polymer-resource-pack, puffish_skills, ranged_weapon_api, remnant_bosses, repurposed_structures, resourcefulconfig, roguelike, rogues, runes, spell_engine, spell_power, trinkets_updated, undeadnights, universal_shops, veinminer, villagertradingplus, wizards
+	Sound Cache: 2988614 bytes in 26 buffers
+	Current Language: ja_jp
+	Locale: ja_JP
+	System encoding: MS932
+	File encoding: UTF-8
+	CPU: 6x AMD Ryzen 5 3500 6-Core Processor 
