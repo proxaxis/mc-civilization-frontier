@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bcn:clay_dust",
+    "bcn:coal_dust",
+    "minecraft:redstone",
+    "bcn:water_cell"
+  ],
+  "result": {
+    "id": "bcn:construction_foam",
+    "count": 1
+  }
+}

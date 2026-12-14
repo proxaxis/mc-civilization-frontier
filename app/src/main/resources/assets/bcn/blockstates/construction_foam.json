@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hardened=false": {
+      "model": "bcn:block/construction_foam"
+    },
+    "hardened=true": {
+      "model": "bcn:block/construction_foam_hardened"
+    }
+  }
+}

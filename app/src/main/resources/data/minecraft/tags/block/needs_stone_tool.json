@@ -4,6 +4,8 @@
     "bcn:copper_ore",
     "bcn:deepslate_copper_ore",
     "bcn:tin_ore",
-    "bcn:deepslate_tin_ore"
+    "bcn:deepslate_tin_ore",
+    "bcn:marble_brick",
+    "bcn:basalt_brick"
   ]
 }

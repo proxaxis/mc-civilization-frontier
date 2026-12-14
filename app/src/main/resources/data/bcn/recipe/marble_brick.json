@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AA",
+    "AA"
+  ],
+  "key": {
+    "A": "bcn:marble"
+  },
+  "result": {
+    "id": "bcn:marble_brick",
+    "count": 4
+  }
+}

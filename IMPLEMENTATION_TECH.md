@@ -8,7 +8,7 @@ docs/TECH_*.md に定義された科学技術アイテム、機械、パイプ�
 
 ## 0. サマリ
 
-* doc 記載アイテム (名称+MOD 基準で重複排除): 559 件 — `[x]` 541 / `[ ]` 5 / `[!]` 13 (task-221〜228 実施後。vanilla/既存充足を含む)
+* doc 記載アイテム (名称+MOD 基準で重複排除): 559 件 — `[x]` 546 / `[!]` 13 (task-221〜228 実施後。vanilla/既存充足を含む)
 * 実装済みだが doc 未記載: 62 件 (セクション 6)
 * 同一 ID への統合実装: 輸送パイプ 16 種 -> `item_pipe`、防水パイプ 11 種 -> `waterproof_pipe`、伝導パイプ 7 種 -> MJ ケーブル網 (廃止)
 
@@ -171,7 +171,7 @@ EFP システムは実機検証の評価により 2026-12-14 に除去した (`B
 - [x] Bronze Armor / ブロンズアーマー — doc `bcn:bronze_armor`
 - [x] Bronze Dust / ブロンズの粉 — doc `bcn:bronze_dust`
 - [x] Bronze Dusts / ブロンズの粉 — doc `bcn:bronze_dusts`
-- [ ] Bronze Tools / ブロンズ製工具 — doc `bcn:bronze_tools`
+- [x] Bronze Tools / ブロンズ製工具 — doc `bcn:bronze_tools` → `bronze_sword`/`pickaxe`/`axe`/`shovel`/`hoe` 5 種
 - [x] Bucket / バケツ — doc `bcn:bucket`
 - [x] CF Pellet / CFペレット — doc `bcn:cf_pellet`
 - [x] CF Sprayer / CFスプレー — doc `bcn:cf_sprayer`
@@ -190,7 +190,7 @@ EFP システムは実機検証の評価により 2026-12-14 に除去した (`B
 - [x] Compressd Air Cell / 圧縮空気セル — doc `bcn:compressd_air_cell`
 - [x] Compressed Coal Ball / 圧縮した石炭玉 — doc `bcn:compressed_coal_ball`
 - [x] Compressed Plants / 圧縮した植物の玉 — doc `bcn:compressed_plants`
-- [ ] Construction Foam / 建築用建材 — doc `bcn:construction_foam`
+- [x] Construction Foam / 建築用建材 — doc `bcn:construction_foam` (未硬化は通過可能・ドロップなし, random tick または砂右クリックで硬化)
 - [x] Cooling Cell / 冷却セル — doc `bcn:cooling_cell`
 - [x] Crop-Matron / 農薬散布機 — doc `bcn:crop_matron`
 - [x] Cultivation / 培養 — doc `bcn:cultivation`
@@ -374,7 +374,7 @@ EFP システムは実機検証の評価により 2026-12-14 に除去した (`B
 
 - [x] AND Cell / AND素子 — doc `bcn:and_cell`
 - [x] Athame / アサメ — doc `bcn:athame`
-- [ ] Basalt Brick / 玄武岩レンガ — doc `bcn:basalt_brick`
+- [x] Basalt Brick / 玄武岩レンガ — doc `bcn:basalt_brick`
 - [x] Block Breaker / ブロック粉砕器、ブロックブレイカー — doc `bcn:block_breaker`
 - [x] Blue Alloy Wire / 青合金ワイヤー — doc `bcn:blue_alloy_wire`
 - [x] Blue-Doped Wafer / ブルーウェハー — doc `bcn:blue_doped_wafer`
@@ -394,7 +394,7 @@ EFP システムは実機検証の評価により 2026-12-14 に除去した (`B
 - [x] Counter / カウンタ回路 — doc `bcn:counter`
 - [x] Deepslate Ores / 深層鉱石各種 — doc `bcn:deepslate_*_ore`
 - [x] Deployer / アイテム差配器、デプロイヤー — doc `bcn:deployer`
-- [ ] Deviating Lily Seeds / 百合の花の種 — doc `bcn:deviating_lily_seeds`
+- [x] Deviating Lily Seeds / 百合の花の種 — doc `bcn:deviating_lily_seeds`
 - [x] Ejector / 排出器、イジェクター — doc `bcn:ejector`
 - [x] Fallout Light / FO.LED飾り照明 — doc `bcn:fallout_light`
 - [x] Filter / 選別配送器、フィルター — doc `bcn:filter` → `bcn:filter_machine` (ID 衝突解決)
@@ -424,7 +424,7 @@ EFP システムは実機検証の評価により 2026-12-14 に除去した (`B
 - [x] Lantern / LEDランタン — doc `bcn:lantern`
 - [x] Light Sensor / 光センサー — doc `bcn:light_sensor`
 - [x] Manager / 管理器、マネージャー — doc `bcn:manager`
-- [ ] Marble Brick / 大理石レンガ — doc `bcn:marble_brick`
+- [x] Marble Brick / 大理石レンガ — doc `bcn:marble_brick`
 - [x] Multiplexer / マルチプレクサ回路 — doc `bcn:multiplexer`
 - [x] Nikolite Ore / ニコライト鉱石 — doc `bcn:nikolite_ore`
 - [x] Null Cell / 交差素子 — doc `bcn:null_cell`
@@ -695,4 +695,4 @@ EFP システムは実機検証の評価により 2026-12-14 に除去した (`B
 - [!] Forestry 依存レシピ (Propolis/Pollen/Liquid Honey を要求する LP モジュール 4 種) — Forestry 未導入のため代替素材か削除が必要 → bee 系 5 件 + `thaumic_aspectsink_module` は `[!]` 除外確定 (task-227)
 - [x] LP 動力経路 — `logistics_power_junction` は実装なし. `battery_box` を MJ 蓄電兼 LP ネットワーク電源として使う方針で統一するか要決定 → 決定: battery_box (MJ) 直結 + `logistics_power_junction` 実装済み (task-227)
 - [~] アイテム輸送パイプは `item_pipe` 単一実装 (0.1 block/tick・分岐ランダム・宛先ルート計算あり). 各材質パイプの機能差分は未実装
-- [ ] 残 `[ ]` 未実装 5 件: `bronze_tools`, `construction_foam`, `basalt_brick`, `deviating_lily_seeds`, `marble_brick`
+- [x] 残 `[ ]` 未実装 5 件 → 全件解消済み

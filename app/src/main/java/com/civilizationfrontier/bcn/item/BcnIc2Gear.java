@@ -83,6 +83,9 @@ public final class BcnIc2Gear {
 			800, 8.0F, 2.0F, 10, "iron");
 	private static final ToolMaterial TM_DIAMOND = toolMat(BlockTags.INCORRECT_FOR_DIAMOND_TOOL,
 			1200, 10.0F, 3.0F, 10, "diamond");
+	// ブロンズ: 性能は鉄相当・耐久は鉄 (250) の 1.25 倍 = 312
+	private static final ToolMaterial TM_BRONZE = toolMat(BlockTags.INCORRECT_FOR_IRON_TOOL,
+			312, 6.0F, 2.0F, 13, "bronze");
 
 	// ---- 防具: ブロンズ ----
 
@@ -158,6 +161,18 @@ public final class BcnIc2Gear {
 			p -> new ElectricJetpackItem(60000, 51, p), new Item.Properties());
 
 	// ---- ツール ----
+
+	// ブロンズ製工具 (鉄相当の性能・耐久 1.25 倍)
+	public static final Item BRONZE_SWORD = register("bronze_sword", Item::new,
+			new Item.Properties().sword(TM_BRONZE, 3.0F, -2.4F));
+	public static final Item BRONZE_PICKAXE = register("bronze_pickaxe", Item::new,
+			new Item.Properties().pickaxe(TM_BRONZE, 1.0F, -2.8F));
+	public static final Item BRONZE_AXE = register("bronze_axe", Item::new,
+			new Item.Properties().axe(TM_BRONZE, 6.0F, -3.1F));
+	public static final Item BRONZE_SHOVEL = register("bronze_shovel", Item::new,
+			new Item.Properties().shovel(TM_BRONZE, 1.5F, -3.0F));
+	public static final Item BRONZE_HOE = register("bronze_hoe", Item::new,
+			new Item.Properties().hoe(TM_BRONZE, -2.0F, -1.0F));
 
 	public static final Item MINING_DRILL = register("mining_drill",
 			p -> new ElectricToolItem(24000, 13, 0xCCAA33, 8.0F, 50, p),

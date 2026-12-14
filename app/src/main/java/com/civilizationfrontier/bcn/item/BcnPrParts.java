@@ -82,6 +82,14 @@ public final class BcnPrParts {
 
 	// チューブ兼用フレーム (機能ブロックとして BcnPrDevices で登録)
 
+	// 装飾ブロック
+	public static final Block MARBLE_BRICK = registerBlock("marble_brick",
+			BlockBehaviour.Properties.ofFullCopy(net.minecraft.world.level.block.Blocks.STONE_BRICKS)
+					.requiresCorrectToolForDrops());
+	public static final Block BASALT_BRICK = registerBlock("basalt_brick",
+			BlockBehaviour.Properties.ofFullCopy(net.minecraft.world.level.block.Blocks.STONE_BRICKS)
+					.requiresCorrectToolForDrops());
+
 	// ---- BlockItem ----
 
 	public static final Item GREEN_SAPPHIRE_ORE_ITEM = registerBlockItem("green_sapphire_ore", GREEN_SAPPHIRE_ORE);
@@ -95,8 +103,12 @@ public final class BcnPrParts {
 	public static final Item JACKETED_BLUEWIRE_ITEM = registerBlockItem("jacketed_bluewire", JACKETED_BLUEWIRE);
 	public static final Map<DyeColor, Item> FRAMED_INSULATED_WIRE_ITEM = registerFramedInsulatedWireItems();
 	// tube_frame / redstone_tube_frame の BlockItem は BcnPrDevices.registerDevice が登録済み
+	public static final Item MARBLE_BRICK_ITEM = registerBlockItem("marble_brick", MARBLE_BRICK);
+	public static final Item BASALT_BRICK_ITEM = registerBlockItem("basalt_brick", BASALT_BRICK);
 
 	// ---- 中間素材 (PR 正規名. 既存 plate 系アイテムの別名として相互変換レシピを持つ) ----
+
+	public static final Item DEVIATING_LILY_SEEDS = register("deviating_lily_seeds");
 
 	public static final Item STONE_WAFER = register("stone_wafer"); // 既存: plate
 	public static final Item STONE_WIRE = register("stone_wire"); // 既存: conductive_plate

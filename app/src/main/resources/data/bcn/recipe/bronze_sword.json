@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "A",
+    "A",
+    "S"
+  ],
+  "key": {
+    "A": "bcn:bronze_ingot",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "bcn:bronze_sword",
+    "count": 1
+  }
+}

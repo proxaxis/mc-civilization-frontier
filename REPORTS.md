@@ -1274,3 +1274,12 @@
   * 代表 16 件の設置/付与確認 (machine_block, filter_machine, lamp_white, bus_converter, pneumatic_tube, advanced_machine_block, electronic_circuit, gate_diamond_or, mug_dragonblood 等)
   * undeadnights の config 上書き (コピー機構経由) 読込確認, hopo:piglin_ruin は structure_set 空化により locate 不能 = 無効化確認
 * 既知の縮退: PR 機械 14 種は赤石立上りの簡易動作, ic_gate 拡張セル 20 種は truth() 拡張+周期 tick で対応済みだが挙動は簡易近似
+
+## 残 `[ ]` 5 件の実装 (TECH フェーズ 2 追加分)
+
+* `bcn:bronze_tools` → bronze_sword/pickaxe/axe/shovel/hoe 5 種 (鉄相当性能・耐久 312 = 鉄の 1.25 倍, 標準レシピ)
+* `bcn:construction_foam` — `BcnFoamBlock` 新設. hardened プロパティで未硬化 (衝突なし・ドロップなし) → 硬化へ遷移 (random tick または砂右クリック). レシピ: clay_dust+coal_dust+redstone+water_cell
+* `bcn:marble_brick` (marble x4) / `bcn:basalt_brick` (vanilla basalt x4) — 装飾ブロック, pickaxe タグ・loot 付き
+* `bcn:deviating_lily_seeds` — アイテム登録 + wheat_seeds+lily_of_the_valley の仮レシピ (doc に仕様記述なし)
+* IMPLEMENTATION_TECH.md 最終集計: `[x]` 546 / `[~]` 1 / `[!]` 13 / `[ ]` 0
+* 実機検証 (testserver RCON): setblock/summon 7 件すべて成功

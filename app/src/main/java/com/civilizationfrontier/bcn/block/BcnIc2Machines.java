@@ -89,6 +89,12 @@ public final class BcnIc2Machines {
 			BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_DOOR).strength(10.0f, 1500.0f)
 					.requiresCorrectToolForDrops().noOcclusion());
 
+	// 建築用建材 (未硬化は通過可能・ドロップなし, ランダム tick または砂右クリックで硬化)
+	public static final BcnFoamBlock CONSTRUCTION_FOAM = registerMachine("construction_foam",
+			BcnFoamBlock::new,
+			BlockBehaviour.Properties.ofFullCopy(Blocks.CLAY).randomTicks().noOcclusion()
+					.strength(1.5f));
+
 	// --- アイテム (UUマター + TFBP ブループリント各種) ---
 	public static final Item MATTER = registerItem("matter");
 	public static final Item TFBP_CULTIVATION = registerItem("tfbp_cultivation");

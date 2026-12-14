@@ -266,6 +266,9 @@
     "bcn:logistics_request_table",
     "bcn:logistic_security_station",
     "bcn:machine_block",
-    "bcn:advanced_machine_block"
+    "bcn:advanced_machine_block",
+    "bcn:marble_brick",
+    "bcn:basalt_brick",
+    "bcn:construction_foam"
   ]
 }
